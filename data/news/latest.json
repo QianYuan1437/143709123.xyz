@@ -1,295 +1,322 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T04:25:39.395936+08:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T08:00:33.031712+08:00",
   "total": 56,
   "articles": [
     {
-      "title": "NSA advises immediate transition to post-quantum cryptography",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Wed, 02 Dec 2026 15:52:27 +0000"
+      "published": "Thu, 03 Dec 2026 17:32:51 +0000"
     },
     {
-      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-      "url": "https://8e9f.github.io/amber_eye/",
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Wed, 02 Dec 2026 18:38:35 +0000"
+      "published": "Thu, 03 Dec 2026 21:41:18 +0000"
     },
     {
-      "title": "The end of freelance web development",
-      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "title": "NixOS 26.11",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Wed, 02 Dec 2026 18:00:41 +0000"
+      "published": "Thu, 03 Dec 2026 19:24:34 +0000"
     },
     {
-      "title": "Truss: A programming language optimized for agent-written software",
-      "url": "https://github.com/finiteloop/truss",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Wed, 02 Dec 2026 18:51:35 +0000"
+      "published": "Thu, 03 Dec 2026 20:30:54 +0000"
     },
     {
-      "title": "Zig gets improved float parser/formatter",
-      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "title": "How Far Behind Are Open-Weight Models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Wed, 02 Dec 2026 18:42:21 +0000"
+      "published": "Thu, 03 Dec 2026 16:22:57 +0000"
     },
     {
-      "title": "Subminute CI",
-      "url": "https://engineering.moab.com/posts/subminute-ci/",
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Wed, 02 Dec 2026 17:54:06 +0000"
+      "published": "Thu, 03 Dec 2026 17:20:53 +0000"
     },
     {
-      "title": "Apple honors Warren Buffett on their homepage",
-      "url": "https://www.apple.com",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Wed, 02 Dec 2026 17:21:17 +0000"
+      "published": "Thu, 03 Dec 2026 18:29:02 +0000"
     },
     {
-      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "title": "Laravel for COBOL",
+      "url": "https://github.com/pihedy/laravel-cobol",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Wed, 02 Dec 2026 15:41:51 +0000"
+      "published": "Thu, 03 Dec 2026 16:37:44 +0000"
     },
     {
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera ",
+      "title": "Silicon Valley, is this your king?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Ba",
       "source": "The Verge",
       "category": "科技资讯",
       "icon": "📱",
-      "published": "2026-12-02T14:01:43-05:00"
+      "published": "2026-12-03T18:15:00-05:00"
     },
     {
-      "title": "Xbox is cracking down on achievement stacking",
-      "url": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
-      "summary": "Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions of the same game. \"Achievements are a record of what players have accomplished, and that record shou",
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's mo",
       "source": "The Verge",
       "category": "科技资讯",
       "icon": "📱",
-      "published": "2026-12-02T14:00:00-05:00"
+      "published": "2026-12-03T17:59:14-05:00"
     },
     {
-      "title": "This big and bold Bose Bluetooth speaker is $120 off right now",
-      "url": "https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale",
-      "summary": "The impressive and waterproof Bose SoundLink Max Bluetooth speaker is on sale for $279 at various retailers, including Amazon, Best Buy, and directly from Bose. That’s over $100 cheaper than the retail price of $399.99, and matches the speaker’s lowest price. With 20 hours of battery life and a IP67",
+      "title": "9 big moments from Jensen Huang’s hearing",
+      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+      "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvid",
       "source": "The Verge",
       "category": "科技资讯",
       "icon": "📱",
-      "published": "2026-12-02T13:52:33-05:00"
+      "published": "2026-12-03T16:47:18-05:00"
     },
     {
-      "title": "Jensen Huang&#8217;s 11-hour crash course on how to lose friends and alienate Congress",
-      "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
-      "summary": "Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling. But 11 hours in a room on Capitol Hill produced unsatisfying results for four of his sharpest critics investigating Nvidia's compliance with US export controls and other national securi",
+      "title": "Congress to Jensen: Seriously?",
+      "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+      "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the world at the forefront of a rapidly developing technology. But for the",
       "source": "The Verge",
       "category": "科技资讯",
       "icon": "📱",
-      "published": "2026-12-02T13:23:07-05:00"
+      "published": "2026-12-03T16:36:56-05:00"
     },
     {
-      "title": "Want to do your own peptide research? There’s a data problem",
-      "url": "https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap",
-      "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. Opt in for Optimizer here. Show me the data. This is usually the first ask when it comes to evaluating any kind",
+      "title": "Twitch’s new CEO says gaming prepared him to become an executive",
+      "url": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
+      "summary": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping down. Gillett, who in 2019 published a blog post titled \"How Gaming Prepared Me for th",
       "source": "The Verge",
       "category": "科技资讯",
       "icon": "📱",
-      "published": "2026-12-02T13:00:00-05:00"
+      "published": "2026-12-03T16:33:10-05:00"
     },
     {
-      "title": "Twitch’s CEO is stepping down",
-      "url": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down",
-      "summary": "Twitch CEO Dan Clancy is stepping down after four years in the role, he announced today in a blog post. The post doesn't name a successor, but Clancy says he'll remain CEO until a new one takes over and will also stick around to support them during the transition. \"You may be asking why I […]",
+      "title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
+      "url": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
+      "summary": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.99 per unit from Best Buy — down from the single-unit price of $199.99 — the prospect of equipping […]",
       "source": "The Verge",
       "category": "科技资讯",
       "icon": "📱",
-      "published": "2026-12-02T12:47:21-05:00"
+      "published": "2026-12-03T16:28:07-05:00"
     },
     {
-      "title": "Mastodon launches a big update with pop-out composer and a visual refresh",
-      "url": "https://www.theverge.com/tech/1048839/mastodon-redesign-5-update",
-      "summary": "Mastodon is getting a big redesign as part of its 10th anniversary, including a new pop-out composer that appears as an overlay on your feed - much like X, Bluesky, and Threads. The composer, which previously lived in Mastodon's sidebar, now more clearly displays visibility, language, and quote sett",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitig",
       "source": "The Verge",
       "category": "科技资讯",
       "icon": "📱",
-      "published": "2026-12-02T12:42:27-05:00"
+      "published": "2026-12-03T15:22:46-05:00"
     },
     {
-      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-      "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI conten",
+      "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
+      "url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
+      "summary": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge the price, but an opportunity to get one while also saving some money? I must […]",
       "source": "The Verge",
       "category": "科技资讯",
       "icon": "📱",
-      "published": "2026-12-02T11:00:00-05:00"
+      "published": "2026-12-03T15:13:23-05:00"
     },
     {
-      "title": "Flock to lay off 28% of its staff",
-      "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
-      "summary": "The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.",
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
       "source": "TechCrunch",
       "category": "创业科技",
       "icon": "🚀",
-      "published": "Wed, 02 Dec 2026 19:39:10 +0000"
+      "published": "Thu, 03 Dec 2026 23:49:46 +0000"
     },
     {
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-      "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
       "source": "TechCrunch",
       "category": "创业科技",
       "icon": "🚀",
-      "published": "Wed, 02 Dec 2026 19:29:16 +0000"
+      "published": "Thu, 03 Dec 2026 22:46:02 +0000"
     },
     {
-      "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
-      "url": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
-      "summary": "With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience.",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
       "source": "TechCrunch",
       "category": "创业科技",
       "icon": "🚀",
-      "published": "Wed, 02 Dec 2026 19:10:51 +0000"
+      "published": "Thu, 03 Dec 2026 22:22:38 +0000"
     },
     {
-      "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
-      "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
-      "summary": "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+      "summary": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
       "source": "TechCrunch",
       "category": "创业科技",
       "icon": "🚀",
-      "published": "Wed, 02 Dec 2026 19:08:06 +0000"
+      "published": "Thu, 03 Dec 2026 22:10:01 +0000"
     },
     {
-      "title": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
-      "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
-      "summary": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.",
+      "title": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’",
+      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+      "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robin Denholm said.",
       "source": "TechCrunch",
       "category": "创业科技",
       "icon": "🚀",
-      "published": "Wed, 02 Dec 2026 18:35:45 +0000"
+      "published": "Thu, 03 Dec 2026 21:58:21 +0000"
     },
     {
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+      "summary": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
       "source": "TechCrunch",
       "category": "创业科技",
       "icon": "🚀",
-      "published": "Wed, 02 Dec 2026 17:02:00 +0000"
+      "published": "Thu, 03 Dec 2026 21:43:28 +0000"
     },
     {
-      "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
-      "url": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
-      "summary": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
       "source": "TechCrunch",
       "category": "创业科技",
       "icon": "🚀",
-      "published": "Wed, 02 Dec 2026 17:00:02 +0000"
+      "published": "Thu, 03 Dec 2026 19:59:55 +0000"
     },
     {
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
       "source": "TechCrunch",
       "category": "创业科技",
       "icon": "🚀",
-      "published": "Wed, 02 Dec 2026 16:55:23 +0000"
+      "published": "Thu, 03 Dec 2026 19:52:11 +0000"
     },
     {
-      "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
-      "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
-      "summary": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
+      "title": "Jensen Huang’s Story Keeps Changing",
+      "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+      "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
       "source": "Wired",
       "category": "科技文化",
       "icon": "⚡",
-      "published": "Wed, 02 Dec 2026 19:38:13 +0000"
+      "published": "Thu, 03 Dec 2026 22:13:08 +0000"
     },
     {
-      "title": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
-      "url": "https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/",
-      "summary": "The startup is doubling down on its drone business while shedding nearly 30 percent of its workforce, following a round of voluntary buyouts earlier this year.",
+      "title": "Jensen Huang’s ‘I Don’t Recall’ Testimony",
+      "url": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
+      "summary": "This week on “Uncanny Valley,” we tackle the Nvidia CEO’s congressional hearings, the false rumors that Anthropic broke encryption, and the earthquakes and storms that hit LA.",
       "source": "Wired",
       "category": "科技文化",
       "icon": "⚡",
-      "published": "Wed, 02 Dec 2026 19:33:33 +0000"
+      "published": "Thu, 03 Dec 2026 21:35:43 +0000"
     },
     {
-      "title": "They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway",
-      "url": "https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/",
-      "summary": "A WIRED investigation found that Homeland Security hired dozens of former law enforcement officers with histories of misconduct—some long before the Trump administration’s recent surge in recruits.",
+      "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
+      "url": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
+      "summary": "Don’t panic. But if you work in tech, you’ll need to accelerate the transition to post-quantum—or rather, “post-AI”—encryption.",
       "source": "Wired",
       "category": "科技文化",
       "icon": "⚡",
-      "published": "Wed, 02 Dec 2026 17:52:13 +0000"
+      "published": "Thu, 03 Dec 2026 19:07:46 +0000"
     },
     {
-      "title": "The Energy Department Wants to Fund the Most Out There New Ideas for Power It Can Find",
-      "url": "https://www.wired.com/story/the-energy-department-wants-to-fund-the-most-out-there-new-ideas-for-power-it-can-find/",
-      "summary": "ARPA-E, the federal agency tasked with placing bets on clean energy, has a new program to lay out small amounts of money on big ideas.",
+      "title": "The World Just Had Its Hottest Month on Record. That’s Not Even the Bad News",
+      "url": "https://www.wired.com/story/november-2026-hottest-month-on-record-yikes/",
+      "summary": "You just lived through the first month 2 degrees Celsius warmer than preindustrial times. But what’s more concerning is the extreme warming of the past few years.",
       "source": "Wired",
       "category": "科技文化",
       "icon": "⚡",
-      "published": "Wed, 02 Dec 2026 17:00:00 +0000"
+      "published": "Thu, 03 Dec 2026 17:43:34 +0000"
     },
     {
-      "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
-      "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
-      "summary": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
+      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+      "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+      "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
       "source": "Wired",
       "category": "科技文化",
       "icon": "⚡",
-      "published": "Wed, 02 Dec 2026 16:53:30 +0000"
+      "published": "Thu, 03 Dec 2026 14:00:00 +0000"
     },
     {
-      "title": "France’s Last Orcas Are Still Waiting to Be Rescued",
-      "url": "https://www.wired.com/story/frances-last-orcas-are-still-waiting-to-be-rescued/",
-      "summary": "Wikie and Keijo have been caught in a shifting battle over where to relocate them. As their aquarium deteriorates, covert drone operators are watching from above.",
+      "title": "Motorola Signature 27 Review: Daring and Decadent",
+      "url": "https://www.wired.com/review/motorola-signature-27/",
+      "summary": "Motorola’s first top-spec candybar flagship in years is impressive but expensive.",
       "source": "Wired",
       "category": "科技文化",
       "icon": "⚡",
-      "published": "Wed, 02 Dec 2026 14:45:08 +0000"
+      "published": "Thu, 03 Dec 2026 14:00:00 +0000"
     },
     {
-      "title": "Creeps Are Using Open Source Intelligence Tools to Stalk and Harass Their Dates",
-      "url": "https://www.wired.com/story/creeps-are-using-open-source-intelligence-tools-to-stalk-and-harass-their-dates/",
-      "summary": "Tools that once required tech savvy or a private investigator’s resources are more accessible than ever, leading to a nightmare for some singles.",
+      "title": "Farts Are Taking Over the Internet",
+      "url": "https://www.wired.com/story/farts-are-taking-over-the-internet/",
+      "summary": "Data from adult website Clips4Sale shows fart fetish content has been soaring in popularity—and censorship is partly to blame.",
       "source": "Wired",
       "category": "科技文化",
       "icon": "⚡",
-      "published": "Wed, 02 Dec 2026 12:00:00 +0000"
+      "published": "Thu, 03 Dec 2026 14:00:00 +0000"
     },
     {
-      "title": "Ember Mug 3 Review (2026): Bigger Than Ever",
-      "url": "https://www.wired.com/review/review-ember-mug-3/",
-      "summary": "The Mug 3 holds more coffee and stays hotter longer than its predecessors.",
+      "title": "Helix Mattress Cyber Monday Sale (2026): Save on Midnight Luxe",
+      "url": "https://www.wired.com/story/helix-cyber-monday-sale-12-3-2026/",
+      "summary": "Our number-one-ranked mattress, the Helix Sleep Midnight Luxe Hybrid Mattress, is 25 percent off right now.",
       "source": "Wired",
       "category": "科技文化",
       "icon": "⚡",
-      "published": "Wed, 02 Dec 2026 11:33:00 +0000"
+      "published": "Thu, 03 Dec 2026 12:30:00 +0000"
+    },
+    {
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to ",
+      "source": "MIT Technology Review",
+      "category": "前沿技术",
+      "icon": "🔬",
+      "published": "Thu, 03 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "title": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an",
+      "source": "MIT Technology Review",
+      "category": "前沿技术",
+      "icon": "🔬",
+      "published": "Thu, 03 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "title": "The Download: A renewables power couple and encryption alarm bells",
+      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the",
+      "source": "MIT Technology Review",
+      "category": "前沿技术",
+      "icon": "🔬",
+      "published": "Thu, 03 Dec 2026 13:10:00 +0000"
     },
     {
       "title": "How renewables can work together for cheaper power",
@@ -337,103 +364,112 @@
       "published": "Tue, 01 Dec 2026 13:10:00 +0000"
     },
     {
-      "title": "Securing the enterprise with AI detection and response",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap",
-      "source": "MIT Technology Review",
-      "category": "前沿技术",
-      "icon": "🔬",
-      "published": "Tue, 01 Dec 2026 13:00:00 +0000"
-    },
-    {
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t",
-      "source": "MIT Technology Review",
-      "category": "前沿技术",
-      "icon": "🔬",
-      "published": "Tue, 01 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.  The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in ",
-      "source": "MIT Technology Review",
-      "category": "前沿技术",
-      "icon": "🔬",
-      "published": "Tue, 01 Dec 2026 10:25:16 +0000"
-    },
-    {
-      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
+      "title": "The NSA's six steps to prepare for post-quantum cryptography",
+      "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+      "summary": "Preparing for quantum-safe encryption means securing today's systems.",
       "source": "Ars Technica",
       "category": "深度科技",
       "icon": "🖥️",
-      "published": "Wed, 02 Dec 2026 19:21:36 +0000"
+      "published": "Thu, 03 Dec 2026 22:46:16 +0000"
     },
     {
-      "title": "How new materials can beat copper for internal chip wiring",
-      "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
-      "summary": "Wiring connections between transistors is a major bottleneck on chip performance.",
+      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+      "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+      "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
       "source": "Ars Technica",
       "category": "深度科技",
       "icon": "🖥️",
-      "published": "Wed, 02 Dec 2026 17:05:18 +0000"
+      "published": "Thu, 03 Dec 2026 22:27:30 +0000"
     },
     {
-      "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
-      "url": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
-      "summary": "State spent years digging through Amazon's trash to prevent pollution.",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
       "source": "Ars Technica",
       "category": "深度科技",
       "icon": "🖥️",
-      "published": "Wed, 02 Dec 2026 16:32:33 +0000"
+      "published": "Thu, 03 Dec 2026 21:38:30 +0000"
     },
     {
-      "title": "Professor says West Point fired him for challenging climate science censorship",
-      "url": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
-      "summary": "His lawsuit claims the academy censored climate science and violated his speech rights.",
+      "title": "Two intact royal tombs discovered in Guatemalan jungle",
+      "url": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+      "summary": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
       "source": "Ars Technica",
       "category": "深度科技",
       "icon": "🖥️",
-      "published": "Wed, 02 Dec 2026 14:01:21 +0000"
+      "published": "Thu, 03 Dec 2026 20:35:00 +0000"
     },
     {
-      "title": "You can now hail a robotaxi through Uber in Las Vegas",
-      "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
-      "summary": "The robotaxis join those from Zoox and Waymo on the streets of Sin City.",
+      "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+      "url": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
+      "summary": "Happy Rocky Day!",
       "source": "Ars Technica",
       "category": "深度科技",
       "icon": "🖥️",
-      "published": "Wed, 02 Dec 2026 13:00:22 +0000"
+      "published": "Thu, 03 Dec 2026 20:22:32 +0000"
     },
     {
-      "title": "Do adults need a measles booster vaccine? It's complicated.",
-      "url": "https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/",
-      "summary": "The quick guide for protecting yourself against measles now that it's back",
+      "title": "Google gives Googlebook OS some much-needed attention in big December update",
+      "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+      "summary": "Google is addressing several notable pain points in its new laptop OS.",
       "source": "Ars Technica",
       "category": "深度科技",
       "icon": "🖥️",
-      "published": "Wed, 02 Dec 2026 12:00:02 +0000"
+      "published": "Thu, 03 Dec 2026 20:01:42 +0000"
     },
     {
-      "title": "FAA's root-cause analysis of nationwide ground stop may neglect bigger problem",
-      "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
-      "summary": "The FAA head flagged a tech issue without committing to a better process.",
+      "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+      "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+      "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
       "source": "Ars Technica",
       "category": "深度科技",
       "icon": "🖥️",
-      "published": "Tue, 01 Dec 2026 22:51:08 +0000"
+      "published": "Thu, 03 Dec 2026 19:50:34 +0000"
     },
     {
-      "title": "German company sets its sights on super heavy rocket after historic launch",
-      "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
-      "summary": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
+      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+      "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+      "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
       "source": "Ars Technica",
       "category": "深度科技",
       "icon": "🖥️",
-      "published": "Tue, 01 Dec 2026 21:21:33 +0000"
+      "published": "Thu, 03 Dec 2026 19:28:02 +0000"
+    },
+    {
+      "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
+      "url": "https://sspai.com/post/119984",
+      "summary": "又到年末，一年一度的2026年AppStoreAwards年度应用大奖如期而至。今年，中国大陆地区的AppStore编辑从19款入围作品中选出了五款，四个app奖项分属iPhone、iPad、Mac和 ... 查看全文",
+      "source": "少数派",
+      "category": "数字生活",
+      "icon": "📲",
+      "published": "Thu, 03 Dec 2026 22:05:35 +0800"
+    },
+    {
+      "title": "新玩意 257｜少数派的编辑们最近买了啥？",
+      "url": "https://sspai.com/post/119988",
+      "summary": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ... 查看全文",
+      "source": "少数派",
+      "category": "数字生活",
+      "icon": "📲",
+      "published": "Thu, 03 Dec 2026 20:14:00 +0800"
+    },
+    {
+      "title": "Oura Ring 5 体验：一枚替代不了手表的戒指",
+      "url": "https://sspai.com/post/119957",
+      "summary": "设备换了一代又一代，真正决定生活走向的，始终还是屏幕之外的我自己。 查看全文",
+      "source": "少数派",
+      "category": "数字生活",
+      "icon": "📲",
+      "published": "Thu, 03 Dec 2026 12:01:31 +0800"
+    },
+    {
+      "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
+      "url": "https://sspai.com/post/119930",
+      "summary": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。 查看全文",
+      "source": "少数派",
+      "category": "数字生活",
+      "icon": "📲",
+      "published": "Thu, 03 Dec 2026 07:35:33 +0800"
     },
     {
       "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
@@ -470,42 +506,6 @@
       "category": "数字生活",
       "icon": "📲",
       "published": "Wed, 02 Dec 2026 08:56:16 +0800"
-    },
-    {
-      "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
-      "url": "https://sspai.com/post/119862",
-      "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文",
-      "source": "少数派",
-      "category": "数字生活",
-      "icon": "📲",
-      "published": "Tue, 01 Dec 2026 17:08:45 +0800"
-    },
-    {
-      "title": "往返日本数次，这是我的东京购物地图",
-      "url": "https://sspai.com/post/119848",
-      "summary": "Hello Tokyo，下次我再带着空行李与你相见。 查看全文",
-      "source": "少数派",
-      "category": "数字生活",
-      "icon": "📲",
-      "published": "Tue, 01 Dec 2026 15:00:00 +0800"
-    },
-    {
-      "title": "怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA",
-      "url": "https://sspai.com/post/119006",
-      "summary": "你可能没见过的联想掌上电脑。 查看全文",
-      "source": "少数派",
-      "category": "数字生活",
-      "icon": "📲",
-      "published": "Tue, 01 Dec 2026 10:58:45 +0800"
-    },
-    {
-      "title": "派评 | 近期值得关注的 App",
-      "url": "https://sspai.com/post/119811",
-      "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
-      "source": "少数派",
-      "category": "数字生活",
-      "icon": "📲",
-      "published": "Mon, 30 Nov 2026 17:47:40 +0800"
     }
   ]
 }
