@@ -1,295 +1,322 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T12:19:30.754882+08:00",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T13:47:08.678174+08:00",
   "total": 56,
   "articles": [
     {
-      "title": "Goodbye, Anthropic",
-      "url": "https://verne.sh/goodbye-anthropic/",
+      "title": "\"I can't give you that tokenizer\"",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Sun, 20 Dec 2026 23:50:36 +0000"
+      "published": "Mon, 21 Dec 2026 23:34:20 +0000"
     },
     {
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "title": "Sitting Congress members have ties to Anthropic",
+      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Mon, 21 Dec 2026 00:41:17 +0000"
+      "published": "Tue, 22 Dec 2026 03:33:41 +0000"
     },
     {
-      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Mon, 21 Dec 2026 01:58:31 +0000"
+      "published": "Tue, 22 Dec 2026 02:10:43 +0000"
     },
     {
-      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Mon, 21 Dec 2026 03:14:44 +0000"
+      "published": "Tue, 22 Dec 2026 02:18:16 +0000"
     },
     {
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Sun, 20 Dec 2026 19:52:05 +0000"
+      "published": "Mon, 21 Dec 2026 19:36:02 +0000"
     },
     {
-      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Mon, 21 Dec 2026 00:22:16 +0000"
+      "published": "Tue, 22 Dec 2026 00:09:39 +0000"
     },
     {
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Mon, 21 Dec 2026 01:30:52 +0000"
+      "published": "Mon, 21 Dec 2026 19:52:37 +0000"
     },
     {
-      "title": "Mistral 5 Architecture Notes",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Fri, 18 Dec 2026 14:51:24 +0000"
+      "published": "Tue, 22 Dec 2026 02:25:42 +0000"
     },
     {
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Ch",
       "source": "The Verge",
       "category": "科技资讯",
       "icon": "📱",
-      "published": "2026-12-20T21:03:04-05:00"
+      "published": "2026-12-21T18:05:26-05:00"
     },
     {
-      "title": "The Verge’s 2026 holiday gift guide",
-      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things r",
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+      "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vot",
       "source": "The Verge",
       "category": "科技资讯",
       "icon": "📱",
-      "published": "2026-12-20T13:00:00-05:00"
+      "published": "2026-12-21T17:37:01-05:00"
     },
     {
-      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
-      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
-      "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limite",
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux ",
       "source": "The Verge",
       "category": "科技资讯",
       "icon": "📱",
-      "published": "2026-12-20T09:00:00-05:00"
+      "published": "2026-12-21T16:42:20-05:00"
     },
     {
-      "title": "The US is supercharging car dependency",
-      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
-      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday of",
+      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+      "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+      "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where t",
       "source": "The Verge",
       "category": "科技资讯",
       "icon": "📱",
-      "published": "2026-12-20T08:00:00-05:00"
+      "published": "2026-12-21T15:50:41-05:00"
     },
     {
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathemati",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping w",
       "source": "The Verge",
       "category": "科技资讯",
       "icon": "📱",
-      "published": "2026-12-20T06:59:15-05:00"
+      "published": "2026-12-21T14:00:00-05:00"
     },
     {
-      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, ",
+      "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+      "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
+      "summary": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now, the terrific e-reader is matching its all-time low of $169.99",
       "source": "The Verge",
       "category": "科技资讯",
       "icon": "📱",
-      "published": "2026-12-19T13:00:00-05:00"
+      "published": "2026-12-21T12:57:29-05:00"
     },
     {
-      "title": "The Verge’s 2026 holiday gift guide for kids",
-      "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
-      "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying […]",
+      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+      "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+      "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The c",
       "source": "The Verge",
       "category": "科技资讯",
       "icon": "📱",
-      "published": "2026-12-19T10:00:00-05:00"
+      "published": "2026-12-21T12:22:16-05:00"
     },
     {
-      "title": "The year AI got better, and the backlash got worse",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+      "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+      "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+      "summary": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" show the controller with multiple faceplate styles. The images appear to confirm",
       "source": "The Verge",
       "category": "科技资讯",
       "icon": "📱",
-      "published": "2026-12-19T10:00:00-05:00"
+      "published": "2026-12-21T10:45:26-05:00"
     },
     {
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
       "source": "TechCrunch",
       "category": "创业科技",
       "icon": "🚀",
-      "published": "Mon, 21 Dec 2026 01:00:00 +0000"
+      "published": "Mon, 21 Dec 2026 21:55:48 +0000"
     },
     {
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+      "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
       "source": "TechCrunch",
       "category": "创业科技",
       "icon": "🚀",
-      "published": "Sun, 20 Dec 2026 21:48:42 +0000"
+      "published": "Mon, 21 Dec 2026 21:46:02 +0000"
     },
     {
-      "title": "US Senate passes new chip export controls",
-      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "summary": "The House could take up the bill on Monday.",
+      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+      "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
       "source": "TechCrunch",
       "category": "创业科技",
       "icon": "🚀",
-      "published": "Sun, 20 Dec 2026 21:05:06 +0000"
+      "published": "Mon, 21 Dec 2026 21:41:00 +0000"
     },
     {
-      "title": "The underrated pleasures of an internet radio",
-      "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
-      "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
       "source": "TechCrunch",
       "category": "创业科技",
       "icon": "🚀",
-      "published": "Sun, 20 Dec 2026 18:34:00 +0000"
+      "published": "Mon, 21 Dec 2026 21:35:40 +0000"
     },
     {
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+      "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
       "source": "TechCrunch",
       "category": "创业科技",
       "icon": "🚀",
-      "published": "Sun, 20 Dec 2026 17:26:34 +0000"
+      "published": "Mon, 21 Dec 2026 21:31:09 +0000"
     },
     {
-      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
-      "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
-      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
       "source": "TechCrunch",
       "category": "创业科技",
       "icon": "🚀",
-      "published": "Sun, 20 Dec 2026 17:05:00 +0000"
+      "published": "Mon, 21 Dec 2026 20:14:47 +0000"
     },
     {
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "summary": "Pricing will remain the same for both models.",
       "source": "TechCrunch",
       "category": "创业科技",
       "icon": "🚀",
-      "published": "Sun, 20 Dec 2026 16:10:00 +0000"
+      "published": "Mon, 21 Dec 2026 19:30:00 +0000"
     },
     {
-      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-      "summary": "NYC passed a separate ban on December 12.",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
       "source": "TechCrunch",
       "category": "创业科技",
       "icon": "🚀",
-      "published": "Sat, 19 Dec 2026 21:26:42 +0000"
+      "published": "Mon, 21 Dec 2026 18:13:37 +0000"
     },
     {
-      "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
-      "url": "https://www.wired.com/story/best-atandt-iphone-deal/",
-      "summary": "We looked through the best AT&T iPhone deals to help you get your dream Apple smartphone.",
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
       "source": "Wired",
       "category": "科技文化",
       "icon": "⚡",
-      "published": "Sun, 20 Dec 2026 12:30:00 +0000"
+      "published": "Mon, 21 Dec 2026 21:52:38 +0000"
     },
     {
-      "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
-      "url": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/",
-      "summary": "Tired of AI-polished smartphone photos? Rolling Square’s Await gives you charming, grainy snaps and automates the trip to the print shop.",
+      "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
+      "url": "https://www.wired.com/story/best-tech-gifts-2026/",
+      "summary": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
       "source": "Wired",
       "category": "科技文化",
       "icon": "⚡",
-      "published": "Sun, 20 Dec 2026 12:00:00 +0000"
+      "published": "Mon, 21 Dec 2026 20:15:00 +0000"
     },
     {
-      "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
-      "url": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/",
-      "summary": "BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste.",
+      "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
+      "url": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
+      "summary": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.",
       "source": "Wired",
       "category": "科技文化",
       "icon": "⚡",
-      "published": "Sun, 20 Dec 2026 11:30:00 +0000"
+      "published": "Mon, 21 Dec 2026 18:11:26 +0000"
     },
     {
-      "title": "The Best Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More",
-      "url": "https://www.wired.com/story/best-aer-deals-december-2026/",
-      "summary": "Our favorite commuter, weekend, and travel backpacks are a clean 15 percent off, with fast and free holiday shipping too.",
+      "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+      "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
+      "summary": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.",
       "source": "Wired",
       "category": "科技文化",
       "icon": "⚡",
-      "published": "Sun, 20 Dec 2026 11:15:00 +0000"
+      "published": "Mon, 21 Dec 2026 16:23:31 +0000"
     },
     {
-      "title": "10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds",
-      "url": "https://www.wired.com/story/best-coffee-subscription/",
-      "summary": "We tried dozens of the best coffee subscriptions to find freshly roasted, delicious coffee for every taste.",
+      "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+      "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+      "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
       "source": "Wired",
       "category": "科技文化",
       "icon": "⚡",
-      "published": "Sun, 20 Dec 2026 11:06:00 +0000"
+      "published": "Mon, 21 Dec 2026 12:00:00 +0000"
     },
     {
-      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-      "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+      "title": "Best Smart Chess Boards (2026): Chessnut, Millennium, and More",
+      "url": "https://www.wired.com/story/best-smart-chess-boards/",
+      "summary": "I played the ultimate game of strategy on a variety of smart chess boards to find the best for online and in person matches.",
       "source": "Wired",
       "category": "科技文化",
       "icon": "⚡",
-      "published": "Sun, 20 Dec 2026 10:30:00 +0000"
+      "published": "Mon, 21 Dec 2026 11:45:00 +0000"
     },
     {
-      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-      "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+      "title": "What’s the Winter Solstice? Celebrations, Science, Livestream",
+      "url": "https://www.wired.com/story/winter-solstice/",
+      "summary": "Here’s what happens on the longest night of the year—in the solar system and across different cultures here on Earth.",
       "source": "Wired",
       "category": "科技文化",
       "icon": "⚡",
-      "published": "Sat, 19 Dec 2026 13:00:00 +0000"
+      "published": "Mon, 21 Dec 2026 11:30:00 +0000"
     },
     {
-      "title": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
-      "url": "https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/",
-      "summary": "Denis Villeneuve’s final Dune movie is visually stunning, but both its characters and narrative lack the depth to make it truly epic.",
+      "title": "Rich People Can’t Buy Elections Like They Used To",
+      "url": "https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations/",
+      "summary": "After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.",
       "source": "Wired",
       "category": "科技文化",
       "icon": "⚡",
-      "published": "Sat, 19 Dec 2026 12:30:00 +0000"
+      "published": "Mon, 21 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "title": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated the",
+      "source": "MIT Technology Review",
+      "category": "前沿技术",
+      "icon": "🔬",
+      "published": "Mon, 21 Dec 2026 19:26:41 +0000"
+    },
+    {
+      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+      "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine th",
+      "source": "MIT Technology Review",
+      "category": "前沿技术",
+      "icon": "🔬",
+      "published": "Mon, 21 Dec 2026 13:10:00 +0000"
+    },
+    {
+      "title": "The six worst technologies of 2026",
+      "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+      "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technolog",
+      "source": "MIT Technology Review",
+      "category": "前沿技术",
+      "icon": "🔬",
+      "published": "Mon, 21 Dec 2026 10:00:00 +0000"
     },
     {
       "title": "The Download: Changing Hollywood’s longevity narrative",
@@ -337,103 +364,121 @@
       "published": "Thu, 17 Dec 2026 13:10:00 +0000"
     },
     {
-      "title": "Why is the world so worried about China’s control of rare earths?",
-      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you ",
-      "source": "MIT Technology Review",
-      "category": "前沿技术",
-      "icon": "🔬",
-      "published": "Thu, 17 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "title": "These 10 charts show what changed in AI in 2026",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "summary": "It’s been a crazy year for AI.  The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.  At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with Chi",
-      "source": "MIT Technology Review",
-      "category": "前沿技术",
-      "icon": "🔬",
-      "published": "Thu, 17 Dec 2026 09:40:09 +0000"
-    },
-    {
-      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it.  The internet has never been busier, but at the same time it feels awfully lonely out there. That might b",
-      "source": "MIT Technology Review",
-      "category": "前沿技术",
-      "icon": "🔬",
-      "published": "Wed, 16 Dec 2026 14:10:00 +0000"
-    },
-    {
-      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
-      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
+      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
       "source": "Ars Technica",
       "category": "深度科技",
       "icon": "🖥️",
-      "published": "Sun, 20 Dec 2026 12:05:36 +0000"
+      "published": "Mon, 21 Dec 2026 22:11:56 +0000"
     },
     {
-      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "summary": "Developers are turning free data export into shareable cards.",
       "source": "Ars Technica",
       "category": "深度科技",
       "icon": "🖥️",
-      "published": "Sat, 19 Dec 2026 21:46:30 +0000"
+      "published": "Mon, 21 Dec 2026 21:44:38 +0000"
     },
     {
-      "title": "Trump aims to cement lax methane rules for oil and gas",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+      "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+      "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
       "source": "Ars Technica",
       "category": "深度科技",
       "icon": "🖥️",
-      "published": "Sat, 19 Dec 2026 12:15:32 +0000"
+      "published": "Mon, 21 Dec 2026 21:31:05 +0000"
     },
     {
-      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-      "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
+      "title": "When AI can outthink us, what still makes humans special?",
+      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+      "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
       "source": "Ars Technica",
       "category": "深度科技",
       "icon": "🖥️",
-      "published": "Fri, 18 Dec 2026 23:23:02 +0000"
+      "published": "Mon, 21 Dec 2026 21:08:03 +0000"
     },
     {
-      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
       "source": "Ars Technica",
       "category": "深度科技",
       "icon": "🖥️",
-      "published": "Fri, 18 Dec 2026 22:55:08 +0000"
+      "published": "Mon, 21 Dec 2026 20:29:59 +0000"
     },
     {
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+      "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+      "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
       "source": "Ars Technica",
       "category": "深度科技",
       "icon": "🖥️",
-      "published": "Fri, 18 Dec 2026 21:59:31 +0000"
+      "published": "Mon, 21 Dec 2026 19:11:18 +0000"
     },
     {
-      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-      "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-      "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+      "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+      "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
+      "summary": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
       "source": "Ars Technica",
       "category": "深度科技",
       "icon": "🖥️",
-      "published": "Fri, 18 Dec 2026 21:06:44 +0000"
+      "published": "Mon, 21 Dec 2026 19:08:04 +0000"
     },
     {
-      "title": "State Department takes systems offline amid cybersecurity investigation",
-      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+      "title": "We may have spotted a cluster of the Universe's first stars",
+      "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+      "summary": "The earliest stars were built with little beyond hydrogen and helium.",
       "source": "Ars Technica",
       "category": "深度科技",
       "icon": "🖥️",
-      "published": "Fri, 18 Dec 2026 20:48:59 +0000"
+      "published": "Mon, 21 Dec 2026 16:54:31 +0000"
+    },
+    {
+      "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
+      "url": "https://sspai.com/post/121051",
+      "summary": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？ 查看全文",
+      "source": "少数派",
+      "category": "数字生活",
+      "icon": "📲",
+      "published": "Tue, 22 Dec 2026 11:04:09 +0800"
+    },
+    {
+      "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+      "url": "https://sspai.com/post/121210",
+      "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ... 查看全文",
+      "source": "少数派",
+      "category": "数字生活",
+      "icon": "📲",
+      "published": "Tue, 22 Dec 2026 08:17:49 +0800"
+    },
+    {
+      "title": "派评 | 近期值得关注的 App",
+      "url": "https://sspai.com/post/121178",
+      "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
+      "source": "少数派",
+      "category": "数字生活",
+      "icon": "📲",
+      "published": "Mon, 21 Dec 2026 17:29:33 +0800"
+    },
+    {
+      "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
+      "url": "https://sspai.com/post/120733",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+      "source": "少数派",
+      "category": "数字生活",
+      "icon": "📲",
+      "published": "Mon, 21 Dec 2026 14:57:33 +0800"
+    },
+    {
+      "title": "一起盘算盘算，2026 到底哪家盘划算？",
+      "url": "https://sspai.com/post/121117",
+      "summary": "今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？ 查看全文",
+      "source": "少数派",
+      "category": "数字生活",
+      "icon": "📲",
+      "published": "Mon, 21 Dec 2026 11:30:00 +0800"
     },
     {
       "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
@@ -461,51 +506,6 @@
       "category": "数字生活",
       "icon": "📲",
       "published": "Sat, 19 Dec 2026 15:59:23 +0800"
-    },
-    {
-      "title": "中国古代寺庙认神指南",
-      "url": "https://sspai.com/post/119975",
-      "summary": "说明：本文以中国古代雕塑、艺术史与历史文化为主要讨论对象，旨在介绍佛教造像的时代背景、艺术风格及图像辨识方法。文中涉及的佛教经典、人物与宗教观念，均作为理解古代艺术作品的历史材料加以引用，不代表对相关 ... 查看全文",
-      "source": "少数派",
-      "category": "数字生活",
-      "icon": "📲",
-      "published": "Sat, 19 Dec 2026 15:45:30 +0800"
-    },
-    {
-      "title": "本周看什么 | 最近值得一看的 9 部作品",
-      "url": "https://sspai.com/post/120995",
-      "summary": "☕️TL;DR近期佳作推荐：[韩剧]梦响年代、[电影]沧海琴声、[电影]戴高乐之战：淬炼时代、[韩剧]好搭档2、[美剧]好女儿、[台剧]我们的蓝调时光、[英剧]我是海伦、[真人秀]钢铁女人团3、[综艺 ... 查看全文",
-      "source": "少数派",
-      "category": "数字生活",
-      "icon": "📲",
-      "published": "Fri, 18 Dec 2026 17:41:08 +0800"
-    },
-    {
-      "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
-      "url": "https://sspai.com/prime/story/inside-release-notes-261218",
-      "summary": "iPhone13mini，现（拟）以Android提供考验小屏手机党诚意的时刻（又）到了。2022年，因为找不到合适的屏幕供应商，Pebble创始人EricMigicovsky提出的SmallAndr ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
-      "source": "少数派",
-      "category": "数字生活",
-      "icon": "📲",
-      "published": "Fri, 18 Dec 2026 16:08:34 +0800"
-    },
-    {
-      "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
-      "url": "https://sspai.com/post/119798",
-      "summary": "Lokey 是一款主打离线输入的 iOS 中文输入法，在尽可能还原原生键盘手感的同时，支持自定义词库、本地纠错和多种拼音输入方案。 查看全文",
-      "source": "少数派",
-      "category": "数字生活",
-      "icon": "📲",
-      "published": "Fri, 18 Dec 2026 14:53:18 +0800"
-    },
-    {
-      "title": "11月音乐精选：听这6张专辑，开启新的缘分",
-      "url": "https://sspai.com/post/120946",
-      "summary": "编者注：2026年我们将重启少数派音乐推荐栏目FM3.14，特邀资深音乐从业者及爱好者为大家推荐优质的华语独立、流行音乐，今年我们也很荣幸邀请到老朋友飞傲，为本栏目冠名。飞傲目前拥有品牌以音乐发烧友为 ... 查看全文",
-      "source": "少数派",
-      "category": "数字生活",
-      "icon": "📲",
-      "published": "Fri, 18 Dec 2026 10:48:49 +0800"
     }
   ]
 }
