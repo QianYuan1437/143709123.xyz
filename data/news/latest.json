@@ -1,79 +1,106 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T12:53:52.345785+08:00",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T12:51:33.610471+08:00",
   "total": 56,
   "articles": [
     {
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Wed, 23 Dec 2026 19:17:45 +0000"
+      "published": "Fri, 25 Dec 2026 18:01:56 +0000"
     },
     {
-      "title": "What's New in Ruby 4.1",
-      "url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Fri, 25 Dec 2026 02:58:54 +0000"
+      "published": "Fri, 25 Dec 2026 19:53:20 +0000"
     },
     {
-      "title": "Getting Started with Open Models",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Mon, 21 Dec 2026 14:59:51 +0000"
+      "published": "Sat, 26 Dec 2026 00:39:14 +0000"
     },
     {
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Thu, 24 Dec 2026 19:48:05 +0000"
+      "published": "Fri, 25 Dec 2026 15:49:54 +0000"
     },
     {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "url": "https://calif.io/research/airdrop",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Thu, 24 Dec 2026 21:42:31 +0000"
+      "published": "Fri, 25 Dec 2026 18:32:19 +0000"
     },
     {
-      "title": "Zerotier Data Security Incident",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "title": "150 Years of the Telephone",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Fri, 25 Dec 2026 02:49:27 +0000"
+      "published": "Fri, 25 Dec 2026 22:34:07 +0000"
     },
     {
-      "title": "Tell HN: Merry Christmas",
-      "url": "https://news.ycombinator.com/item?id=51039205",
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Thu, 24 Dec 2026 15:58:26 +0000"
+      "published": "Fri, 25 Dec 2026 23:17:07 +0000"
     },
     {
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Thu, 24 Dec 2026 15:42:51 +0000"
+      "published": "Fri, 25 Dec 2026 20:05:39 +0000"
+    },
+    {
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously s",
+      "source": "The Verge",
+      "category": "科技资讯",
+      "icon": "📱",
+      "published": "2026-12-25T08:00:00-05:00"
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+      "source": "The Verge",
+      "category": "科技资讯",
+      "icon": "📱",
+      "published": "2026-12-25T07:00:00-05:00"
+    },
+    {
+      "title": "Volkswagen is the canary in China’s automotive coal mine",
+      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed t",
+      "source": "The Verge",
+      "category": "科技资讯",
+      "icon": "📱",
+      "published": "2026-12-25T07:00:00-05:00"
     },
     {
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
@@ -121,31 +148,22 @@
       "published": "2026-12-24T07:34:55-05:00"
     },
     {
-      "title": "The night sky is not your server farm",
-      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having",
-      "source": "The Verge",
-      "category": "科技资讯",
-      "icon": "📱",
-      "published": "2026-12-24T07:00:00-05:00"
+      "title": "A look back at the European unicorns of 2026",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "source": "TechCrunch",
+      "category": "创业科技",
+      "icon": "🚀",
+      "published": "Fri, 25 Dec 2026 23:45:00 +0000"
     },
     {
-      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
-      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-      "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other compan",
-      "source": "The Verge",
-      "category": "科技资讯",
-      "icon": "📱",
-      "published": "2026-12-24T06:27:03-05:00"
-    },
-    {
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" Ope",
-      "source": "The Verge",
-      "category": "科技资讯",
-      "icon": "📱",
-      "published": "2026-12-24T05:50:37-05:00"
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "source": "TechCrunch",
+      "category": "创业科技",
+      "icon": "🚀",
+      "published": "Fri, 25 Dec 2026 23:25:29 +0000"
     },
     {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -202,22 +220,58 @@
       "published": "Thu, 24 Dec 2026 13:45:26 +0000"
     },
     {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "source": "TechCrunch",
-      "category": "创业科技",
-      "icon": "🚀",
-      "published": "Wed, 23 Dec 2026 22:19:38 +0000"
+      "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+      "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
+      "summary": "Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid.",
+      "source": "Wired",
+      "category": "科技文化",
+      "icon": "⚡",
+      "published": "Fri, 25 Dec 2026 12:00:00 +0000"
     },
     {
-      "title": "Tesla delivers its first Cybercab to a private customer",
-      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
-      "source": "TechCrunch",
-      "category": "创业科技",
-      "icon": "🚀",
-      "published": "Wed, 23 Dec 2026 19:27:01 +0000"
+      "title": "Element Roku TV Smart Projector Review: Simply Budget",
+      "url": "https://www.wired.com/review/element-roku-tv-smart-projector/",
+      "summary": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy to use.",
+      "source": "Wired",
+      "category": "科技文化",
+      "icon": "⚡",
+      "published": "Fri, 25 Dec 2026 11:15:00 +0000"
+    },
+    {
+      "title": "Folding Phones Finally Broke Through in 2026",
+      "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
+      "summary": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
+      "source": "Wired",
+      "category": "科技文化",
+      "icon": "⚡",
+      "published": "Fri, 25 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
+      "url": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
+      "summary": "In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
+      "source": "Wired",
+      "category": "科技文化",
+      "icon": "⚡",
+      "published": "Fri, 25 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "title": "Everything to Look for When Buying a New Laptop Right Now",
+      "url": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/",
+      "summary": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
+      "source": "Wired",
+      "category": "科技文化",
+      "icon": "⚡",
+      "published": "Fri, 25 Dec 2026 10:30:00 +0000"
+    },
+    {
+      "title": "This Is What a Quantum Guitar Sounds Like",
+      "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
+      "summary": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
+      "source": "Wired",
+      "category": "科技文化",
+      "icon": "⚡",
+      "published": "Fri, 25 Dec 2026 10:00:00 +0000"
     },
     {
       "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
@@ -238,58 +292,13 @@
       "published": "Thu, 24 Dec 2026 11:02:00 +0000"
     },
     {
-      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-      "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
-      "source": "Wired",
-      "category": "科技文化",
-      "icon": "⚡",
-      "published": "Thu, 24 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-      "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
-      "source": "Wired",
-      "category": "科技文化",
-      "icon": "⚡",
-      "published": "Thu, 24 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "title": "KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound",
-      "url": "https://www.wired.com/review/klh-audio-model-four/",
-      "summary": "These floorstanding, organic-sounding speakers offer the design of pricier models without compromising sound quality.",
-      "source": "Wired",
-      "category": "科技文化",
-      "icon": "⚡",
-      "published": "Thu, 24 Dec 2026 10:45:00 +0000"
-    },
-    {
-      "title": "Pebble Index 01 Review: The Smart Ring for Voice Notes",
-      "url": "https://www.wired.com/review/pebble-index-01/",
-      "summary": "No subscription, no charging, and surprisingly reliable transcription make this $99 ring easy to like—despite the limited warranty.",
-      "source": "Wired",
-      "category": "科技文化",
-      "icon": "⚡",
-      "published": "Thu, 24 Dec 2026 10:30:00 +0000"
-    },
-    {
-      "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
-      "url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/",
-      "summary": "Astronomers traced its origins back to “cosmic noon,” a period when star formation was at its peak and half of the galaxies existing today were formed.",
-      "source": "Wired",
-      "category": "科技文化",
-      "icon": "⚡",
-      "published": "Thu, 24 Dec 2026 10:00:00 +0000"
-    },
-    {
-      "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
-      "url": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/",
-      "summary": "The Brooklyn industrial design company spent two years engineering a spring-loaded swing arm to add a fresh, tactile feel to a century-old pocket staple.",
-      "source": "Wired",
-      "category": "科技文化",
-      "icon": "⚡",
-      "published": "Wed, 23 Dec 2026 12:00:00 +0000"
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching ",
+      "source": "MIT Technology Review",
+      "category": "前沿技术",
+      "icon": "🔬",
+      "published": "Fri, 25 Dec 2026 10:00:00 +0000"
     },
     {
       "title": "AI is giving people an extreme case of future shock",
@@ -355,13 +364,13 @@
       "published": "Tue, 22 Dec 2026 13:10:00 +0000"
     },
     {
-      "title": "AI in science: 5 existential questions, answered",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf",
-      "source": "MIT Technology Review",
-      "category": "前沿技术",
-      "icon": "🔬",
-      "published": "Tue, 22 Dec 2026 10:00:00 +0000"
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "summary": "This holiday season, give the gift of repairability.",
+      "source": "Ars Technica",
+      "category": "深度科技",
+      "icon": "🖥️",
+      "published": "Fri, 25 Dec 2026 11:00:28 +0000"
     },
     {
       "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
@@ -427,13 +436,22 @@
       "published": "Wed, 23 Dec 2026 19:00:10 +0000"
     },
     {
-      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "summary": "Without good prompts, AI writes too many words too quickly.",
-      "source": "Ars Technica",
-      "category": "深度科技",
-      "icon": "🖥️",
-      "published": "Wed, 23 Dec 2026 18:30:32 +0000"
+      "title": "本周看什么 | 最近值得一看的 10 部作品",
+      "url": "https://sspai.com/post/121577",
+      "summary": "☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ... 查看全文",
+      "source": "少数派",
+      "category": "数字生活",
+      "icon": "📲",
+      "published": "Fri, 25 Dec 2026 18:03:41 +0800"
+    },
+    {
+      "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+      "url": "https://sspai.com/post/121353",
+      "summary": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ... 查看全文",
+      "source": "少数派",
+      "category": "数字生活",
+      "icon": "📲",
+      "published": "Fri, 25 Dec 2026 15:00:00 +0800"
     },
     {
       "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
@@ -488,24 +506,6 @@
       "category": "数字生活",
       "icon": "📲",
       "published": "Thu, 24 Dec 2026 08:33:12 +0800"
-    },
-    {
-      "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
-      "url": "https://sspai.com/post/120381",
-      "summary": "目标就是用来实现的。计划就是用来完成的。 查看全文",
-      "source": "少数派",
-      "category": "数字生活",
-      "icon": "📲",
-      "published": "Wed, 23 Dec 2026 17:31:30 +0800"
-    },
-    {
-      "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
-      "url": "https://sspai.com/post/119597",
-      "summary": "从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。 查看全文",
-      "source": "少数派",
-      "category": "数字生活",
-      "icon": "📲",
-      "published": "Wed, 23 Dec 2026 14:49:49 +0800"
     }
   ]
 }
