@@ -17,9 +17,9 @@
       <div class="wrap bar">
         <a class="brand" href="/"><img src="mark.svg" width="33" height="33" alt="">QianYuan1437</a>
         <nav aria-label="导航链接">
-          <a href="https://qianyuan1437.github.io/">仓库目录 <span>↗</span></a>
-          <a href="https://github.com/QianYuan1437">GitHub <span>↗</span></a>
-          <button class="tool settings" aria-haspopup="dialog" data-icon="settings">设置</button>
+          <a href="https://qianyuan1437.github.io/">仓库目录</a>
+          <a href="https://github.com/QianYuan1437">GitHub</a>
+          <button class="tool settings" aria-haspopup="dialog" data-icon="settings"><span>设置</span></button>
         </nav>
       </div>
     </header>
@@ -77,32 +77,34 @@
         <h2 id="settingsTitle">导航设置</h2>
         <button class="tool" aria-label="关闭设置" data-icon="close"></button>
       </div>
-      <fieldset>
-        <legend>外观</legend>
-        <div class="choices themes">
-          <label><input type="radio" name="theme" value="system"><span data-icon="system">跟随系统</span></label>
-          <label><input type="radio" name="theme" value="light"><span data-icon="light">浅色</span></label>
-          <label><input type="radio" name="theme" value="dark"><span data-icon="dark">深色</span></label>
-        </div>
-      </fieldset>
-      <fieldset>
-        <legend>强调色</legend>
-        <div class="choices swatches">
-          <label><input type="radio" name="accent" value="jade"><span>松绿</span></label>
-          <label><input type="radio" name="accent" value="blue"><span>靛蓝</span></label>
-          <label><input type="radio" name="accent" value="violet"><span>藤紫</span></label>
-          <label><input type="radio" name="accent" value="amber"><span>琥珀</span></label>
-        </div>
-      </fieldset>
-      <fieldset>
-        <legend>打开项目的方式</legend>
-        <div class="choices modes">
-          <label><input type="radio" name="opening" value="tab"><span data-icon="external">新标签页</span></label>
-          <label><input type="radio" name="opening" value="sidebar"><span data-icon="panel">站内侧栏</span></label>
-        </div>
-        <p>侧栏模式下可在当前页面切换项目。若站点显示空白或功能受限，请点击「独立打开」。</p>
-      </fieldset>
-      <p id="saveStatus" role="status">设置自动保存在当前浏览器，主题仅影响导航页和侧栏。</p>
+      <div class="preference-body">
+        <fieldset>
+          <legend>外观模式</legend>
+          <div class="choices themes">
+            <label><input type="radio" name="theme" value="system"><span><i class="preview system" aria-hidden="true"></i>跟随系统</span></label>
+            <label><input type="radio" name="theme" value="light"><span><i class="preview light" aria-hidden="true"></i>浅色</span></label>
+            <label><input type="radio" name="theme" value="dark"><span><i class="preview dark" aria-hidden="true"></i>深色</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>强调色</legend>
+          <div class="choices swatches">
+            <label><input type="radio" name="accent" value="jade"><span><i class="swatch" aria-hidden="true"></i>松绿</span></label>
+            <label><input type="radio" name="accent" value="blue"><span><i class="swatch" aria-hidden="true"></i>靛蓝</span></label>
+            <label><input type="radio" name="accent" value="violet"><span><i class="swatch" aria-hidden="true"></i>藤紫</span></label>
+            <label><input type="radio" name="accent" value="amber"><span><i class="swatch" aria-hidden="true"></i>琥珀</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>项目打开方式</legend>
+          <div class="choices modes">
+            <label><input type="radio" name="opening" aria-describedby="modeHelp" value="tab"><span data-icon="external">新标签页</span></label>
+            <label><input type="radio" name="opening" aria-describedby="modeHelp" value="sidebar"><span data-icon="panel">站内侧栏</span></label>
+          </div>
+          <p id="modeHelp">选择站内侧栏，可在当前页面切换项目。</p>
+        </fieldset>
+        <p id="saveStatus" role="status">外观仅影响导航和侧栏，设置自动保存在本机。</p>
+      </div>
       <div class="actions">
         <button id="reset" type="button" class="tool" data-icon="reload">恢复默认</button>
         <button class="done">完成</button>

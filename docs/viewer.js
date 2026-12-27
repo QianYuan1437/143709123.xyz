@@ -3,9 +3,6 @@
 Object.assign(icons, {
   settings: "M3 6h4m5 0h9M3 18h9m5 0h4M7 6a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0M12 18a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0",
   close: "m6 6 12 12M6 18 18 6",
-  system: "M3 4h18v13H3z M12 17v4 M8 21h8",
-  light: "M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5M18.5 18.5 20 20M4 20l1.5-1.5M18.5 5.5 20 4",
-  dark: "M21 14A9.3 9.3 0 0 1 10 3a9 9 0 1 0 11 11Z",
   panel: "M3 4h18v16H3z M9 4v16 M5.5 8h1m-1 4h1",
   external: "M14 4h6v6M20 4l-9 9M10 5H4v15h15v-6",
   home: "m3 11 9-8 9 8M5 10v11h5v-7h4v7h5V10",
@@ -15,7 +12,13 @@ for (const el of document.querySelectorAll("[data-icon]")) el.prepend(icon(el.da
 
 const dialog = $("preferences");
 const form = dialog.querySelector("form");
+function updateModeHelp() {
+  $("modeHelp").textContent = preferences.opening === "sidebar"
+    ? "在当前页切换项目，也可选「独立打开」。"
+    : "每个项目在新标签页打开，导航页保持不变。";
+}
 function showPreferences() {
+  updateModeHelp();
   for (const [key,value] of Object.entries(preferences)) form.elements[key].value = value;
 }
 function savePreferences() {
@@ -35,6 +38,7 @@ for (const button of document.querySelectorAll(".settings")) {
 form.onchange = event => {
   const input = event.target;
   preferences[input.name] = input.value;
+  updateModeHelp();
   savePreferences();
 };
 $("reset").onclick = () => {

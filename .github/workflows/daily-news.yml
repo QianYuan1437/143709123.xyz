@@ -10,6 +10,7 @@ on:
       - main
     paths:
       - 'docs/**'
+      - 'scripts/build_directory.py'
       - '.github/workflows/daily-news.yml'
 
 permissions:
@@ -62,6 +63,9 @@ jobs:
           git add data/news/ docs/TechNews/
           git diff --cached --quiet || git commit -m "📰 自动更新：$(date -u '+%Y-%m-%d') 科技日报"
           git push
+
+      - name: 将首页样式和脚本打包到同一个 HTML 文件
+        run: python3 -B scripts/build_directory.py --deploy
 
       - name: 上传 Pages 构建产物
         uses: actions/upload-pages-artifact@v3

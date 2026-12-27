@@ -2,15 +2,25 @@
 const { chromium } = require(process.env.PLAYWRIGHT_CORE || "playwright-core");
 const assert = require("node:assert/strict");
 const path = require("node:path");
+const { execFileSync } = require("node:child_process");
+const publishedHTML = execFileSync(process.env.PYTHON || "python", [
+  "-B", path.join(__dirname, "../scripts/build_directory.py"), "--stdout"
+]);
 const origin = "https://143709123.xyz";
 const assets = ["/index.html", "/mark.svg", "/directory.css", "/preferences.js", "/directory.js", "/viewer.js"];
 
-async function check(browser, width) {
-  const context = await browser.newContext({ viewport:{width,height:800}, colorScheme:"light" });
+async function check(browser, width, published) {
+  const context = await browser.newContext({ viewport:{width,height:width === 320 ? 560 : 750}, colorScheme:"light", hasTouch:width < 500 });
   await context.route("**/*", route => {
     const url = new URL(route.request().url());
     if (url.origin === origin) {
       const asset = url.pathname === "/" ? "/index.html" : url.pathname;
+      // An old /directory.css could stay in the browser up to four hours.
+      // A deployed document must work even if all those cached assets are stale.
+      if (published && asset === "/index.html") {
+        return route.fulfill({body:publishedHTML, contentType:"text/html; charset=utf-8"});
+      }
+      if (published && asset !== "/mark.svg") return route.fulfill({body:"",status:410});
       if (assets.includes(asset)) return route.fulfill({path:path.join(__dirname,"../docs",asset)});
     }
     if (url.hostname === "api.github.com" || url.pathname === "/repos-data.json") {
@@ -31,6 +41,31 @@ async function check(browser, width) {
   await (await popup).close();
   await at(".pin").first().click();
   await at("nav .settings").click();
+  const geometry = await page.evaluate(() => {
+    const center = el => {
+      const rect = el.getBoundingClientRect();
+      return rect.y + rect.height / 2;
+    };
+    const centers = selector => [...document.querySelectorAll(selector)].map(center);
+    const offset = selector => Math.max(...centers(selector)) - Math.min(...centers(selector));
+    const dialog = document.querySelector("#preferences");
+    return {
+      close:offset(".heading h2, .heading button"),
+      menu:offset("nav a, nav .settings svg, nav .settings span"),
+      arrows:document.querySelector("nav").textContent.includes("↗"),
+      fields:getComputedStyle(dialog.querySelector("fieldset")).borderTopWidth,
+      overflow:dialog.scrollWidth > dialog.clientWidth || dialog.scrollHeight > dialog.clientHeight,
+      previews:document.querySelectorAll(".themes .preview").length
+    };
+  });
+  assert(geometry.close <= 1 && geometry.menu <= 1, JSON.stringify(geometry));
+  assert.equal(geometry.arrows,false);
+  assert.equal(geometry.fields,"0px");
+  assert.equal(geometry.overflow,false);
+  assert.equal(geometry.previews,3);
+  await at("input[value=system]").focus();
+  await page.keyboard.press("ArrowRight");
+  assert(await at("input[value=light]").isChecked());
   for (const value of ["dark", "blue", "sidebar"]) await at("input[value=" + value + "]").check();
   await at(".done").click();
   await page.reload();
@@ -59,6 +94,7 @@ async function check(browser, width) {
   await at("#reset").click();
   assert(await at("input[value=tab]").isChecked());
   await page.keyboard.press("Escape");
+  assert(await at("nav .settings").evaluate(el => el === document.activeElement));
   assert.equal(await at(".pin").first().getAttribute("aria-pressed"),"true");
   await page.emulateMedia({colorScheme:"dark"});
   await page.waitForFunction(() => document.documentElement.dataset.theme === "dark");
@@ -69,9 +105,10 @@ async function check(browser, width) {
 (async () => {
   const browser = await chromium.launch({channel:"chrome"});
   try {
-    for (const width of [1280,375,320]) {
-      await check(browser,width);
-      console.log("Passed",width);
+    for (const width of [1210,375,320]) {
+      await check(browser,width,false);
+      await check(browser,width,true);
+      console.log("Passed source + deployment",width);
     }
   } finally {
     await browser.close();
