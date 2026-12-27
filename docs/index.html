@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
   <meta name="description" content="QianYuan1437 的项目导航，直达机器人与控制课程、论文追踪、个人软件与在线工具。">
   <title>项目导航 · QianYuan1437</title>
   <link rel="icon" href="mark.svg">
@@ -44,31 +44,43 @@
   </div>
 
   <div id="viewer" hidden>
-    <div id="shade" hidden></div>
-    <aside id="sidebar" aria-label="切换项目">
-      <div class="side-head">
-        <img src="mark.svg" width="29" height="29" alt="">
-        项目导航
-        <button id="hideSidebar" class="tool" aria-label="收起侧栏" title="收起侧栏" data-icon="close"></button>
+    <header id="viewerHeader" class="toolbar">
+      <div class="toolbar-start">
+        <button id="toggleSidebar" class="tool" aria-label="展开侧栏" aria-controls="sidebar" aria-expanded="false" data-icon="panel"></button>
+        <button id="home" class="tool" aria-label="返回导航" title="返回导航" data-icon="home">
+          <img src="mark.svg" width="28" height="28" alt="">
+          <span>项目导航</span>
+        </button>
       </div>
-      <label class="search">
-        <input id="sideSearch" type="search" aria-label="搜索侧栏项目" placeholder="搜索项目…" autocomplete="off">
-        <kbd>/</kbd>
-      </label>
-      <div id="siteList"></div>
-    </aside>
-    <main id="workspace">
-      <header class="toolbar">
-        <button id="toggleSidebar" class="tool" aria-label="切换侧栏" aria-controls="sidebar" title="切换侧栏" data-icon="panel"></button>
-        <button id="home" class="tool" aria-label="返回导航" title="返回导航" data-icon="home"><span>返回导航</span></button>
+      <div class="location">
+        <span id="currentGroup"></span>
         <h1 id="currentTitle" tabindex="-1"></h1>
-        <button id="reload" class="tool" aria-label="重新加载" title="重新加载" data-icon="reload"></button>
-        <button class="tool settings" aria-haspopup="dialog" aria-label="设置" title="设置" data-icon="settings"></button>
-        <a id="external" class="tool" target="_blank" rel="noopener" title="若内容空白，请独立打开" data-icon="external">独立打开</a>
-      </header>
-      <div id="loadStatus" role="status" hidden></div>
-      <div id="frameHost"></div>
-    </main>
+      </div>
+      <div class="toolbar-end">
+        <button id="reload" class="tool" aria-label="重新加载" title="重新加载" data-icon="reload"><span>刷新</span></button>
+        <button class="tool settings" aria-haspopup="dialog" aria-label="设置" title="设置" data-icon="settings"><span>设置</span></button>
+        <a id="external" class="tool" target="_blank" rel="noopener" aria-label="独立打开" title="独立打开" data-icon="external"><span>独立打开</span></a>
+      </div>
+    </header>
+    <div class="viewer-body">
+      <div id="shade" hidden></div>
+      <aside id="sidebar" aria-label="切换项目" hidden>
+        <div class="side-head">
+          <img src="mark.svg" width="28" height="28" alt="">
+          <span>项目导航</span>
+          <button id="hideSidebar" class="tool" aria-label="关闭侧栏" title="关闭侧栏" data-icon="close"></button>
+        </div>
+        <label class="search" data-icon="search">
+          <input id="sideSearch" type="search" aria-label="搜索侧栏项目" placeholder="搜索项目…" autocomplete="off" aria-controls="siteList">
+          <kbd aria-hidden="true">/</kbd>
+        </label>
+        <div id="siteList"></div>
+      </aside>
+      <main id="workspace">
+        <div id="loadStatus" role="status" hidden></div>
+        <div id="frameHost"></div>
+      </main>
+    </div>
   </div>
 
   <dialog id="preferences" aria-labelledby="settingsTitle">

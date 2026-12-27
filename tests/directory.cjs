@@ -9,6 +9,68 @@ const publishedHTML = execFileSync(process.env.PYTHON || "python", [
 const origin = "https://143709123.xyz";
 const assets = ["/index.html", "/mark.svg", "/directory.css", "/preferences.js", "/directory.js", "/viewer.js"];
 
+async function checkViewer(page, width, published) {
+  const at = selector => page.locator(selector);
+  const toggle = at("#toggleSidebar");
+  const frame = await at("iframe").elementHandle();
+  const mobile = width <= 800;
+  const layout = await page.evaluate(() => {
+    const bar = document.querySelector(".toolbar");
+    const bounds = selector => [...bar.querySelectorAll(selector)]
+      .map(el => el.getBoundingClientRect()).filter(r => r.width);
+    const centers = bounds("svg, img, span, #currentTitle").map(r => r.y + r.height / 2);
+    return {
+      offset:Math.max(...centers) - Math.min(...centers),
+      overflow:bar.scrollWidth > bar.clientWidth,
+      target:Math.min(...bounds(".tool").map(r => Math.min(r.width,r.height)))
+    };
+  });
+  assert(layout.offset <= 1 && !layout.overflow && layout.target >= (mobile ? 44 : 40),JSON.stringify(layout));
+  const x = (await toggle.boundingBox()).x;
+  await toggle.click();
+  if (mobile) {
+    assert.equal(await at("#sidebar").getAttribute("aria-modal"),"true");
+    assert.equal(await at("#workspace[inert], #viewerHeader[inert]").count(),2);
+    await page.keyboard.press("Escape");
+    assert(await toggle.evaluate(el => el === document.activeElement));
+  }
+  assert(await at("#sidebar").isHidden());
+  assert.equal((await at("iframe").boundingBox()).width,width);
+  assert.equal((await toggle.boundingBox()).x,x);
+  await toggle.click();
+  assert(await frame.evaluate(el => el === document.querySelector("iframe")));
+  assert(await at("#siteList [aria-current=page] svg").isVisible());
+  const colors = await at("#siteList a:not([aria-current]) .mini").evaluateAll(items =>
+    new Set(items.map(el => getComputedStyle(el).color)).size);
+  assert(colors >= 4);
+  if (!mobile) {
+    assert.equal((await at(".toolbar-start").boundingBox()).width,(await at("#sidebar").boundingBox()).width);
+    if (published) {
+      const accents = new Set();
+      await at(".toolbar .settings").click();
+      for (const value of ["jade","violet","amber","blue"]) {
+        await at("input[value=" + value + "]").check();
+        const background = el => getComputedStyle(el).backgroundColor;
+        const color = await at("#external").evaluate(background);
+        assert.equal(await at("#siteList [aria-current] .mini").evaluate(background),color);
+        accents.add(color);
+      }
+      assert.equal(accents.size,4);
+      await at(".done").click();
+      await toggle.click();
+      await page.reload();
+      await at("#viewerHeader").waitFor();
+      assert(await at("#sidebar").isHidden());
+      await page.setViewportSize({width:800,height:640});
+      await toggle.click();
+      await at("#sidebar[aria-modal]").waitFor();
+      await page.setViewportSize({width,height:750});
+      await at("#sidebar").waitFor({state:"hidden"});
+      await toggle.click();
+    }
+  }
+}
+
 async function check(browser, width, published) {
   const context = await browser.newContext({ viewport:{width,height:width === 320 ? 560 : 750}, colorScheme:"light", hasTouch:width < 500 });
   await context.route("**/*", route => {
@@ -75,7 +137,7 @@ async function check(browser, width, published) {
   await page.frameLocator("iframe").getByText("Project").waitFor();
   assert.equal(context.pages().length,1);
   assert.equal(await at("#sidebar").isVisible(),width > 800);
-  if (width <= 800) await at("#toggleSidebar").click();
+  await checkViewer(page,width,published);
   assert.equal(await at("#siteList h2").first().textContent(),"收藏");
   await at("#sideSearch").fill("CBF");
   await at("#siteList [data-repo=IEEECBF]").click();
