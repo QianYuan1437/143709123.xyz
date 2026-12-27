@@ -6,8 +6,6 @@
 """
 
 import json
-import os
-import re
 import time
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
@@ -135,10 +133,47 @@ def fetch_all_news() -> list:
     return all_articles
 
 
-def save_news(articles: list, output_dir: Path):
+def shared_news(today: str):
+    """Only reuse a complete Beijing-day snapshot from the public TechNews repository."""
+    url = "https://raw.githubusercontent.com/QianYuan1437/TechNews/main/data/news/latest.json"
+    try:
+        response = requests.get(url, timeout=15)
+        response.raise_for_status()
+        data = response.json()
+        articles = data["articles"]
+        timestamp = datetime.fromisoformat(data["generated_at"])
+        if (data["date"] == today and timestamp.tzinfo is not None
+                and timestamp.astimezone(CST).date().isoformat() == today
+                and isinstance(articles, list) and articles and len(articles) == data["total"]
+                and all(isinstance(a, dict) and isinstance(a.get("title"), str)
+                        and a["title"] and isinstance(a.get("url"), str)
+                        and a["url"].startswith(("https://", "http://"))
+                        and all(isinstance(a.get(k, ""), str)
+                                for k in ("category", "source", "icon", "summary"))
+                        for a in articles)):
+            return articles, timestamp.astimezone(CST)
+    except (requests.RequestException, ValueError, KeyError, TypeError) as exc:
+        print(f"[WARN] TechNews 不可用: {exc}")
+    return None
+
+
+def update_news(output_dir: Path):
+    shared = shared_news(datetime.now(CST).date().isoformat())
+    if shared:
+        print("使用 TechNews 今日数据")
+        articles, timestamp = shared
+    else:
+        print("TechNews 今日数据不可用，改用 RSS")
+        articles, timestamp = fetch_all_news(), None
+    if not articles:
+        raise RuntimeError("无有效新闻，保留上一次发布")
+    return save_news(articles, output_dir, timestamp)
+
+
+def save_news(articles: list, output_dir: Path, timestamp=None):
     """保存新闻数据"""
     output_dir.mkdir(parents=True, exist_ok=True)
-    now = datetime.now(CST)
+    now = timestamp or datetime.now(CST)
     date_str = now.strftime("%Y-%m-%d")
 
     data = {
@@ -183,8 +218,4 @@ def update_index(output_dir: Path, new_date: str):
 
 
 if __name__ == "__main__":
-    print("🚀 开始抓取科技新闻...")
-    data_dir = Path("data/news")
-    articles = fetch_all_news()
-    date_str = save_news(articles, data_dir)
-    print(f"📅 {date_str} 新闻抓取完成，共 {len(articles)} 条")
+    update_news(Path("data/news"))

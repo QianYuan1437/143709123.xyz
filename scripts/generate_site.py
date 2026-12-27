@@ -7,6 +7,7 @@
 
 import json
 import shutil
+from html import escape
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
@@ -44,11 +45,12 @@ def group_by_category(articles: list) -> dict:
 
 
 def render_article_card(a: dict) -> str:
-    title = a.get("title", "").replace("<", "&lt;").replace(">", "&gt;")
-    url = a.get("url", "#")
-    summary = a.get("summary", "").replace("<", "&lt;").replace(">", "&gt;")
-    source = a.get("source", "")
-    icon = a.get("icon", "📰")
+    title = escape(a.get("title", ""))
+    url = a.get("url", "")
+    url = escape(url) if url.startswith(("https://", "http://")) else "#"
+    summary = escape(a.get("summary", ""))
+    source = escape(a.get("source", ""))
+    icon = escape(a.get("icon", "📰"))
     summary_html = f'<p class="summary">{summary}</p>' if summary else ""
     return f"""
     <article class="card">
@@ -62,7 +64,7 @@ def render_category_section(category: str, articles: list) -> str:
     cards = "".join(render_article_card(a) for a in articles)
     return f"""
   <section class="category-section">
-    <h2 class="category-title">{category} <span class="count">({len(articles)})</span></h2>
+    <h2 class="category-title">{escape(category)} <span class="count">({len(articles)})</span></h2>
     <div class="cards-grid">{cards}
     </div>
   </section>"""
@@ -101,7 +103,7 @@ def render_page(data: dict, dates: list, out_path: Path):
   <header class="site-header">
     <div class="header-inner">
       <div class="logo">📡 科技日报</div>
-      <p class="tagline">每日科技圈精选资讯 · 北京时间早 8 点更新</p>
+      <p class="tagline">每日科技圈精选资讯 · <a href="/" style="color:inherit">返回项目导航</a></p>
     </div>
   </header>
 

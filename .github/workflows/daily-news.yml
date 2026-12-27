@@ -2,14 +2,15 @@ name: 每日科技新闻更新
 
 on:
   schedule:
-    # 北京时间每天早 8:00 = UTC 00:00
-    - cron: '0 0 * * *'
+    # 北京时间 08:47，错开上游 TechNews 的 08:00 任务
+    - cron: '47 0 * * *'
   workflow_dispatch:
   push:
     branches:
       - main
     paths:
       - 'docs/**'
+      - '.github/workflows/daily-news.yml'
 
 permissions:
   contents: write
@@ -30,29 +31,35 @@ jobs:
     steps:
       - name: 检出代码
         uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
 
       - name: 设置 Python 环境
+        if: github.event_name != 'push'
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-          cache: 'pip'
 
       - name: 安装依赖
-        run: pip install -r requirements.txt
+        if: github.event_name != 'push'
+        run: pip install --no-cache-dir -r requirements.txt
+
+      - name: 测试日报同步
+        if: github.event_name != 'push'
+        run: python -B -m unittest discover -s scripts -p 'test_*.py'
 
       - name: 抓取今日新闻
+        if: github.event_name != 'push'
         run: python scripts/fetch_news.py
 
       - name: 生成静态网站
+        if: github.event_name != 'push'
         run: python scripts/generate_site.py
 
       - name: 提交新闻数据
+        if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/ docs/
+          git add data/news/ docs/TechNews/
           git diff --cached --quiet || git commit -m "📰 自动更新：$(date -u '+%Y-%m-%d') 科技日报"
           git push
 

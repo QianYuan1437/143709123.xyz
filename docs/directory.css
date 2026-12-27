@@ -1,0 +1,72 @@
+* { box-sizing:border-box }
+:root { --ink:#182b29; --muted:#596b69; --green:#124f47; --rule:#dbe2de }
+body { margin:0; background:#f6f8f5; color:var(--ink); font:15px/1.55 system-ui,"PingFang SC","Microsoft YaHei",sans-serif }
+.wrap { width:min(1136px,90%); margin:auto }
+a { text-decoration:none; color:inherit }
+a:hover { color:#087662 }
+button,input { font:inherit; color:inherit }
+button { cursor:pointer; border:0; background:transparent }
+:focus-visible { outline:3px solid #309981; outline-offset:3px }
+svg { width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round }
+header { background:#fff; border-bottom:1px solid var(--rule) }
+.bar,nav,.brand,.intro,.search,#tabs,h2,footer { display:flex; align-items:center }
+.bar,.intro,footer { justify-content:space-between }
+.bar { height:70px }
+.brand { font-size:18px; font-weight:720; letter-spacing:-.6px; gap:10px }
+nav { gap:28px; font-size:14px; font-weight:550 }
+nav span { color:#657873 }
+.intro { margin:46px 0 28px; gap:24px }
+h1 { font-size:clamp(32px,3.4vw,44px); letter-spacing:-.035em; line-height:1.22; margin:0 }
+#summary { margin:10px 0 0; color:var(--muted); font-size:14px }
+.search { width:min(414px,46%); gap:12px; color:var(--muted); background:white; border-radius:12px; border:1px solid #cdd9d2; padding:0 16px; box-shadow:0 2px 4px #243d3510 }
+.search:focus-within { border-color:#378573; box-shadow:0 0 0 3px #31846b1a }
+.search input { background:transparent; border:0; flex:1; min-width:0; padding:14px 0; outline:none; color:var(--ink); font-size:16px }
+kbd { border:1px solid var(--rule); border-radius:5px; font:14px monospace; padding:2px 7px }
+#tabs { gap:6px; flex-wrap:wrap; padding-bottom:20px; border-bottom:1px solid var(--rule) }
+#tabs button { font-size:14px; padding:8px 17px; border-radius:30px; color:#435955; font-weight:550; display:flex; align-items:center; gap:6px }
+#tabs button:hover,.pin:hover { background:#e4ece6 }
+#tabs button[aria-pressed=true] { background:var(--green); color:#fff }
+#tabs svg { width:16px; height:16px }
+section { margin-top:32px; --tone:#18675b; --tint:#dfefe8 }
+section[data-kind="学习笔记"] { --tone:#375e9a; --tint:#e2ebfb }
+section[data-kind="软件工具"] { --tone:#754ca0; --tint:#eee6fa }
+section[data-kind="机器人"] { --tone:#96502c; --tint:#f8e9dc }
+section[data-kind="阅读资讯"] { --tone:#8a5632; --tint:#f7efdc }
+h2 { margin:0 0 14px; gap:10px; font-size:20px; letter-spacing:-.4px }
+h2 svg { color:var(--tone); width:22px; height:22px }
+h2 small { color:var(--muted); font:14px ui-monospace,monospace; margin-left:1px }
+.grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:13px }
+article { position:relative; background:white; border:1px solid var(--rule); border-radius:14px; transition:border-color .15s, box-shadow .15s }
+article:hover { border-color:var(--tone); box-shadow:0 4px 15px #132f2210 }
+.project { display:flex; gap:14px; padding:20px 42px 20px 18px; align-items:flex-start; height:100%; border-radius:inherit }
+.project:hover { color:var(--tone) }
+.symbol { flex:none; background:var(--tint); color:var(--tone); border-radius:11px; width:42px; height:42px; display:grid; place-items:center; font:bold 17px/1 "Segoe UI",sans-serif; letter-spacing:-.5px }
+.copy { min-width:0; overflow-wrap:anywhere }
+strong { font-size:17px; line-height:1.4; letter-spacing:-.25px }
+.description { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden; margin-top:5px; font-size:13px; color:var(--muted) }
+.pin { position:absolute; top:10px; right:7px; width:36px; height:36px; border-radius:50%; display:grid; place-items:center; color:#84938d }
+.pin svg { width:18px; height:18px }
+.pin[aria-pressed=true] { color:#b87509 }
+.pin[aria-pressed=true] svg { fill:#ffda83 }
+#empty { padding:58px 0; text-align:center; color:var(--muted) }
+footer.wrap { margin:54px auto 0; padding:22px 0 30px; border-top:1px solid var(--rule); color:var(--muted); font-size:13px; gap:10px; flex-wrap:wrap }
+@media(max-width:1000px) { .grid { grid-template-columns:repeat(2,minmax(0,1fr)) } }
+@media(max-width:700px) {
+  .wrap { width:92% }
+  .bar { height:58px }
+  .brand { font-size:15px; gap:6px }
+  .brand img { width:27px; height:27px }
+  nav { gap:13px; font-size:13px }
+  nav span,kbd { display:none }
+  .intro { margin:28px 0 17px; display:block }
+  .search { width:100%; margin-top:17px }
+  .search input { padding:11px 0 }
+  #tabs { gap:4px; padding-bottom:14px }
+  #tabs button { padding:6px 10px; font-size:13px }
+  section { margin-top:22px }
+  h2 { font-size:18px; margin-bottom:10px }
+  .grid { grid-template-columns:1fr; gap:9px }
+  .project { padding:16px 40px 16px 14px }
+  strong { font-size:16px }
+  .pin { top:7px; right:3px }
+}
