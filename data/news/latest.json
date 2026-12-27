@@ -1,79 +1,97 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T12:51:33.610471+08:00",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T12:39:20.242950+08:00",
   "total": 56,
   "articles": [
     {
-      "title": "Freenet 1.0",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Fri, 25 Dec 2026 18:01:56 +0000"
+      "published": "Sat, 26 Dec 2026 16:19:19 +0000"
     },
     {
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51053147",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Fri, 25 Dec 2026 19:53:20 +0000"
+      "published": "Sat, 26 Dec 2026 20:01:22 +0000"
     },
     {
-      "title": "Thin NbP wires outperform copper in computer chips",
-      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Sat, 26 Dec 2026 00:39:14 +0000"
+      "published": "Sun, 27 Dec 2026 02:28:47 +0000"
     },
     {
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop/",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Fri, 25 Dec 2026 15:49:54 +0000"
+      "published": "Sat, 26 Dec 2026 15:10:46 +0000"
     },
     {
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "url": "https://ukpirateradio.co.uk/",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Fri, 25 Dec 2026 18:32:19 +0000"
+      "published": "Sat, 26 Dec 2026 20:44:20 +0000"
     },
     {
-      "title": "150 Years of the Telephone",
-      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Fri, 25 Dec 2026 22:34:07 +0000"
+      "published": "Sat, 26 Dec 2026 21:18:28 +0000"
     },
     {
-      "title": "Evil Attractor States in LLMs",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "title": "I Used to Place Every Brick",
+      "url": "https://zacksiri.dev/posts/i-used-to-place-every-brick/",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Fri, 25 Dec 2026 23:17:07 +0000"
+      "published": "Thu, 24 Dec 2026 13:34:21 +0000"
     },
     {
-      "title": "I Built a Ruby Compiler",
-      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
       "summary": "Comments",
       "source": "Hacker News",
       "category": "综合科技",
       "icon": "🔶",
-      "published": "Fri, 25 Dec 2026 20:05:39 +0000"
+      "published": "Sat, 26 Dec 2026 00:31:37 +0000"
+    },
+    {
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining com",
+      "source": "The Verge",
+      "category": "科技资讯",
+      "icon": "📱",
+      "published": "2026-12-26T08:00:00-05:00"
+    },
+    {
+      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027",
+      "source": "The Verge",
+      "category": "科技资讯",
+      "icon": "📱",
+      "published": "2026-12-26T07:00:00-05:00"
     },
     {
       "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
@@ -130,22 +148,49 @@
       "published": "2026-12-24T08:08:03-05:00"
     },
     {
-      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-      "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-      "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For inst",
-      "source": "The Verge",
-      "category": "科技资讯",
-      "icon": "📱",
-      "published": "2026-12-24T08:00:00-05:00"
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "source": "TechCrunch",
+      "category": "创业科技",
+      "icon": "🚀",
+      "published": "Sat, 26 Dec 2026 21:30:32 +0000"
     },
     {
-      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-      "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to im",
-      "source": "The Verge",
-      "category": "科技资讯",
-      "icon": "📱",
-      "published": "2026-12-24T07:34:55-05:00"
+      "title": "It’s a tough time for influencers",
+      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+      "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+      "source": "TechCrunch",
+      "category": "创业科技",
+      "icon": "🚀",
+      "published": "Sat, 26 Dec 2026 20:56:38 +0000"
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "source": "TechCrunch",
+      "category": "创业科技",
+      "icon": "🚀",
+      "published": "Sat, 26 Dec 2026 18:25:12 +0000"
+    },
+    {
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "source": "TechCrunch",
+      "category": "创业科技",
+      "icon": "🚀",
+      "published": "Sat, 26 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+      "source": "TechCrunch",
+      "category": "创业科技",
+      "icon": "🚀",
+      "published": "Sat, 26 Dec 2026 15:00:00 +0000"
     },
     {
       "title": "A look back at the European unicorns of 2026",
@@ -175,121 +220,76 @@
       "published": "Thu, 24 Dec 2026 22:32:42 +0000"
     },
     {
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-      "source": "TechCrunch",
-      "category": "创业科技",
-      "icon": "🚀",
-      "published": "Thu, 24 Dec 2026 16:38:02 +0000"
-    },
-    {
-      "title": "Why tech made us feel insane this year",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "source": "TechCrunch",
-      "category": "创业科技",
-      "icon": "🚀",
-      "published": "Thu, 24 Dec 2026 16:01:28 +0000"
-    },
-    {
-      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-      "source": "TechCrunch",
-      "category": "创业科技",
-      "icon": "🚀",
-      "published": "Thu, 24 Dec 2026 15:40:17 +0000"
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "source": "TechCrunch",
-      "category": "创业科技",
-      "icon": "🚀",
-      "published": "Thu, 24 Dec 2026 15:00:00 +0000"
-    },
-    {
-      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
-      "source": "TechCrunch",
-      "category": "创业科技",
-      "icon": "🚀",
-      "published": "Thu, 24 Dec 2026 13:45:26 +0000"
-    },
-    {
-      "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
-      "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
-      "summary": "Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid.",
+      "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
+      "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
+      "summary": "Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.",
       "source": "Wired",
       "category": "科技文化",
       "icon": "⚡",
-      "published": "Fri, 25 Dec 2026 12:00:00 +0000"
+      "published": "Sat, 26 Dec 2026 12:00:00 +0000"
     },
     {
-      "title": "Element Roku TV Smart Projector Review: Simply Budget",
-      "url": "https://www.wired.com/review/element-roku-tv-smart-projector/",
-      "summary": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy to use.",
+      "title": "Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI",
+      "url": "https://www.wired.com/gallery/the-best-puffer-jacket/",
+      "summary": "Our favorite down puffer jackets will keep you warm in the backcountry and around town.",
       "source": "Wired",
       "category": "科技文化",
       "icon": "⚡",
-      "published": "Fri, 25 Dec 2026 11:15:00 +0000"
+      "published": "Sat, 26 Dec 2026 11:31:00 +0000"
     },
     {
-      "title": "Folding Phones Finally Broke Through in 2026",
-      "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
-      "summary": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
+      "title": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
+      "url": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/",
+      "summary": "The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to make totally convincing handwriting. If only it wasn’t such a pain to use.",
       "source": "Wired",
       "category": "科技文化",
       "icon": "⚡",
-      "published": "Fri, 25 Dec 2026 11:00:00 +0000"
+      "published": "Sat, 26 Dec 2026 11:00:00 +0000"
     },
     {
-      "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
-      "url": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
-      "summary": "In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
+      "title": "Social Media Is Experiencing Its Big Tobacco Moment",
+      "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
+      "summary": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
       "source": "Wired",
       "category": "科技文化",
       "icon": "⚡",
-      "published": "Fri, 25 Dec 2026 11:00:00 +0000"
+      "published": "Sat, 26 Dec 2026 11:00:00 +0000"
     },
     {
-      "title": "Everything to Look for When Buying a New Laptop Right Now",
-      "url": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/",
-      "summary": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
+      "title": "Prediction Markets Are Ruining Reality TV",
+      "url": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
+      "summary": "Your favorite competition show is now a prediction market. But when spoiled insiders cash in, everyone else loses—and Jeff Probst gets pissed.",
       "source": "Wired",
       "category": "科技文化",
       "icon": "⚡",
-      "published": "Fri, 25 Dec 2026 10:30:00 +0000"
+      "published": "Sat, 26 Dec 2026 11:00:00 +0000"
     },
     {
-      "title": "This Is What a Quantum Guitar Sounds Like",
-      "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
-      "summary": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
       "source": "Wired",
       "category": "科技文化",
       "icon": "⚡",
-      "published": "Fri, 25 Dec 2026 10:00:00 +0000"
+      "published": "Sat, 26 Dec 2026 10:30:00 +0000"
     },
     {
-      "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
-      "url": "https://www.wired.com/gallery/best-prepaid-phone-plans/",
-      "summary": "Forget the pricey, postpaid cell plans and two-year contracts. Save money with one of these WIRED-tested options from US Mobile, Boost, Google Fi, and more.",
+      "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+      "url": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
+      "summary": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
       "source": "Wired",
       "category": "科技文化",
       "icon": "⚡",
-      "published": "Thu, 24 Dec 2026 11:30:00 +0000"
+      "published": "Sat, 26 Dec 2026 10:30:00 +0000"
     },
     {
-      "title": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
-      "url": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
-      "summary": "EcoFlow’s Titan 5000 Plus is quiet, expandable, and smart about when it recharges. But how much does it matter to you to keep a few circuits running during an outage?",
+      "title": "AT&T vs. T-Mobile: Unlimited Plans Compared",
+      "url": "https://www.wired.com/story/att-vs-tmobile/",
+      "summary": "Both AT&T and T-Mobile offer unlimited talk, text, and data, but how they do it differs. We compare their plans and offerings.",
       "source": "Wired",
       "category": "科技文化",
       "icon": "⚡",
-      "published": "Thu, 24 Dec 2026 11:02:00 +0000"
+      "published": "Sat, 26 Dec 2026 10:00:00 +0000"
     },
     {
       "title": "Tiny trackers are unlocking the lives of insects",
@@ -436,6 +436,15 @@
       "published": "Wed, 23 Dec 2026 19:00:10 +0000"
     },
     {
+      "title": "99 元，给新的一年留一点惊喜",
+      "url": "https://sspai.com/post/121563",
+      "summary": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。 查看全文",
+      "source": "少数派",
+      "category": "数字生活",
+      "icon": "📲",
+      "published": "Sat, 26 Dec 2026 12:01:08 +0800"
+    },
+    {
       "title": "本周看什么 | 最近值得一看的 10 部作品",
       "url": "https://sspai.com/post/121577",
       "summary": "☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ... 查看全文",
@@ -497,15 +506,6 @@
       "category": "数字生活",
       "icon": "📲",
       "published": "Thu, 24 Dec 2026 11:08:02 +0800"
-    },
-    {
-      "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
-      "url": "https://sspai.com/post/121384",
-      "summary": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。 查看全文",
-      "source": "少数派",
-      "category": "数字生活",
-      "icon": "📲",
-      "published": "Thu, 24 Dec 2026 08:33:12 +0800"
     }
   ]
 }
