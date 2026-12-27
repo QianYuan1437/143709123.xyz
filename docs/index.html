@@ -6,36 +6,108 @@
   <meta name="description" content="QianYuan1437 的项目导航，直达机器人与控制课程、论文追踪、个人软件与在线工具。">
   <title>项目导航 · QianYuan1437</title>
   <link rel="icon" href="mark.svg">
+  <script src="preferences.js"></script>
   <link rel="stylesheet" href="directory.css">
   <script defer src="directory.js"></script>
+  <script defer src="viewer.js"></script>
 </head>
 <body>
-  <header>
-    <div class="wrap bar">
-      <a class="brand" href="/"><img src="mark.svg" width="33" height="33" alt="">QianYuan1437</a>
-      <nav aria-label="其他主页">
-        <a href="https://qianyuan1437.github.io/">仓库目录 <span>↗</span></a>
-        <a href="https://github.com/QianYuan1437">GitHub <span>↗</span></a>
-      </nav>
-    </div>
-  </header>
-  <main class="wrap">
-    <div class="intro">
-      <div><h1>项目导航</h1><p id="summary" aria-live="polite"></p></div>
+  <div id="directory">
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="/"><img src="mark.svg" width="33" height="33" alt="">QianYuan1437</a>
+        <nav aria-label="导航链接">
+          <a href="https://qianyuan1437.github.io/">仓库目录 <span>↗</span></a>
+          <a href="https://github.com/QianYuan1437">GitHub <span>↗</span></a>
+          <button class="tool settings" aria-haspopup="dialog" data-icon="settings">设置</button>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="intro">
+        <div><h1>项目导航</h1><p id="summary" aria-live="polite"></p></div>
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.2"/><path d="m16 16 5 5"/></svg>
+          <input id="search" type="search" aria-label="搜索项目" placeholder="搜索项目、课程、论文…" autocomplete="off">
+          <kbd>/</kbd>
+        </label>
+      </div>
+      <div id="tabs" role="group" aria-label="筛选分类"></div>
+      <div id="results"></div>
+      <noscript>
+        <a href="https://qianyuan1437.github.io/ArxivCBF/">arXiv CBF</a> ·
+        <a href="https://qianyuan1437.github.io/IEEECBF/">IEEE CBF</a> ·
+        <a href="/software/oss-sync/">OSS Sync</a> · <a href="/TechNews/">科技日报</a>
+      </noscript>
+    </main>
+    <footer class="wrap"><span id="status"></span><a href="mailto:zyh42018108@163.com">邮件联系 ↗</a></footer>
+  </div>
+
+  <div id="viewer" hidden>
+    <div id="shade" hidden></div>
+    <aside id="sidebar" aria-label="切换项目">
+      <div class="side-head">
+        <img src="mark.svg" width="29" height="29" alt="">
+        项目导航
+        <button id="hideSidebar" class="tool" aria-label="收起侧栏" title="收起侧栏" data-icon="close"></button>
+      </div>
       <label class="search">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.2"/><path d="m16 16 5 5"/></svg>
-        <input id="search" type="search" aria-label="搜索项目" placeholder="搜索项目、课程、论文…" autocomplete="off">
+        <input id="sideSearch" type="search" aria-label="搜索侧栏项目" placeholder="搜索项目…" autocomplete="off">
         <kbd>/</kbd>
       </label>
-    </div>
-    <div id="tabs" role="group" aria-label="筛选分类"></div>
-    <div id="results"></div>
-    <noscript>
-      <a href="https://qianyuan1437.github.io/ArxivCBF/">arXiv CBF</a> ·
-      <a href="https://qianyuan1437.github.io/IEEECBF/">IEEE CBF</a> ·
-      <a href="/software/oss-sync/">OSS Sync</a> · <a href="/TechNews/">科技日报</a>
-    </noscript>
-  </main>
-  <footer class="wrap"><span id="status"></span><a href="mailto:zyh42018108@163.com">邮件联系 ↗</a></footer>
+      <div id="siteList"></div>
+    </aside>
+    <main id="workspace">
+      <header class="toolbar">
+        <button id="toggleSidebar" class="tool" aria-label="切换侧栏" aria-controls="sidebar" title="切换侧栏" data-icon="panel"></button>
+        <button id="home" class="tool" aria-label="返回导航" title="返回导航" data-icon="home"><span>返回导航</span></button>
+        <h1 id="currentTitle" tabindex="-1"></h1>
+        <button id="reload" class="tool" aria-label="重新加载" title="重新加载" data-icon="reload"></button>
+        <button class="tool settings" aria-haspopup="dialog" aria-label="设置" title="设置" data-icon="settings"></button>
+        <a id="external" class="tool" target="_blank" rel="noopener" title="若内容空白，请独立打开" data-icon="external">独立打开</a>
+      </header>
+      <div id="loadStatus" role="status" hidden></div>
+      <div id="frameHost"></div>
+    </main>
+  </div>
+
+  <dialog id="preferences" aria-labelledby="settingsTitle">
+    <form method="dialog">
+      <div class="heading">
+        <h2 id="settingsTitle">导航设置</h2>
+        <button class="tool" aria-label="关闭设置" data-icon="close"></button>
+      </div>
+      <fieldset>
+        <legend>外观</legend>
+        <div class="choices themes">
+          <label><input type="radio" name="theme" value="system"><span data-icon="system">跟随系统</span></label>
+          <label><input type="radio" name="theme" value="light"><span data-icon="light">浅色</span></label>
+          <label><input type="radio" name="theme" value="dark"><span data-icon="dark">深色</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>强调色</legend>
+        <div class="choices swatches">
+          <label><input type="radio" name="accent" value="jade"><span>松绿</span></label>
+          <label><input type="radio" name="accent" value="blue"><span>靛蓝</span></label>
+          <label><input type="radio" name="accent" value="violet"><span>藤紫</span></label>
+          <label><input type="radio" name="accent" value="amber"><span>琥珀</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>打开项目的方式</legend>
+        <div class="choices modes">
+          <label><input type="radio" name="opening" value="tab"><span data-icon="external">新标签页</span></label>
+          <label><input type="radio" name="opening" value="sidebar"><span data-icon="panel">站内侧栏</span></label>
+        </div>
+        <p>侧栏模式下可在当前页面切换项目。若站点显示空白或功能受限，请点击「独立打开」。</p>
+      </fieldset>
+      <p id="saveStatus" role="status">设置自动保存在当前浏览器，主题仅影响导航页和侧栏。</p>
+      <div class="actions">
+        <button id="reset" type="button" class="tool" data-icon="reload">恢复默认</button>
+        <button class="done">完成</button>
+      </div>
+    </form>
+  </dialog>
 </body>
 </html>

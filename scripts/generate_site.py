@@ -103,7 +103,7 @@ def render_page(data: dict, dates: list, out_path: Path):
   <header class="site-header">
     <div class="header-inner">
       <div class="logo">📡 科技日报</div>
-      <p class="tagline">每日科技圈精选资讯 · <a href="/" style="color:inherit">返回项目导航</a></p>
+      <p class="tagline">每日科技圈精选资讯 · <a href="/" target="_top" style="color:inherit">返回项目导航</a></p>
     </div>
   </header>
 

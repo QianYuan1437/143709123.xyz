@@ -76,13 +76,25 @@ function icon(name) {
   svg.append(path);
   return svg;
 }
-function projectCard(p) {
-  const article = element("article");
-  const link = element("a","project");
-  link.href = p.repo === "osssync" ? "/software/oss-sync/" :
+function matchesQuery(p,query) {
+  return [p.title,p.desc,p.repo,p.kind].join(" ").toLowerCase().includes(query);
+}
+function projectURL(p) {
+  return p.repo === "osssync" ? "/software/oss-sync/" :
     p.repo === "TechNews" ? "/TechNews/" : base + encodeURIComponent(p.repo) + "/";
+}
+function projectLink(p) {
+  const link = element("a");
+  link.dataset.repo = p.repo;
+  link.href = projectURL(p);
   link.target = "_blank";
   link.rel = "noopener";
+  return link;
+}
+function projectCard(p) {
+  const article = element("article");
+  const link = projectLink(p);
+  link.className = "project";
   const copy = element("div","copy");
   copy.append(element("strong","",p.title), element("span","description",p.desc));
   link.append(element("span","symbol",p.symbol), copy);
@@ -110,7 +122,7 @@ function render() {
   const query = $("search").value.trim().toLowerCase();
   const visible = projects.filter(p =>
     (tab === "全部" || p.kind === tab || (tab === "收藏" && favorites.has(p.repo))) &&
-    [p.title,p.desc,p.repo,p.kind].join(" ").toLowerCase().includes(query));
+    matchesQuery(p,query));
   $("summary").textContent = query || tab !== "全部" ?
     "显示 " + visible.length + " / " + projects.length + " 个站点" :
     projects.length + " 个站点 · 点击星标，收藏常用项目";
@@ -182,6 +194,7 @@ function applySites(entries) {
   projects = next;
   setTabs();
   render();
+  document.dispatchEvent(new Event("catalogchange"));
 }
 async function refresh() {
   try {
@@ -196,12 +209,6 @@ async function refresh() {
   }
 }
 $("search").oninput = render;
-document.addEventListener("keydown", e => {
-  if (e.key === "/" && !e.ctrlKey && !e.altKey && !e.metaKey && document.activeElement !== $("search")) {
-    e.preventDefault();
-    $("search").focus();
-  }
-});
 setTabs();
 render();
 refresh();
