@@ -1,221 +1,215 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""
-科技圈每日新闻抓取脚本
-从多个科技新闻源抓取最新资讯
-"""
-
+"""Collect and validate a single Beijing-day edition from public RSS/Atom feeds."""
 import json
-import time
+import re
+import unicodedata
+from calendar import timegm
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
+from email.utils import parsedate_to_datetime
 from pathlib import Path
+from urllib.parse import parse_qsl, urlencode, urlsplit
 
 import feedparser
 import requests
 from bs4 import BeautifulSoup
 
-# 北京时间 UTC+8
 CST = timezone(timedelta(hours=8))
-
-# 新闻源配置
+# Independent feeds keep one unavailable publisher from disabling a whole section.
 NEWS_SOURCES = [
-    {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/rss",
-        "type": "rss",
-        "category": "综合科技",
-        "icon": "🔶"
-    },
-    {
-        "name": "The Verge",
-        "url": "https://www.theverge.com/rss/index.xml",
-        "type": "rss",
-        "category": "科技资讯",
-        "icon": "📱"
-    },
-    {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/feed/",
-        "type": "rss",
-        "category": "创业科技",
-        "icon": "🚀"
-    },
-    {
-        "name": "Wired",
-        "url": "https://www.wired.com/feed/rss",
-        "type": "rss",
-        "category": "科技文化",
-        "icon": "⚡"
-    },
-    {
-        "name": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/feed/",
-        "type": "rss",
-        "category": "前沿技术",
-        "icon": "🔬"
-    },
-    {
-        "name": "Ars Technica",
-        "url": "https://feeds.arstechnica.com/arstechnica/index",
-        "type": "rss",
-        "category": "深度科技",
-        "icon": "🖥️"
-    },
-    {
-        "name": "36氪",
-        "url": "https://36kr.com/feed",
-        "type": "rss",
-        "category": "国内科技",
-        "icon": "🇨🇳"
-    },
-    {
-        "name": "少数派",
-        "url": "https://sspai.com/feed",
-        "type": "rss",
-        "category": "数字生活",
-        "icon": "📲"
-    },
+    ("36氪", "中文科技", "https://www.36kr.com/feed"),
+    ("IT之家", "中文科技", "https://www.ithome.com/rss/"),
+    ("爱范儿", "中文科技", "https://www.ifanr.com/feed"),
+    ("少数派", "中文科技", "https://sspai.com/feed"),
+    ("雷峰网", "中文科技", "https://www.leiphone.com/feed"),
+    ("Solidot", "开发与开源", "https://www.solidot.org/index.rss"),
+    ("GitHub Blog", "开发与开源", "https://github.blog/feed/"),
+    ("Hacker News", "开发与开源", "https://news.ycombinator.com/rss"),
+    ("OpenAI", "人工智能", "https://openai.com/news/rss.xml"),
+    ("Google AI", "人工智能", "https://blog.google/technology/ai/rss/"),
+    ("IEEE Spectrum", "前沿研究", "https://spectrum.ieee.org/feeds/feed.rss"),
+    ("MIT Technology Review", "前沿研究", "https://www.technologyreview.com/feed/"),
+    ("The Verge", "全球产业", "https://www.theverge.com/rss/index.xml"),
+    ("TechCrunch", "全球产业", "https://techcrunch.com/feed/"),
+    ("Wired", "全球产业", "https://www.wired.com/feed/rss"),
+    ("Ars Technica", "全球产业", "https://feeds.arstechnica.com/arstechnica/index"),
 ]
-
-HEADERS = {
-    "User-Agent": (
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-        "AppleWebKit/537.36 (KHTML, like Gecko) "
-        "Chrome/120.0.0.0 Safari/537.36"
-    )
-}
+CATEGORIES = {name: category for name, category, _ in NEWS_SOURCES}
+PER_SOURCE = 8
 
 
 def clean_html(text: str) -> str:
-    """清理 HTML 标签"""
     if not text:
         return ""
-    soup = BeautifulSoup(text, "html.parser")
-    return soup.get_text(separator=" ", strip=True)[:300]
+    if "<" in text:
+        soup = BeautifulSoup(text, "html.parser")
+        for tag in soup.select("script, style, noscript"):
+            tag.decompose()
+        text = soup.get_text(" ", strip=True)
+    summary = " ".join(text.split())
+    summary = re.sub(r"^(?:(?:作者|编辑|文|访谈|撰文|编译|出品)[｜|：]\s*[^\s]{1,10}\s*)+", "", summary)
+    summary = re.sub(r"\s*(?:查看全文|阅读全文|Read more)\s*$", "", summary, flags=re.I)
+    summary = re.sub(r"^MIT Technology Review Explains: .*?here\.\s*", "", summary)
+    summary = summary.split("#欢迎关注爱范儿")[0].strip()
+    if summary.lower() in ("comments", "comments link"):
+        return ""
+    return summary[:300].rstrip() + ("…" if len(summary) > 300 else "")
 
 
-def fetch_rss(source: dict) -> list:
-    """抓取 RSS 源"""
+def link_key(url: str) -> tuple | None:
+    """Preserve the original URL for reading, ignore trackers for comparison."""
+    try:
+        parts = urlsplit(url)
+        if (parts.scheme not in ("https", "http") or not parts.hostname
+                or parts.username or re.search(r"[\s\\]", url)):
+            return None
+        query = sorted((k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True)
+                       if not k.lower().startswith("utm_") and k.lower() not in ("gclid", "fbclid")
+                       and (k, v) != ("f", "rss"))
+        return parts.hostname.removeprefix("www."), parts.port, parts.path.rstrip("/"), urlencode(query)
+    except ValueError:
+        return None
+
+
+def unique(articles):
+    urls, titles = set(), set()
+    for article in articles:
+        url = link_key(article.get("url", ""))
+        title = " ".join(unicodedata.normalize("NFKC", article.get("title", "")).casefold().split())
+        if url and title and url not in urls and title not in titles:
+            urls.add(url)
+            titles.add(title)
+            yield article
+
+
+def fetch_rss(source: tuple, start: datetime, end: datetime) -> list:
+    name, category, url = source
     articles = []
     try:
-        feed = feedparser.parse(source["url"])
-        for entry in feed.entries[:8]:
-            title = entry.get("title", "").strip()
+        response = requests.get(url, timeout=(5, 12), headers={
+            "User-Agent": "TechNews/2.0 (+https://github.com/QianYuan1437/TechNews)"})
+        response.raise_for_status()
+        feed = feedparser.parse(response.content, response_headers={"content-location": response.url})
+        for entry in feed.entries[:24]:
+            title = " ".join(entry.get("title", "").split())
             link = entry.get("link", "").strip()
-            summary = clean_html(
-                entry.get("summary", entry.get("description", ""))
-            )
-            published = entry.get("published", entry.get("updated", ""))
-
-            if title and link:
-                articles.append({
-                    "title": title,
-                    "url": link,
-                    "summary": summary,
-                    "source": source["name"],
-                    "category": source["category"],
-                    "icon": source["icon"],
-                    "published": published,
-                })
-    except Exception as e:
-        print(f"[WARN] 抓取 {source['name']} 失败: {e}")
-    return articles
-
-
-def fetch_all_news() -> list:
-    """抓取所有新闻源"""
-    all_articles = []
-    for source in NEWS_SOURCES:
-        print(f"  → 抓取 {source['name']} ...")
-        articles = fetch_rss(source)
-        all_articles.extend(articles)
-        time.sleep(1)
-    return all_articles
+            if not title or not link_key(link):
+                continue
+            stamp = entry.get("published_parsed") or entry.get("updated_parsed")
+            if not stamp:
+                continue
+            when = datetime.fromtimestamp(timegm(stamp), CST)
+            if not start < when <= end:
+                continue
+            articles.append({
+                "title": title, "url": link,
+                "summary": clean_html(entry.get("summary", "")),
+                "source": name, "category": category, "published": when.isoformat(),
+            })
+    except Exception as exc:
+        # Isolate malformed third-party XML/HTML and transport errors to this publisher.
+        print(f"[WARN] {name}: {exc}")
+    print(f"{name}: {len(articles)} 篇候选" if articles else f"[WARN] {name} 暂无有效条目")
+    return sorted(articles, key=lambda a: a["published"], reverse=True)[:PER_SOURCE]
 
 
-def shared_news(today: str):
-    """Only reuse a complete Beijing-day snapshot from the public TechNews repository."""
+def fetch_all_news(start, end) -> list:
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        batches = pool.map(lambda source: fetch_rss(source, start, end), NEWS_SOURCES)
+        return list(unique(article for batch in batches for article in batch))
+
+
+def published(article):
+    value = article.get("published", "")
+    for parse in (datetime.fromisoformat, parsedate_to_datetime):
+        try:
+            stamp = parse(value)
+            if stamp.tzinfo:
+                return stamp.astimezone(CST)
+        except (ValueError, TypeError, OverflowError):
+            pass
+    return None
+
+
+def valid_snapshot(data, today):
+    try:
+        articles = data["articles"]
+        timestamp = datetime.fromisoformat(data["generated_at"])
+        return (data["date"] == today and timestamp.tzinfo is not None
+                and timestamp.astimezone(CST).date().isoformat() == today
+                and isinstance(articles, list) and bool(articles) and len(articles) == data["total"]
+                and all(isinstance(a, dict) and isinstance(a.get("title"), str)
+                        and a["title"].strip() and isinstance(a.get("url"), str)
+                        and link_key(a["url"])
+                        and all(isinstance(a.get(k, ""), str)
+                                for k in ("category", "source", "published", "summary"))
+                        for a in articles))
+    except (ValueError, KeyError, TypeError):
+        return False
+
+
+def shared_news(today):
     url = "https://raw.githubusercontent.com/QianYuan1437/TechNews/main/data/news/latest.json"
     try:
         response = requests.get(url, timeout=15)
         response.raise_for_status()
         data = response.json()
-        articles = data["articles"]
-        timestamp = datetime.fromisoformat(data["generated_at"])
-        if (data["date"] == today and timestamp.tzinfo is not None
-                and timestamp.astimezone(CST).date().isoformat() == today
-                and isinstance(articles, list) and articles and len(articles) == data["total"]
-                and all(isinstance(a, dict) and isinstance(a.get("title"), str)
-                        and a["title"] and isinstance(a.get("url"), str)
-                        and a["url"].startswith(("https://", "http://"))
-                        and all(isinstance(a.get(k, ""), str)
-                                for k in ("category", "source", "icon", "summary"))
-                        for a in articles)):
-            return articles, timestamp.astimezone(CST)
-    except (requests.RequestException, ValueError, KeyError, TypeError) as exc:
+        if valid_snapshot(data, today):
+            return data["articles"], datetime.fromisoformat(data["generated_at"]).astimezone(CST)
+    except (requests.RequestException, ValueError) as exc:
         print(f"[WARN] TechNews 不可用: {exc}")
     return None
 
 
-def update_news(output_dir: Path):
-    shared = shared_news(datetime.now(CST).date().isoformat())
+def update_news(output_dir: Path, *, mirror: bool):
+    now = datetime.now(CST)
+    today = now.date().isoformat()
+    shared = shared_news(today) if mirror else None
     if shared:
         print("使用 TechNews 今日数据")
         articles, timestamp = shared
     else:
-        print("TechNews 今日数据不可用，改用 RSS")
-        articles, timestamp = fetch_all_news(), None
-    if not articles:
-        raise RuntimeError("无有效新闻，保留上一次发布")
+        # Follow the previous edition cutoff even when Actions starts late.
+        start = now - timedelta(days=1)
+        previous = output_dir / f"{start.date()}.json"
+        if previous.exists():
+            data = json.loads(previous.read_text(encoding="utf-8"))
+            if valid_snapshot(data, previous.stem):
+                start = datetime.fromisoformat(data["generated_at"])
+        articles, timestamp = list(fetch_all_news(start, now)), now
+        if not articles:
+            raise RuntimeError("无有效新闻，保留上一次发布")
+        # Retain valid morning stories on a same-day retry, even if a feed rolls over.
+        prior = output_dir / f"{today}.json"
+        if prior.exists():
+            data = json.loads(prior.read_text(encoding="utf-8"))
+            if valid_snapshot(data, today):
+                for a in data["articles"]:
+                    stamp = published(a)
+                    if stamp and start < stamp <= now:
+                        articles.append(a)
+    articles = list(unique(articles))
+    print("本期收录", dict(Counter(a.get("source") for a in articles)))
     return save_news(articles, output_dir, timestamp)
 
 
 def save_news(articles: list, output_dir: Path, timestamp=None):
-    """保存新闻数据"""
+    if not articles:
+        raise RuntimeError("无有效新闻，保留上一次发布")
     output_dir.mkdir(parents=True, exist_ok=True)
     now = timestamp or datetime.now(CST)
-    date_str = now.strftime("%Y-%m-%d")
-
-    data = {
-        "date": date_str,
-        "generated_at": now.isoformat(),
-        "total": len(articles),
-        "articles": articles,
-    }
-
-    # 保存当日数据
-    daily_file = output_dir / f"{date_str}.json"
-    with open(daily_file, "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
-
-    # 更新 latest.json
-    latest_file = output_dir / "latest.json"
-    with open(latest_file, "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
-
-    # 更新索引
-    update_index(output_dir, date_str)
-
-    print(f"✅ 已保存 {len(articles)} 条新闻到 {daily_file}")
+    date_str = now.date().isoformat()
+    data = {"date": date_str, "generated_at": now.isoformat(),
+            "total": len(articles), "articles": articles}
+    body = json.dumps(data, ensure_ascii=False, indent=2)
+    for stem in (date_str, "latest"):
+        (output_dir / f"{stem}.json").write_text(body, encoding="utf-8")
+    index = output_dir / "index.json"
+    dates = json.loads(index.read_text(encoding="utf-8"))["dates"] if index.exists() else []
+    dates = sorted(set(dates) | {date_str}, reverse=True)[:30]
+    index.write_text(json.dumps({"dates": dates}, indent=2), encoding="utf-8")
     return date_str
 
 
-def update_index(output_dir: Path, new_date: str):
-    """更新日期索引文件"""
-    index_file = output_dir / "index.json"
-    dates = []
-
-    if index_file.exists():
-        with open(index_file, "r", encoding="utf-8") as f:
-            dates = json.load(f).get("dates", [])
-
-    if new_date not in dates:
-        dates.insert(0, new_date)
-        dates = dates[:30]  # 保留最近30天
-
-    with open(index_file, "w", encoding="utf-8") as f:
-        json.dump({"dates": dates}, f, ensure_ascii=False, indent=2)
-
-
 if __name__ == "__main__":
-    update_news(Path("data/news"))
+    update_news(Path("data/news"), mirror=True)

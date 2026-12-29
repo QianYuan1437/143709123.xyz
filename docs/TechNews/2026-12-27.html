@@ -1,364 +1,318 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
   <title>科技日报 · 2026-12-27</title>
-  <link rel="stylesheet" href="/TechNews/assets/style.css">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
+  <meta name="description" content="2026 年 12 月 27 日科技日报，收录 7 个来源的 56 条科技资讯。">
+  <link rel="stylesheet" href="assets/reader.css">
+  <link rel="icon" href="assets/orbit.svg" type="image/svg+xml">
+  <script defer src="assets/reader.js"></script>
 </head>
-<body>
-  <header class="site-header">
-    <div class="header-inner">
-      <div class="logo">📡 科技日报</div>
-      <p class="tagline">每日科技圈精选资讯 · <a href="/" target="_top" style="color:inherit">返回项目导航</a></p>
+<body id="top">
+  <a class="skip" href="#stories">跳至新闻</a>
+  <header>
+    <div class="utility">
+      <a href="https://143709123.xyz/" target="_top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m7-7-7 7 7 7"/></svg>项目导航</a>
+      <div><a href="index.html">最新一期</a><details>
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v5M17 3v5M3 10h18M7 15h4"/></svg>往期日报</summary>
+        <nav aria-label="最近 30 期"><a href="2026-12-29.html">12/29</a><a href="2026-12-28.html">12/28</a><a href="2026-12-27.html" aria-current=page>12/27</a><a href="2026-12-26.html">12/26</a><a href="2026-12-25.html">12/25</a><a href="2026-12-24.html">12/24</a><a href="2026-12-23.html">12/23</a><a href="2026-12-22.html">12/22</a><a href="2026-12-21.html">12/21</a><a href="2026-12-20.html">12/20</a><a href="2026-12-19.html">12/19</a><a href="2026-12-18.html">12/18</a><a href="2026-12-17.html">12/17</a><a href="2026-12-16.html">12/16</a><a href="2026-12-14.html">12/14</a><a href="2026-12-13.html">12/13</a><a href="2026-12-12.html">12/12</a><a href="2026-12-11.html">12/11</a><a href="2026-12-10.html">12/10</a><a href="2026-12-09.html">12/09</a><a href="2026-12-08.html">12/08</a><a href="2026-12-07.html">12/07</a><a href="2026-12-06.html">12/06</a><a href="2026-12-05.html">12/05</a><a href="2026-12-04.html">12/04</a><a href="2026-12-03.html">12/03</a><a href="2026-12-01.html">12/01</a><a href="2026-11-30.html">11/30</a><a href="2026-11-29.html">11/29</a><a href="2026-11-28.html">11/28</a></nav>
+      </details></div>
+    </div>
+    <div class="masthead">
+      <h1><img src="assets/orbit.svg" alt="" width="84" height="84">科技日报</h1>
+      <div class="edition">
+        <time datetime="2026-12-27">2026 年 12 月 27 日　星期日</time>
+        <span>北京时间 12:39 更新 · 7 个来源 · 56 条资讯</span>
+      </div>
     </div>
   </header>
-
-  <nav class="date-nav">
-    <div class="nav-inner">
-      <span class="nav-label">历史存档：</span>
-      <a href="/TechNews/2026-12-29.html">2026-12-29</a>
-    <a href="/TechNews/2026-12-28.html">2026-12-28</a>
-    <a href="/TechNews/2026-12-27.html" class="active">2026-12-27</a>
-    <a href="/TechNews/2026-12-26.html">2026-12-26</a>
-    <a href="/TechNews/2026-12-25.html">2026-12-25</a>
-    <a href="/TechNews/2026-12-24.html">2026-12-24</a>
-    <a href="/TechNews/2026-12-23.html">2026-12-23</a>
-    <a href="/TechNews/2026-12-22.html">2026-12-22</a>
-    <a href="/TechNews/2026-12-21.html">2026-12-21</a>
-    <a href="/TechNews/2026-12-20.html">2026-12-20</a>
+  <main>
+    <div id="controls" hidden>
+      <div class="sections" role="group" aria-label="栏目"><button type="button" aria-pressed="true">全部</button><button type="button" aria-pressed="false">中文科技</button><button type="button" aria-pressed="false">开发与开源</button><button type="button" aria-pressed="false">人工智能</button><button type="button" aria-pressed="false">前沿研究</button><button type="button" aria-pressed="false">全球产业</button></div>
+      <div class="tools">
+        <select id="source" aria-label="新闻来源" name="source"><option value="">全部来源</option><option value="少数派">少数派（8）</option><option value="Hacker News">Hacker News（8）</option><option value="MIT Technology Review">MIT Technology Review（8）</option><option value="TechCrunch">TechCrunch（8）</option><option value="The Verge">The Verge（8）</option><option value="Wired">Wired（8）</option><option value="Ars Technica">Ars Technica（8）</option></select>
+        <label><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" name="q" type="search" placeholder="搜索本期，如 AI…" aria-label="搜索本期标题、摘要或来源" autocomplete="off"></label>
+      </div>
     </div>
-  </nav>
-
-  <main class="main-content">
-    <div class="page-meta">
-      <h1 class="page-date">📅 2026-12-27</h1>
-      <p class="meta-info">共收录 <strong>56</strong> 条资讯 · 更新于 2026-12-27 12:39:20 CST</p>
-    </div>
-    
-  <section class="category-section">
-    <h2 class="category-title">综合科技 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap" target="_blank" rel="noopener">Frontier AI arrives in laptop-sized open models approximately 11 months later</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <div id="feedback" hidden><span role="status"></span><button type="button">清除筛选</button></div>
+    <div id="stories" class="cover" tabindex="-1">
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><b>本期头条</b><strong>少数派</strong><time datetime="2026-12-25T18:03:41+08:00">12/25 18:03</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/121577" target="_blank" rel="noopener noreferrer">本周看什么 | 最近值得一看的 10 部作品</a></h2>
+      <p>☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ...</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/" target="_blank" rel="noopener">Filling arbitrary shapes with non-overlapping procedural floral patterns</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-12-27T10:28:47+08:00">12/27 10:28</time></div>
+      <h2 lang="en"><a href="https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer" target="_blank" rel="noopener noreferrer">Offline 2026 IRS Schedule C bank CSV categorizer</a></h2>
     </article>
-    <article class="card">
-      <h3><a href="https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer" target="_blank" rel="noopener">Offline 2026 IRS Schedule C bank CSV categorizer</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="前沿研究" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-12-25T18:00:00+08:00">12/25 18:00</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/" target="_blank" rel="noopener noreferrer">Tiny trackers are unlocking the lives of insects</a></h2>
+      <p>In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching</p>
     </article>
-    <article class="card">
-      <h3><a href="https://news.ycombinator.com/item?id=51061881" target="_blank" rel="noopener">Tell HN: Everyone is building something and no one is using anything</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="人工智能" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-12-27T05:30:32+08:00">12/27 05:30</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/" target="_blank" rel="noopener noreferrer">North Korean crypto hacks are reportedly powered by AI and social engineering</a></h2>
+      <p>vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://ukpirateradio.co.uk/" target="_blank" rel="noopener">UK Pirate Radio – Archive of British pirate radio stations</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-12-27T05:18:28+08:00">12/27 05:18</time></div>
+      <h2 lang="en"><a href="https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b" target="_blank" rel="noopener noreferrer">Is buffer overflow detection already clean in Qwen3-32B?</a></h2>
     </article>
-    <article class="card">
-      <h3><a href="https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b" target="_blank" rel="noopener">Is buffer overflow detection already clean in Qwen3-32B?</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="全球产业" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-12-27T04:56:38+08:00">12/27 04:56</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/" target="_blank" rel="noopener noreferrer">It’s a tough time for influencers</a></h2>
+      <p>There’s been a sharp downturn in the financial prospects for most influencers.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://zacksiri.dev/posts/i-used-to-place-every-brick/" target="_blank" rel="noopener">I Used to Place Every Brick</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-12-27T04:44:20+08:00">12/27 04:44</time></div>
+      <h2 lang="en"><a href="https://ukpirateradio.co.uk/" target="_blank" rel="noopener noreferrer">UK Pirate Radio – Archive of British pirate radio stations</a></h2>
     </article>
-    <article class="card">
-      <h3><a href="https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial" target="_blank" rel="noopener">Pill designed to remove radioactive metals well tolerated in first human trial</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-12-27T04:01:22+08:00">12/27 04:01</time></div>
+      <h2 lang="en"><a href="https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/" target="_blank" rel="noopener noreferrer">Filling arbitrary shapes with non-overlapping procedural floral patterns</a></h2>
     </article>
-    </div>
-  </section>
-  <section class="category-section">
-    <h2 class="category-title">科技资讯 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit" target="_blank" rel="noopener">One company says Congress just gave it a green light for deep-sea mining</a></h3>
-      <p class="summary">The Trump administration just certified one company&#x27;s plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining com</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="人工智能" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-12-27T02:25:12+08:00">12/27 02:25</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/" target="_blank" rel="noopener noreferrer">Study finds AI chatbots abandon safe medical advice when users push back</a></h2>
+      <p>While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs" target="_blank" rel="noopener">Europe finally builds world-class EVs — but will Americans pay the price?</a></h3>
-      <p class="summary">Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW&#x27;s much-hyped &quot;Neue Klasse&quot; EV alongside the 2027</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="人工智能" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-12-27T00:19:19+08:00">12/27 00:19</time></div>
+      <h2 lang="en"><a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap" target="_blank" rel="noopener noreferrer">Frontier AI arrives in laptop-sized open models approximately 11 months later</a></h2>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni" target="_blank" rel="noopener">I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good</a></h3>
-      <p class="summary">I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta&#x27;s head of Instagram, was the author of the post. He and his friends, it said, had been working on a &quot;dialed&quot; Negroni recipe. For the uninitiated, a Negroni is a famously s</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="全球产业" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-12-27T00:00:00+08:00">12/27 00:00</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/" target="_blank" rel="noopener noreferrer">The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield</a></h2>
+      <p>Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth" target="_blank" rel="noopener">Jensen Huang and the dark side of the founder myth</a></h3>
-      <p class="summary">It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-12-26T23:10:46+08:00">12/26 23:10</time></div>
+      <h2 lang="en"><a href="https://news.ycombinator.com/item?id=51061881" target="_blank" rel="noopener noreferrer">Tell HN: Everyone is building something and no one is using anything</a></h2>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning" target="_blank" rel="noopener">Volkswagen is the canary in China’s automotive coal mine</a></h3>
-      <p class="summary">Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can&#x27;t fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed t</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="全球产业" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-12-26T23:00:00+08:00">12/26 23:00</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/" target="_blank" rel="noopener noreferrer">The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield</a></h2>
+      <p>Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update" target="_blank" rel="noopener">Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul</a></h3>
-      <p class="summary">Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a &quot;rebirth&quot; for the poorly received hardware. OS3 - which it calls an &quot;agentic operating system&quot; - arrives on the R1 having previously launched on macOS, Windows, and Linux in Septembe</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-12-26T21:00:00+08:00">12/26 21:00</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit" target="_blank" rel="noopener noreferrer">One company says Congress just gave it a green light for deep-sea mining</a></h2>
+      <p>The Trump administration just certified one company&#x27;s plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining com…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale" target="_blank" rel="noopener">Aqara’s feature-rich smart thermostat is 25 percent off for today only</a></h3>
-      <p class="summary">If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-tim</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-12-26T20:00:00+08:00">12/26 20:00</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs" target="_blank" rel="noopener noreferrer">Europe finally builds world-class EVs — but will Americans pay the price?</a></h2>
+      <p>Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW&#x27;s much-hyped &quot;Neue Klasse&quot; EV alongside the 2027…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes" target="_blank" rel="noopener">Meta employees knew AI answers might ‘drive traffic away from publishers’</a></h3>
-      <p class="summary">An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that &quot;we&#x27;re benefitting from their content without sharing the benefits($$).&quot; A varie</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-12-26T20:00:00+08:00">12/26 20:00</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/" target="_blank" rel="noopener noreferrer">Do You Need the Apple Pencil for Your iPhone Duo?</a></h2>
+      <p>Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.</p>
     </article>
-    </div>
-  </section>
-  <section class="category-section">
-    <h2 class="category-title">创业科技 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/" target="_blank" rel="noopener">North Korean crypto hacks are reportedly powered by AI and social engineering</a></h3>
-      <p class="summary">vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-12-26T19:31:00+08:00">12/26 19:31</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/gallery/the-best-puffer-jacket/" target="_blank" rel="noopener noreferrer">Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI</a></h2>
+      <p>Our favorite down puffer jackets will keep you warm in the backcountry and around town.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/" target="_blank" rel="noopener">It’s a tough time for influencers</a></h3>
-      <p class="summary">There’s been a sharp downturn in the financial prospects for most influencers.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-12-26T19:00:00+08:00">12/26 19:00</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/" target="_blank" rel="noopener noreferrer">Uuna Tek iAuto Real-Pen Handwriting Machine Review</a></h2>
+      <p>The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to make totally convincing handwriting. If only it wasn’t such a pain to use.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/" target="_blank" rel="noopener">Study finds AI chatbots abandon safe medical advice when users push back</a></h3>
-      <p class="summary">While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-12-26T19:00:00+08:00">12/26 19:00</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/" target="_blank" rel="noopener noreferrer">Social Media Is Experiencing Its Big Tobacco Moment</a></h2>
+      <p>Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/" target="_blank" rel="noopener">The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield</a></h3>
-      <p class="summary">Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-12-26T19:00:00+08:00">12/26 19:00</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/" target="_blank" rel="noopener noreferrer">Prediction Markets Are Ruining Reality TV</a></h2>
+      <p>Your favorite competition show is now a prediction market. But when spoiled insiders cash in, everyone else loses—and Jeff Probst gets pissed.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/" target="_blank" rel="noopener">The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield</a></h3>
-      <p class="summary">Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="人工智能" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-12-26T18:30:00+08:00">12/26 18:30</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/" target="_blank" rel="noopener noreferrer">Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use</a></h2>
+      <p>Level up your AI interactions, even if you’re not on a paid Gemini plan.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/" target="_blank" rel="noopener">A look back at the European unicorns of 2026</a></h3>
-      <p class="summary">57 new unicorns were born out of Europe in 2026 — more than one a week.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-12-26T18:30:00+08:00">12/26 18:30</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/" target="_blank" rel="noopener noreferrer">She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change</a></h2>
+      <p>For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/" target="_blank" rel="noopener">2026 was the year AI pace-quitting became a thing</a></h3>
-      <p class="summary">Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-12-26T18:00:00+08:00">12/26 18:00</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/att-vs-tmobile/" target="_blank" rel="noopener noreferrer">AT&amp;T vs. T-Mobile: Unlimited Plans Compared</a></h2>
+      <p>Both AT&amp;T and T-Mobile offer unlimited talk, text, and data, but how they do it differs. We compare their plans and offerings.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/" target="_blank" rel="noopener">In defense of OpenAI’s anti-capitalist poet AI agents</a></h3>
-      <p class="summary">These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can&#x27;t help but delight in their prioritization of art and companionship over work and capital.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-12-26T12:01:08+08:00">12/26 12:01</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/121563" target="_blank" rel="noopener noreferrer">99 元，给新的一年留一点惊喜</a></h2>
+      <p>我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。</p>
     </article>
-    </div>
-  </section>
-  <section class="category-section">
-    <h2 class="category-title">科技文化 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/" target="_blank" rel="noopener">Do You Need the Apple Pencil for Your iPhone Duo?</a></h3>
-      <p class="summary">Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-12-26T08:31:37+08:00">12/26 08:31</time></div>
+      <h2 lang="en"><a href="https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial" target="_blank" rel="noopener noreferrer">Pill designed to remove radioactive metals well tolerated in first human trial</a></h2>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/gallery/the-best-puffer-jacket/" target="_blank" rel="noopener">Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI</a></h3>
-      <p class="summary">Our favorite down puffer jackets will keep you warm in the backcountry and around town.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="全球产业" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-12-26T07:45:00+08:00">12/26 07:45</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/" target="_blank" rel="noopener noreferrer">A look back at the European unicorns of 2026</a></h2>
+      <p>57 new unicorns were born out of Europe in 2026 — more than one a week.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/" target="_blank" rel="noopener">Uuna Tek iAuto Real-Pen Handwriting Machine Review</a></h3>
-      <p class="summary">The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to make totally convincing handwriting. If only it wasn’t such a pain to use.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="人工智能" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-12-26T07:25:29+08:00">12/26 07:25</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/" target="_blank" rel="noopener noreferrer">2026 was the year AI pace-quitting became a thing</a></h2>
+      <p>Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/" target="_blank" rel="noopener">Social Media Is Experiencing Its Big Tobacco Moment</a></h3>
-      <p class="summary">Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-12-25T21:00:00+08:00">12/25 21:00</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni" target="_blank" rel="noopener noreferrer">I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good</a></h2>
+      <p>I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta&#x27;s head of Instagram, was the author of the post. He and his friends, it said, had been working on a &quot;dialed&quot; Negroni recipe. For the uninitiated, a Negroni is a famously s…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/" target="_blank" rel="noopener">Prediction Markets Are Ruining Reality TV</a></h3>
-      <p class="summary">Your favorite competition show is now a prediction market. But when spoiled insiders cash in, everyone else loses—and Jeff Probst gets pissed.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-12-25T20:00:00+08:00">12/25 20:00</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth" target="_blank" rel="noopener noreferrer">Jensen Huang and the dark side of the founder myth</a></h2>
+      <p>It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/" target="_blank" rel="noopener">Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use</a></h3>
-      <p class="summary">Level up your AI interactions, even if you’re not on a paid Gemini plan.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-12-25T20:00:00+08:00">12/25 20:00</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning" target="_blank" rel="noopener noreferrer">Volkswagen is the canary in China’s automotive coal mine</a></h2>
+      <p>Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can&#x27;t fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed t…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/" target="_blank" rel="noopener">She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change</a></h3>
-      <p class="summary">For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-12-25T19:00:28+08:00">12/25 19:00</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/" target="_blank" rel="noopener noreferrer">My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to</a></h2>
+      <p>This holiday season, give the gift of repairability.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/att-vs-tmobile/" target="_blank" rel="noopener">AT&amp;T vs. T-Mobile: Unlimited Plans Compared</a></h3>
-      <p class="summary">Both AT&amp;T and T-Mobile offer unlimited talk, text, and data, but how they do it differs. We compare their plans and offerings.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-12-25T15:00:00+08:00">12/25 15:00</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/121353" target="_blank" rel="noopener noreferrer">城市漫步指南：如果在神户悠闲地「生活」一天</a></h2>
+      <p>2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ...</p>
     </article>
-    </div>
-  </section>
-  <section class="category-section">
-    <h2 class="category-title">前沿技术 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/" target="_blank" rel="noopener">Tiny trackers are unlocking the lives of insects</a></h3>
-      <p class="summary">In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching </p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-12-25T10:24:53+08:00">12/25 10:24</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/119962" target="_blank" rel="noopener noreferrer">怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm</a></h2>
+      <p>这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/" target="_blank" rel="noopener">AI is giving people an extreme case of future shock</a></h3>
-      <p class="summary">Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers</p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-12-25T08:49:03+08:00">12/25 08:49</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/121513" target="_blank" rel="noopener noreferrer">派早报：腾讯混元发布 Hy4.1 flash 模型等</a></h2>
+      <p>智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/" target="_blank" rel="noopener">The problem with crop-based jet fuel</a></h3>
-      <p class="summary">Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-fri</p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="人工智能" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-12-25T06:32:42+08:00">12/25 06:32</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/" target="_blank" rel="noopener noreferrer">In defense of OpenAI’s anti-capitalist poet AI agents</a></h2>
+      <p>These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can&#x27;t help but delight in their prioritization of art and companionship over work and capital.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/" target="_blank" rel="noopener">See the data behind our investigation of deaths at the border</a></h3>
-      <p class="summary">Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.  We believe this information c</p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-12-25T02:44:38+08:00">12/25 02:44</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/" target="_blank" rel="noopener noreferrer">Celebrate nature&#x27;s wild and wacky creatures with Animal Oddballs</a></h2>
+      <p>Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year&#x27;s Underdogs</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/" target="_blank" rel="noopener">Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.</a></h3>
-      <p class="summary">After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agen</p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-12-25T02:00:00+08:00">12/25 02:00</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update" target="_blank" rel="noopener noreferrer">Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul</a></h2>
+      <p>Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a &quot;rebirth&quot; for the poorly received hardware. OS3 - which it calls an &quot;agentic operating system&quot; - arrives on the R1 having previously launched on macOS, Windows, and Linux in Septembe…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/" target="_blank" rel="noopener">The Download: Science’s existential AI crisis and the right to know</a></h3>
-      <p class="summary">This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress antic</p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-12-24T23:30:00+08:00">12/24 23:30</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale" target="_blank" rel="noopener noreferrer">Aqara’s feature-rich smart thermostat is 25 percent off for today only</a></h2>
+      <p>If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-tim…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/" target="_blank" rel="noopener">This astrophysicist’s techniques could reveal the very first stars</a></h3>
-      <p class="summary">Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.”  But it was here—as a postdoc</p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-12-24T23:00:23+08:00">12/24 23:00</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/" target="_blank" rel="noopener noreferrer">A spacecraft looked back at Earth to see how to spot oceans on exoplanets</a></h2>
+      <p>Watching Earth from spacecraft to understand what living planets look like.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/" target="_blank" rel="noopener">The Download: The year’s worst tech and biology’s AI reckoning</a></h3>
-      <p class="summary">This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our </p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-12-24T21:34:21+08:00">12/24 21:34</time></div>
+      <h2 lang="en"><a href="https://zacksiri.dev/posts/i-used-to-place-every-brick/" target="_blank" rel="noopener noreferrer">I Used to Place Every Brick</a></h2>
     </article>
-    </div>
-  </section>
-  <section class="category-section">
-    <h2 class="category-title">深度科技 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/" target="_blank" rel="noopener">My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to</a></h3>
-      <p class="summary">This holiday season, give the gift of repairability.</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="人工智能" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-12-24T21:08:03+08:00">12/24 21:08</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes" target="_blank" rel="noopener noreferrer">Meta employees knew AI answers might ‘drive traffic away from publishers’</a></h2>
+      <p>An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that &quot;we&#x27;re benefitting from their content without sharing the benefits($$).&quot; A varie…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/" target="_blank" rel="noopener">Celebrate nature&#x27;s wild and wacky creatures with Animal Oddballs</a></h3>
-      <p class="summary">Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year&#x27;s Underdogs</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-12-24T21:00:41+08:00">12/24 21:00</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/" target="_blank" rel="noopener noreferrer">The best tech of 2026 wasn&#x27;t the stuff companies wanted me to buy</a></h2>
+      <p>Cheap hardware, custom firmware, and the enduring joy of doing it yourself.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/" target="_blank" rel="noopener">A spacecraft looked back at Earth to see how to spot oceans on exoplanets</a></h3>
-      <p class="summary">Watching Earth from spacecraft to understand what living planets look like.</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-12-24T20:00:10+08:00">12/24 20:00</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/" target="_blank" rel="noopener noreferrer">We made some big predictions for 2026 in spaceflight. How did we do?</a></h2>
+      <p>We&#x27;re still waiting on 14 of the 20 things we thought might happen in 2026.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/" target="_blank" rel="noopener">The best tech of 2026 wasn&#x27;t the stuff companies wanted me to buy</a></h3>
-      <p class="summary">Cheap hardware, custom firmware, and the enduring joy of doing it yourself.</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="人工智能" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-12-24T18:00:00+08:00">12/24 18:00</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/" target="_blank" rel="noopener noreferrer">AI is giving people an extreme case of future shock</a></h2>
+      <p>Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/" target="_blank" rel="noopener">We made some big predictions for 2026 in spaceflight. How did we do?</a></h3>
-      <p class="summary">We&#x27;re still waiting on 14 of the 20 things we thought might happen in 2026.</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-12-24T17:30:00+08:00">12/24 17:30</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/121231" target="_blank" rel="noopener noreferrer">30 岁开始的养老计划，为了 80 岁还能独立拉屎</a></h2>
+      <p>我想了半天，觉得无论如何，得能自己上厕所。</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/" target="_blank" rel="noopener">In Memoriam: Our top 12 Clint Eastwood films</a></h3>
-      <p class="summary">Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-12-24T15:00:00+08:00">12/24 15:00</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/121329" target="_blank" rel="noopener noreferrer">给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？</a></h2>
+      <p>如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/" target="_blank" rel="noopener">Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine</a></h3>
-      <p class="summary">SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="人工智能" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-12-24T11:08:02+08:00">12/24 11:08</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/121024" target="_blank" rel="noopener noreferrer">震惊瘫坐之余，我们如何思考 AI「神迹」</a></h2>
+      <p>祝你能找到内心当中的平和与安宁。</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/" target="_blank" rel="noopener">One of the most intricate planetary missions ever stung by its own complexity</a></h3>
-      <p class="summary">BepiColombo&#x27;s failure to ditch its sunshield could have limited impacts on scientific return.</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-12-24T07:10:59+08:00">12/24 07:10</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/" target="_blank" rel="noopener noreferrer">In Memoriam: Our top 12 Clint Eastwood films</a></h2>
+      <p>Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.</p>
+    </article>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-12-24T05:00:50+08:00">12/24 05:00</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/" target="_blank" rel="noopener noreferrer">Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine</a></h2>
+      <p>SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.</p>
+    </article>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-12-24T03:00:10+08:00">12/24 03:00</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/" target="_blank" rel="noopener noreferrer">One of the most intricate planetary missions ever stung by its own complexity</a></h2>
+      <p>BepiColombo&#x27;s failure to ditch its sunshield could have limited impacts on scientific return.</p>
+    </article>
+    <article data-section="前沿研究" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-12-24T01:00:00+08:00">12/24 01:00</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/" target="_blank" rel="noopener noreferrer">The problem with crop-based jet fuel</a></h2>
+      <p>Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-fri…</p>
+    </article>
+    <article data-section="前沿研究" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-12-24T01:00:00+08:00">12/24 01:00</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/" target="_blank" rel="noopener noreferrer">See the data behind our investigation of deaths at the border</a></h2>
+      <p>Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.  We believe this information c…</p>
+    </article>
+    <article data-section="前沿研究" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-12-24T01:00:00+08:00">12/24 01:00</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/" target="_blank" rel="noopener noreferrer">Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.</a></h2>
+      <p>After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agen…</p>
+    </article>
+    <article data-section="人工智能" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-12-23T21:10:00+08:00">12/23 21:10</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/" target="_blank" rel="noopener noreferrer">The Download: Science’s existential AI crisis and the right to know</a></h2>
+      <p>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress antic…</p>
+    </article>
+    <article data-section="前沿研究" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-12-23T18:00:00+08:00">12/23 18:00</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/" target="_blank" rel="noopener noreferrer">This astrophysicist’s techniques could reveal the very first stars</a></h2>
+      <p>Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.”  But it was here—as a postdoc…</p>
+    </article>
+    <article data-section="人工智能" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-12-22T21:10:00+08:00">12/22 21:10</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/" target="_blank" rel="noopener noreferrer">The Download: The year’s worst tech and biology’s AI reckoning</a></h2>
+      <p>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our</p>
     </article>
     </div>
-  </section>
-  <section class="category-section">
-    <h2 class="category-title">数字生活 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://sspai.com/post/121563" target="_blank" rel="noopener">99 元，给新的一年留一点惊喜</a></h3>
-      <p class="summary">我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/121577" target="_blank" rel="noopener">本周看什么 | 最近值得一看的 10 部作品</a></h3>
-      <p class="summary">☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ... 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/121353" target="_blank" rel="noopener">城市漫步指南：如果在神户悠闲地「生活」一天</a></h3>
-      <p class="summary">2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ... 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/119962" target="_blank" rel="noopener">怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm</a></h3>
-      <p class="summary">这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/121513" target="_blank" rel="noopener">派早报：腾讯混元发布 Hy4.1 flash 模型等</a></h3>
-      <p class="summary">智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/121231" target="_blank" rel="noopener">30 岁开始的养老计划，为了 80 岁还能独立拉屎</a></h3>
-      <p class="summary">我想了半天，觉得无论如何，得能自己上厕所。 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/121329" target="_blank" rel="noopener">给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？</a></h3>
-      <p class="summary">如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/121024" target="_blank" rel="noopener">震惊瘫坐之余，我们如何思考 AI「神迹」</a></h3>
-      <p class="summary">祝你能找到内心当中的平和与安宁。 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    </div>
-  </section>
   </main>
-
-  <footer class="site-footer">
-    <p>数据来源：Hacker News · The Verge · TechCrunch · Wired · MIT TR · Ars Technica · 36氪 · 少数派</p>
-    <p>由 <a href="https://github.com/features/actions" target="_blank">GitHub Actions</a> 自动生成 · 托管于 <a href="https://pages.github.com" target="_blank">GitHub Pages</a></p>
-  </footer>
-
-  <script src="/TechNews/assets/app.js"></script>
+  <footer><span>科技日报 · 点击标题可在新标签页阅读原文</span><a href="#top">返回顶部</a></footer>
+  <a id="up" href="#top" aria-label="回到顶部" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
 </body>
 </html>

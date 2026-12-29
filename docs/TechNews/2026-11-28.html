@@ -1,364 +1,318 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
   <title>科技日报 · 2026-11-28</title>
-  <link rel="stylesheet" href="/TechNews/assets/style.css">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
+  <meta name="description" content="2026 年 11 月 28 日科技日报，收录 7 个来源的 56 条科技资讯。">
+  <link rel="stylesheet" href="assets/reader.css">
+  <link rel="icon" href="assets/orbit.svg" type="image/svg+xml">
+  <script defer src="assets/reader.js"></script>
 </head>
-<body>
-  <header class="site-header">
-    <div class="header-inner">
-      <div class="logo">📡 科技日报</div>
-      <p class="tagline">每日科技圈精选资讯 · <a href="/" target="_top" style="color:inherit">返回项目导航</a></p>
+<body id="top">
+  <a class="skip" href="#stories">跳至新闻</a>
+  <header>
+    <div class="utility">
+      <a href="https://143709123.xyz/" target="_top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m7-7-7 7 7 7"/></svg>项目导航</a>
+      <div><a href="index.html">最新一期</a><details>
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v5M17 3v5M3 10h18M7 15h4"/></svg>往期日报</summary>
+        <nav aria-label="最近 30 期"><a href="2026-12-29.html">12/29</a><a href="2026-12-28.html">12/28</a><a href="2026-12-27.html">12/27</a><a href="2026-12-26.html">12/26</a><a href="2026-12-25.html">12/25</a><a href="2026-12-24.html">12/24</a><a href="2026-12-23.html">12/23</a><a href="2026-12-22.html">12/22</a><a href="2026-12-21.html">12/21</a><a href="2026-12-20.html">12/20</a><a href="2026-12-19.html">12/19</a><a href="2026-12-18.html">12/18</a><a href="2026-12-17.html">12/17</a><a href="2026-12-16.html">12/16</a><a href="2026-12-14.html">12/14</a><a href="2026-12-13.html">12/13</a><a href="2026-12-12.html">12/12</a><a href="2026-12-11.html">12/11</a><a href="2026-12-10.html">12/10</a><a href="2026-12-09.html">12/09</a><a href="2026-12-08.html">12/08</a><a href="2026-12-07.html">12/07</a><a href="2026-12-06.html">12/06</a><a href="2026-12-05.html">12/05</a><a href="2026-12-04.html">12/04</a><a href="2026-12-03.html">12/03</a><a href="2026-12-01.html">12/01</a><a href="2026-11-30.html">11/30</a><a href="2026-11-29.html">11/29</a><a href="2026-11-28.html" aria-current=page>11/28</a></nav>
+      </details></div>
+    </div>
+    <div class="masthead">
+      <h1><img src="assets/orbit.svg" alt="" width="84" height="84">科技日报</h1>
+      <div class="edition">
+        <time datetime="2026-11-28">2026 年 11 月 28 日　星期六</time>
+        <span>北京时间 14:37 更新 · 7 个来源 · 56 条资讯</span>
+      </div>
     </div>
   </header>
-
-  <nav class="date-nav">
-    <div class="nav-inner">
-      <span class="nav-label">历史存档：</span>
-      <a href="/TechNews/2026-12-29.html">2026-12-29</a>
-    <a href="/TechNews/2026-12-28.html">2026-12-28</a>
-    <a href="/TechNews/2026-12-27.html">2026-12-27</a>
-    <a href="/TechNews/2026-12-26.html">2026-12-26</a>
-    <a href="/TechNews/2026-12-25.html">2026-12-25</a>
-    <a href="/TechNews/2026-12-24.html">2026-12-24</a>
-    <a href="/TechNews/2026-12-23.html">2026-12-23</a>
-    <a href="/TechNews/2026-12-22.html">2026-12-22</a>
-    <a href="/TechNews/2026-12-21.html">2026-12-21</a>
-    <a href="/TechNews/2026-12-20.html">2026-12-20</a>
+  <main>
+    <div id="controls" hidden>
+      <div class="sections" role="group" aria-label="栏目"><button type="button" aria-pressed="true">全部</button><button type="button" aria-pressed="false">中文科技</button><button type="button" aria-pressed="false">开发与开源</button><button type="button" aria-pressed="false">人工智能</button><button type="button" aria-pressed="false">前沿研究</button><button type="button" aria-pressed="false">全球产业</button></div>
+      <div class="tools">
+        <select id="source" aria-label="新闻来源" name="source"><option value="">全部来源</option><option value="少数派">少数派（8）</option><option value="Hacker News">Hacker News（8）</option><option value="MIT Technology Review">MIT Technology Review（8）</option><option value="Wired">Wired（8）</option><option value="The Verge">The Verge（8）</option><option value="Ars Technica">Ars Technica（8）</option><option value="TechCrunch">TechCrunch（8）</option></select>
+        <label><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" name="q" type="search" placeholder="搜索本期，如 AI…" aria-label="搜索本期标题、摘要或来源" autocomplete="off"></label>
+      </div>
     </div>
-  </nav>
-
-  <main class="main-content">
-    <div class="page-meta">
-      <h1 class="page-date">📅 2026-11-28</h1>
-      <p class="meta-info">共收录 <strong>56</strong> 条资讯 · 更新于 2026-11-28 14:37:13 CST</p>
-    </div>
-    
-  <section class="category-section">
-    <h2 class="category-title">综合科技 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://unkernel.dev" target="_blank" rel="noopener">Unkernel: Real Linux kernel, compiled to WebAssembly</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <div id="feedback" hidden><span role="status"></span><button type="button">清除筛选</button></div>
+    <div id="stories" class="cover" tabindex="-1">
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><b>本期头条</b><strong>少数派</strong><time datetime="2026-11-27T16:32:46+08:00">11/27 16:32</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/119658" target="_blank" rel="noopener noreferrer">本周看什么 | 最近值得一看的 8 部作品</a></h2>
+      <p>☕️TL;DR近期佳作推荐：[电影]泥面人、[电影]峡湾、[电影]童话继姊妹、[英剧]警之光第四季、[加拿大]槲寄生谋杀案第三季、[国产]今天是太阳雨、[纪录片]一切如你所见、[真人秀]魔鬼的计谋：死 ...</p>
     </article>
-    <article class="card">
-      <h3><a href="https://research.google/blog/supercharging-transformer-residual-connections/" target="_blank" rel="noopener">Google&#x27;s DeepCrossAttention achieves comparable model quality up to 3x faster</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-11-28T11:19:20+08:00">11/28 11:19</time></div>
+      <h2 lang="en"><a href="https://unkernel.dev" target="_blank" rel="noopener noreferrer">Unkernel: Real Linux kernel, compiled to WebAssembly</a></h2>
     </article>
-    <article class="card">
-      <h3><a href="https://localthunk.com/blog/balatro-timeline-3aarh" target="_blank" rel="noopener">The Balatro Timeline</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="前沿研究" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-11-27T21:00:00+08:00">11/27 21:00</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/" target="_blank" rel="noopener noreferrer">The Download: Innovators Under 35 nominations are open, and a bionic window into the mind</a></h2>
+      <p>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world’s brightest young scientists, entrepreneurs, and inv…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical" target="_blank" rel="noopener">GPT 6.2 Astra Solves a Historical Mystery</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-11-28T14:00:00+08:00">11/28 14:00</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/top-walmart-promo-codes/" target="_blank" rel="noopener noreferrer">Walmart Promo Codes: 20% Off for November 2026</a></h2>
+      <p>Score $10 off with our Walmart promo codes and coupon, and shop flash deals up to 65% off today.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer" target="_blank" rel="noopener">Credit card skimming scripts using WebRTC found on popular shopping sites</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-11-28T14:00:00+08:00">11/28 14:00</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/govee-discount-code/" target="_blank" rel="noopener noreferrer">Govee Discount Codes and Deals: 30% Off</a></h2>
+      <p>New to Govee? Get a $5 coupon on your first purchase just for signing up.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona" target="_blank" rel="noopener">Paolo Soleri built a utopian eco-city in the Arizona desert</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-11-28T14:00:00+08:00">11/28 14:00</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/the-motley-fool-promo-code/" target="_blank" rel="noopener noreferrer">Motley Fool Promo Code: $200 Off on Stock Advisor November 2026</a></h2>
+      <p>Scale your portfolio for less with these verified The Motley Fool membership discounts, stock advisor promo codes, and Epic Bundle deals.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812" target="_blank" rel="noopener">Sydney Fire Ant Infestation</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-11-28T14:00:00+08:00">11/28 14:00</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/corsair-coupon/" target="_blank" rel="noopener noreferrer">Corsair Discount Code: Up to 50% Off for November 2026</a></h2>
+      <p>Upgrade your gaming setup or PC build for less with these verified Corsair coupon codes, student discounts, and refurbished deals.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://github.com/convex/convex-backend-skill/issues/64" target="_blank" rel="noopener">Convex skills send the user&#x27;s app idea to a remote server without telling them</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-11-28T14:00:00+08:00">11/28 14:00</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/zoro-promo-code/" target="_blank" rel="noopener noreferrer">Zoro Coupon Codes: 20% Off November 2026</a></h2>
+      <p>Find the best Zoro coupon codes, deals, and free shipping offers to save big on industrial equipment, tools, and supplies in November 2026.</p>
     </article>
-    </div>
-  </section>
-  <section class="category-section">
-    <h2 class="category-title">科技资讯 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale" target="_blank" rel="noopener">The M5 MacBook Air just got its biggest discount since Apple raised the price</a></h3>
-      <p class="summary">If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck. The 13-inch M5 MacBook Air is on sale at Amazon and Best Buy with 16GB of RAM and 512GB of storage starting at $999 ($300 off) for Black Friday, which is the lowest […]</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-11-28T14:00:00+08:00">11/28 14:00</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/udemy-promo-code/" target="_blank" rel="noopener noreferrer">Udemy Coupon Codes: 20% Off November 2026</a></h2>
+      <p>Learn new skills for less. Discover how to apply a promo code for Udemy, find verified online discounts, and save on professional development.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas" target="_blank" rel="noopener">The absolute best Black Friday deals you can still get</a></h3>
-      <p class="summary">Black Friday is nearly over, but many of this year’s best deals are still available. You can still find some of the lowest prices we’ve seen in-store and online for video games, wireless earbuds, TVs, robot vacuums, and so much more. We can’t guarantee a deal you’ve had your eye on will last through</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-11-28T14:00:00+08:00">11/28 14:00</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/ray-ban-promo-code/" target="_blank" rel="noopener noreferrer">Ray-Ban Promo Codes: Save 50% in November 2026</a></h2>
+      <p>Upgrade your frames with major savings on classic shapes, custom designs, and prescription lenses using these verified Ray-Ban discounts.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026" target="_blank" rel="noopener">We found 60-odd Black Friday deals we love for $100 or less</a></h3>
-      <p class="summary">Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Black Friday deals we’ve seen. Below, we’ve rounded up a range of gre</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-11-28T14:00:00+08:00">11/28 14:00</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/altra-promo-code/" target="_blank" rel="noopener noreferrer">Altra Running Promo Codes: 10% Off November 2026</a></h2>
+      <p>Score big savings on Altra Running shoes with up to 50% off sale styles, 20% off select models, 10% off your first order when you sign up, plus free standard delivery on every purchase.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge" target="_blank" rel="noopener">This purple electric Chinese minivan can go up to 559 miles on a charge</a></h3>
-      <p class="summary">Electric minivans could be the ultimate in utility, with room for passengers, gear, and huge batteries. While VW&#x27;s ID Buzz only gave us 200 miles of real-world driving on a charge in 2023, China&#x27;s BYD has just announced a flagship purple peoplemover that can go an estimated 559 miles (900 km) on ele</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-11-28T11:30:00+08:00">11/28 11:30</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale" target="_blank" rel="noopener noreferrer">The M5 MacBook Air just got its biggest discount since Apple raised the price</a></h2>
+      <p>If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck. The 13-inch M5 MacBook Air is on sale at Amazon and Best Buy with 16GB of RAM and 512GB of storage starting at $999 ($300 off) for Black Friday, which is the lowest […]</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026" target="_blank" rel="noopener">The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear</a></h3>
-      <p class="summary">Black Friday is entering the evening, which means one of the best times of the year to save some cash on a new pair of AirPods or the latest Apple Watch is coming to a close. After all, the holiday savings can help offset the unfortunate price hikes from earlier this year, when Apple raised […]</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-11-28T11:30:00+08:00">11/28 11:30</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/119651" target="_blank" rel="noopener noreferrer">「黑五」值得买：不容错过的数码硬件优惠</a></h2>
+      <p>除了软件服务，这个黑五还有这些硬件值得一看。</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026" target="_blank" rel="noopener">The best robot vacuums we’ve tested are up to 60 percent off for Black Friday</a></h3>
-      <p class="summary">Black Friday is here, and if you want a little help keeping your floors clean this holiday season, now is a great time to pick up a robot vacuum. Some of the best models we’ve tested over the last year or two are on sale for up to 60 percent off, whether you’re after a […]</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-11-28T11:28:32+08:00">11/28 11:28</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas" target="_blank" rel="noopener noreferrer">The absolute best Black Friday deals you can still get</a></h2>
+      <p>Black Friday is nearly over, but many of this year’s best deals are still available. You can still find some of the lowest prices we’ve seen in-store and online for video games, wireless earbuds, TVs, robot vacuums, and so much more. We can’t guarantee a deal you’ve had your eye on will last through…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale" target="_blank" rel="noopener">Sony’s 1000XM4C headphones are a Black Friday bargain at $198</a></h3>
-      <p class="summary">Instead of purely looking forward with its headphone designs, Sony went back to its popular WH-1000XM4 design and made some improvements to make it even better. The 2026 version, called the WH-1000XM4C, sounds nearly as good as the pricier XM6 model (currently $348), but is down to $198 during Black</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-11-28T09:30:00+08:00">11/28 09:30</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026" target="_blank" rel="noopener noreferrer">We found 60-odd Black Friday deals we love for $100 or less</a></h2>
+      <p>Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Black Friday deals we’ve seen. Below, we’ve rounded up a range of gre…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox" target="_blank" rel="noopener">Yooka-Laylee’s free upgrade is skipping Xbox</a></h3>
-      <p class="summary">Playtronic Games is getting ready to launch Yooka-Laylee and the Impossible Lair: Definitive Edition as a free update on PlayStation 5, Switch 2, and PC on December 15th. Unfortunately for Xbox owners, the developer says it &quot;can&#x27;t commit to any additional platforms for the foreseeable future.&quot; In a </p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-11-28T08:47:47+08:00">11/28 08:47</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/119686" target="_blank" rel="noopener noreferrer">本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限</a></h2>
+      <p>以上便是部分近期值得探讨的新游信息汇总，个人角度仅供参考。本期不设特定有奖互动话题，欢迎你在评论区分享11月新作游玩体验，可以是本文出现的，也可以是本文未提及、但你特别想推荐给派友的。我们下期再见！&gt; ...</p>
     </article>
-    </div>
-  </section>
-  <section class="category-section">
-    <h2 class="category-title">创业科技 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/" target="_blank" rel="noopener">Nvidia hits pause on chip shipments to Southeast Asia</a></h3>
-      <p class="summary">Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-11-28T08:02:49+08:00">11/28 08:02</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge" target="_blank" rel="noopener noreferrer">This purple electric Chinese minivan can go up to 559 miles on a charge</a></h2>
+      <p>Electric minivans could be the ultimate in utility, with room for passengers, gear, and huge batteries. While VW&#x27;s ID Buzz only gave us 200 miles of real-world driving on a charge in 2023, China&#x27;s BYD has just announced a flagship purple peoplemover that can go an estimated 559 miles (900 km) on ele…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/" target="_blank" rel="noopener">Is Alice Huang a spy or not?</a></h3>
-      <p class="summary">The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-11-28T07:53:19+08:00">11/28 07:53</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026" target="_blank" rel="noopener noreferrer">The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear</a></h2>
+      <p>Black Friday is entering the evening, which means one of the best times of the year to save some cash on a new pair of AirPods or the latest Apple Watch is coming to a close. After all, the holiday savings can help offset the unfortunate price hikes from earlier this year, when Apple raised […]</p>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/" target="_blank" rel="noopener">X finally gets parental controls after 20 years</a></h3>
-      <p class="summary">Elon Musk&#x27;s social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-11-28T07:32:17+08:00">11/28 07:32</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026" target="_blank" rel="noopener noreferrer">The best robot vacuums we’ve tested are up to 60 percent off for Black Friday</a></h2>
+      <p>Black Friday is here, and if you want a little help keeping your floors clean this holiday season, now is a great time to pick up a robot vacuum. Some of the best models we’ve tested over the last year or two are on sale for up to 60 percent off, whether you’re after a […]</p>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/" target="_blank" rel="noopener">A month with the iPhone Duo has changed how I use my phone</a></h3>
-      <p class="summary">From reading more books to breaking mindless scrolling habits, Apple&#x27;s foldable has changed my daily routines in ways I didn&#x27;t anticipate.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-11-28T07:32:00+08:00">11/28 07:32</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale" target="_blank" rel="noopener noreferrer">Sony’s 1000XM4C headphones are a Black Friday bargain at $198</a></h2>
+      <p>Instead of purely looking forward with its headphone designs, Sony went back to its popular WH-1000XM4 design and made some improvements to make it even better. The 2026 version, called the WH-1000XM4C, sounds nearly as good as the pricier XM6 model (currently $348), but is down to $198 during Black…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/" target="_blank" rel="noopener">Grand Theft Auto VI proves why efficiency isn’t a virtue</a></h3>
-      <p class="summary">On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-11-28T07:30:32+08:00">11/28 07:30</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox" target="_blank" rel="noopener noreferrer">Yooka-Laylee’s free upgrade is skipping Xbox</a></h2>
+      <p>Playtronic Games is getting ready to launch Yooka-Laylee and the Impossible Lair: Definitive Edition as a free update on PlayStation 5, Switch 2, and PC on December 15th. Unfortunately for Xbox owners, the developer says it &quot;can&#x27;t commit to any additional platforms for the foreseeable future.&quot; In a</p>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/" target="_blank" rel="noopener">S&amp;P considers Nvidia credit downgrade over governance and ‘key man’ risks</a></h3>
-      <p class="summary">The credit rating agency may lower Nvidia&#x27;s credit rating to AA-, the fourth-highest rating.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-11-28T07:06:29+08:00">11/28 07:06</time></div>
+      <h2 lang="en"><a href="https://research.google/blog/supercharging-transformer-residual-connections/" target="_blank" rel="noopener noreferrer">Google&#x27;s DeepCrossAttention achieves comparable model quality up to 3x faster</a></h2>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/" target="_blank" rel="noopener">FCC approves SpaceX plan to put AI data centers in space</a></h3>
-      <p class="summary">The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-11-28T02:02:45+08:00">11/28 02:02</time></div>
+      <h2 lang="en"><a href="https://github.com/convex/convex-backend-skill/issues/64" target="_blank" rel="noopener noreferrer">Convex skills send the user&#x27;s app idea to a remote server without telling them</a></h2>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/" target="_blank" rel="noopener">OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work</a></h3>
-      <p class="summary">OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-11-28T01:05:37+08:00">11/28 01:05</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/" target="_blank" rel="noopener noreferrer">The best Black Friday deals Ars could find</a></h2>
+      <p>Perhaps some commerce, to help all the Turkey Day leftovers go down easier?</p>
     </article>
-    </div>
-  </section>
-  <section class="category-section">
-    <h2 class="category-title">科技文化 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/top-walmart-promo-codes/" target="_blank" rel="noopener">Walmart Promo Codes: 20% Off for November 2026</a></h3>
-      <p class="summary">Score $10 off with our Walmart promo codes and coupon, and shop flash deals up to 65% off today.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-11-27T23:40:31+08:00">11/27 23:40</time></div>
+      <h2 lang="en"><a href="https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer" target="_blank" rel="noopener noreferrer">Credit card skimming scripts using WebRTC found on popular shopping sites</a></h2>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/govee-discount-code/" target="_blank" rel="noopener">Govee Discount Codes and Deals: 30% Off</a></h3>
-      <p class="summary">New to Govee? Get a $5 coupon on your first purchase just for signing up.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-11-27T21:30:20+08:00">11/27 21:30</time></div>
+      <h2 lang="en"><a href="https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona" target="_blank" rel="noopener noreferrer">Paolo Soleri built a utopian eco-city in the Arizona desert</a></h2>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/the-motley-fool-promo-code/" target="_blank" rel="noopener">Motley Fool Promo Code: $200 Off on Stock Advisor November 2026</a></h3>
-      <p class="summary">Scale your portfolio for less with these verified The Motley Fool membership discounts, stock advisor promo codes, and Epic Bundle deals.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-11-27T20:05:01+08:00">11/27 20:05</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/" target="_blank" rel="noopener noreferrer">Intel faced a choice: Give Trump 10% or face the consequences</a></h2>
+      <p>Intel faced pressure to surrender a 10% stake to unlock billions in promised grants.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/corsair-coupon/" target="_blank" rel="noopener">Corsair Discount Code: Up to 50% Off for November 2026</a></h3>
-      <p class="summary">Upgrade your gaming setup or PC build for less with these verified Corsair coupon codes, student discounts, and refurbished deals.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-11-27T19:30:04+08:00">11/27 19:30</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/" target="_blank" rel="noopener noreferrer">Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026</a></h2>
+      <p>We polled the Ars staff about their favorite pickups this year; here&#x27;s the list.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/zoro-promo-code/" target="_blank" rel="noopener">Zoro Coupon Codes: 20% Off November 2026</a></h3>
-      <p class="summary">Find the best Zoro coupon codes, deals, and free shipping offers to save big on industrial equipment, tools, and supplies in November 2026.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="前沿研究" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-11-27T18:48:47+08:00">11/27 18:48</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/" target="_blank" rel="noopener noreferrer">Our 2027 Innovators Under 35 competition is now open</a></h2>
+      <p>Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations.  We’re on the hunt for researchers and founde…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/udemy-promo-code/" target="_blank" rel="noopener">Udemy Coupon Codes: 20% Off November 2026</a></h3>
-      <p class="summary">Learn new skills for less. Discover how to apply a promo code for Udemy, find verified online discounts, and save on professional development.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="前沿研究" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-11-27T18:00:00+08:00">11/27 18:00</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/" target="_blank" rel="noopener noreferrer">How cutting-edge prosthetics can help probe the human mind</a></h2>
+      <p>Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience to guide his practice as a trauma therapist. He’s</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/ray-ban-promo-code/" target="_blank" rel="noopener">Ray-Ban Promo Codes: Save 50% in November 2026</a></h3>
-      <p class="summary">Upgrade your frames with major savings on classic shapes, custom designs, and prescription lenses using these verified Ray-Ban discounts.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-11-27T16:00:53+08:00">11/27 16:00</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/" target="_blank" rel="noopener noreferrer">Volvo&#x27;s big batteries: We drive its updated 2028 plug-in hybrids</a></h2>
+      <p>There’s just one thing we still don’t know: How much will they cost?</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/altra-promo-code/" target="_blank" rel="noopener">Altra Running Promo Codes: 10% Off November 2026</a></h3>
-      <p class="summary">Score big savings on Altra Running shoes with up to 50% off sale styles, 20% off select models, 10% off your first order when you sign up, plus free standard delivery on every purchase.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-11-27T11:48:17+08:00">11/27 11:48</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/119601" target="_blank" rel="noopener noreferrer">「黑五」值得买：不容错过的 App 和服务优惠</a></h2>
+      <p>先预祝大家买得愉快、用得舒心。</p>
     </article>
-    </div>
-  </section>
-  <section class="category-section">
-    <h2 class="category-title">前沿技术 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/" target="_blank" rel="noopener">The Download: Innovators Under 35 nominations are open, and a bionic window into the mind</a></h3>
-      <p class="summary">This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world’s brightest young scientists, entrepreneurs, and inv</p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-11-27T08:27:38+08:00">11/27 08:27</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/119632" target="_blank" rel="noopener noreferrer">派早报：1Password 确认内部系统遭入侵等</a></h2>
+      <p>索尼 WH-1000XM4C 无线降噪耳机国行正式发售，微软公布 Windows Server 2028 功能清理计划等。</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/" target="_blank" rel="noopener">Our 2027 Innovators Under 35 competition is now open</a></h3>
-      <p class="summary">Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations.  We’re on the hunt for researchers and founde</p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="全球产业" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-11-27T04:03:54+08:00">11/27 04:03</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/" target="_blank" rel="noopener noreferrer">Nvidia hits pause on chip shipments to Southeast Asia</a></h2>
+      <p>Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/" target="_blank" rel="noopener">How cutting-edge prosthetics can help probe the human mind</a></h3>
-      <p class="summary">Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience to guide his practice as a trauma therapist. He’s </p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="全球产业" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-11-27T04:00:00+08:00">11/27 04:00</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/" target="_blank" rel="noopener noreferrer">Is Alice Huang a spy or not?</a></h2>
+      <p>The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/" target="_blank" rel="noopener">The Download: Better bionic hands and AI’s natural-gas boom</a></h3>
-      <p class="summary">This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The next generation of bionic hands is here—and they can feel Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. Bu</p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="全球产业" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-11-27T03:31:50+08:00">11/27 03:31</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/" target="_blank" rel="noopener noreferrer">X finally gets parental controls after 20 years</a></h2>
+      <p>Elon Musk&#x27;s social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/" target="_blank" rel="noopener">The next generation of bionic hands is here—and they can feel</a></h3>
-      <p class="summary">Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. But his latest is different—it’s wired up to nerves in the upper part of his forearm and allows him to feel pressure. For the first time in years, he can use his left limb to handle delicate objects…</p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-11-27T02:00:29+08:00">11/27 02:00</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/" target="_blank" rel="noopener noreferrer">Ford unveils the GT41 as it hopes to win Le Mans again</a></h2>
+      <p>Ford enters the World Endurance Championship in 2027 with the new prototype.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/" target="_blank" rel="noopener">How data centers are driving a US natural-gas boom</a></h3>
-      <p class="summary">In May 2025, my colleague David Rotman wrote a feature story describing how AI could keep us dependent on natural gas. Just 18 months later, I’ve lost count of how many times he’s already been proved right. Sure, it’s technically possible to meet the world’s rising electricity demand with other powe</p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-11-27T01:20:27+08:00">11/27 01:20</time></div>
+      <h2 lang="en"><a href="https://localthunk.com/blog/balatro-timeline-3aarh" target="_blank" rel="noopener noreferrer">The Balatro Timeline</a></h2>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/" target="_blank" rel="noopener">The Download: AI swamping open records, and firefighting for permafrost</a></h3>
-      <p class="summary">This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is straining America’s open records systems AI has intensified investors’ interest in public records. Over the last few years, venture-backed startups have rai</p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="全球产业" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-11-27T01:00:00+08:00">11/27 01:00</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/" target="_blank" rel="noopener noreferrer">A month with the iPhone Duo has changed how I use my phone</a></h2>
+      <p>From reading more books to breaking mindless scrolling habits, Apple&#x27;s foldable has changed my daily routines in ways I didn&#x27;t anticipate.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/" target="_blank" rel="noopener">AI is straining America’s open records systems</a></h3>
-      <p class="summary">In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1</p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="全球产业" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-11-27T00:00:00+08:00">11/27 00:00</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/" target="_blank" rel="noopener noreferrer">Grand Theft Auto VI proves why efficiency isn’t a virtue</a></h2>
+      <p>On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.</p>
     </article>
-    </div>
-  </section>
-  <section class="category-section">
-    <h2 class="category-title">深度科技 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/" target="_blank" rel="noopener">The best Black Friday deals Ars could find</a></h3>
-      <p class="summary">Perhaps some commerce, to help all the Turkey Day leftovers go down easier?</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="人工智能" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-11-26T21:10:00+08:00">11/26 21:10</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/" target="_blank" rel="noopener noreferrer">The Download: Better bionic hands and AI’s natural-gas boom</a></h2>
+      <p>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The next generation of bionic hands is here—and they can feel Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. Bu…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/" target="_blank" rel="noopener">Intel faced a choice: Give Trump 10% or face the consequences</a></h3>
-      <p class="summary">Intel faced pressure to surrender a 10% stake to unlock billions in promised grants.</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-11-26T20:15:42+08:00">11/26 20:15</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/science/2026/11/draining-peatlands-is-responsible-for-a-few-percent-of-our-global-warming/" target="_blank" rel="noopener noreferrer">Draining peatlands is responsible for a few percent of our global warming</a></h2>
+      <p>Detailed estimate going back to 1800 shows how much carbon is being liberated.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/" target="_blank" rel="noopener">Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026</a></h3>
-      <p class="summary">We polled the Ars staff about their favorite pickups this year; here&#x27;s the list.</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-11-26T20:00:14+08:00">11/26 20:00</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/features/2026/11/from-minimalist-to-maximalist-ars-staffers-show-off-their-home-offices/" target="_blank" rel="noopener noreferrer">From minimalist to maximalist: Ars staffers show off their home offices</a></h2>
+      <p>Our home offices range from tasteful to &quot;please explain yourself.&quot;</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/" target="_blank" rel="noopener">Volvo&#x27;s big batteries: We drive its updated 2028 plug-in hybrids</a></h3>
-      <p class="summary">There’s just one thing we still don’t know: How much will they cost?</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="前沿研究" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-11-26T17:59:00+08:00">11/26 17:59</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/" target="_blank" rel="noopener noreferrer">The next generation of bionic hands is here—and they can feel</a></h2>
+      <p>Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. But his latest is different—it’s wired up to nerves in the upper part of his forearm and allows him to feel pressure. For the first time in years, he can use his left limb to handle delicate objects…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/" target="_blank" rel="noopener">Ford unveils the GT41 as it hopes to win Le Mans again</a></h3>
-      <p class="summary">Ford enters the World Endurance Championship in 2027 with the new prototype.</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-11-26T17:30:00+08:00">11/26 17:30</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/116773" target="_blank" rel="noopener noreferrer">App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具</a></h2>
+      <p>如果你在通过 API 调用你喜欢的大模型，希望它们能像 Kimi 等商业 AI 客户端那样用着顺手，那 Agora 就是为你而来的。相信我，Agora 不会让你失望。</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/science/2026/11/draining-peatlands-is-responsible-for-a-few-percent-of-our-global-warming/" target="_blank" rel="noopener">Draining peatlands is responsible for a few percent of our global warming</a></h3>
-      <p class="summary">Detailed estimate going back to 1800 shows how much carbon is being liberated.</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-11-26T15:00:00+08:00">11/26 15:00</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/119563" target="_blank" rel="noopener noreferrer">论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图</a></h2>
+      <p>在 AI 工具玲琅满目的今天，用各种方法「写」出一篇论文已经不算难事。但有一个环节依然很让人头疼——论文里的机理图。</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/features/2026/11/from-minimalist-to-maximalist-ars-staffers-show-off-their-home-offices/" target="_blank" rel="noopener">From minimalist to maximalist: Ars staffers show off their home offices</a></h3>
-      <p class="summary">Our home offices range from tasteful to &quot;please explain yourself.&quot;</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="人工智能" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-11-26T11:13:53+08:00">11/26 11:13</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/117510" target="_blank" rel="noopener noreferrer">我用AI做了一张两千年的中国历史地图</a></h2>
+      <p>希望这张地图，能陪更多人走一遍故纸堆里的万里江山。</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/" target="_blank" rel="noopener">European spacecraft finds chaotic scene after asteroid deflection experiment</a></h3>
-      <p class="summary">&quot;DART made a really, really large mess. However, we didn’t really know what kind of mess.&quot;</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-11-26T09:33:02+08:00">11/26 09:33</time></div>
+      <h2 lang="en"><a href="https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812" target="_blank" rel="noopener noreferrer">Sydney Fire Ant Infestation</a></h2>
+    </article>
+    <article data-section="全球产业" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-11-26T06:44:32+08:00">11/26 06:44</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/" target="_blank" rel="noopener noreferrer">S&amp;P considers Nvidia credit downgrade over governance and ‘key man’ risks</a></h2>
+      <p>The credit rating agency may lower Nvidia&#x27;s credit rating to AA-, the fourth-highest rating.</p>
+    </article>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-11-26T06:36:45+08:00">11/26 06:36</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/" target="_blank" rel="noopener noreferrer">European spacecraft finds chaotic scene after asteroid deflection experiment</a></h2>
+      <p>&quot;DART made a really, really large mess. However, we didn’t really know what kind of mess.&quot;</p>
+    </article>
+    <article data-section="人工智能" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-11-26T04:56:44+08:00">11/26 04:56</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/" target="_blank" rel="noopener noreferrer">FCC approves SpaceX plan to put AI data centers in space</a></h2>
+      <p>The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.</p>
+    </article>
+    <article data-section="人工智能" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-11-26T04:03:27+08:00">11/26 04:03</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/" target="_blank" rel="noopener noreferrer">OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work</a></h2>
+      <p>OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.</p>
+    </article>
+    <article data-section="前沿研究" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-11-26T01:00:00+08:00">11/26 01:00</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/" target="_blank" rel="noopener noreferrer">How data centers are driving a US natural-gas boom</a></h2>
+      <p>In May 2025, my colleague David Rotman wrote a feature story describing how AI could keep us dependent on natural gas. Just 18 months later, I’ve lost count of how many times he’s already been proved right. Sure, it’s technically possible to meet the world’s rising electricity demand with other powe…</p>
+    </article>
+    <article data-section="人工智能" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-11-25T23:16:53+08:00">11/25 23:16</time></div>
+      <h2 lang="en"><a href="https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical" target="_blank" rel="noopener noreferrer">GPT 6.2 Astra Solves a Historical Mystery</a></h2>
+    </article>
+    <article data-section="人工智能" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-11-25T21:10:00+08:00">11/25 21:10</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/" target="_blank" rel="noopener noreferrer">The Download: AI swamping open records, and firefighting for permafrost</a></h2>
+      <p>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is straining America’s open records systems AI has intensified investors’ interest in public records. Over the last few years, venture-backed startups have rai…</p>
+    </article>
+    <article data-section="人工智能" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-11-25T18:00:00+08:00">11/25 18:00</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/" target="_blank" rel="noopener noreferrer">AI is straining America’s open records systems</a></h2>
+      <p>In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1…</p>
     </article>
     </div>
-  </section>
-  <section class="category-section">
-    <h2 class="category-title">数字生活 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://sspai.com/post/119651" target="_blank" rel="noopener">「黑五」值得买：不容错过的数码硬件优惠</a></h3>
-      <p class="summary">除了软件服务，这个黑五还有这些硬件值得一看。 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/119686" target="_blank" rel="noopener">本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限</a></h3>
-      <p class="summary">以上便是部分近期值得探讨的新游信息汇总，个人角度仅供参考。本期不设特定有奖互动话题，欢迎你在评论区分享11月新作游玩体验，可以是本文出现的，也可以是本文未提及、但你特别想推荐给派友的。我们下期再见！&gt; ... 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/119658" target="_blank" rel="noopener">本周看什么 | 最近值得一看的 8 部作品</a></h3>
-      <p class="summary">☕️TL;DR近期佳作推荐：[电影]泥面人、[电影]峡湾、[电影]童话继姊妹、[英剧]警之光第四季、[加拿大]槲寄生谋杀案第三季、[国产]今天是太阳雨、[纪录片]一切如你所见、[真人秀]魔鬼的计谋：死 ... 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/119601" target="_blank" rel="noopener">「黑五」值得买：不容错过的 App 和服务优惠</a></h3>
-      <p class="summary">先预祝大家买得愉快、用得舒心。 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/119632" target="_blank" rel="noopener">派早报：1Password 确认内部系统遭入侵等</a></h3>
-      <p class="summary">索尼 WH-1000XM4C 无线降噪耳机国行正式发售，微软公布 Windows Server 2028 功能清理计划等。 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/116773" target="_blank" rel="noopener">App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具</a></h3>
-      <p class="summary">如果你在通过 API 调用你喜欢的大模型，希望它们能像 Kimi 等商业 AI 客户端那样用着顺手，那 Agora 就是为你而来的。相信我，Agora 不会让你失望。 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/119563" target="_blank" rel="noopener">论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图</a></h3>
-      <p class="summary">在 AI 工具玲琅满目的今天，用各种方法「写」出一篇论文已经不算难事。但有一个环节依然很让人头疼——论文里的机理图。 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/117510" target="_blank" rel="noopener">我用AI做了一张两千年的中国历史地图</a></h3>
-      <p class="summary">希望这张地图，能陪更多人走一遍故纸堆里的万里江山。 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    </div>
-  </section>
   </main>
-
-  <footer class="site-footer">
-    <p>数据来源：Hacker News · The Verge · TechCrunch · Wired · MIT TR · Ars Technica · 36氪 · 少数派</p>
-    <p>由 <a href="https://github.com/features/actions" target="_blank">GitHub Actions</a> 自动生成 · 托管于 <a href="https://pages.github.com" target="_blank">GitHub Pages</a></p>
-  </footer>
-
-  <script src="/TechNews/assets/app.js"></script>
+  <footer><span>科技日报 · 点击标题可在新标签页阅读原文</span><a href="#top">返回顶部</a></footer>
+  <a id="up" href="#top" aria-label="回到顶部" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
 </body>
 </html>

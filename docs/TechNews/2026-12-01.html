@@ -1,364 +1,318 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
   <title>科技日报 · 2026-12-01</title>
-  <link rel="stylesheet" href="/TechNews/assets/style.css">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
+  <meta name="description" content="2026 年 12 月 1 日科技日报，收录 7 个来源的 56 条科技资讯。">
+  <link rel="stylesheet" href="assets/reader.css">
+  <link rel="icon" href="assets/orbit.svg" type="image/svg+xml">
+  <script defer src="assets/reader.js"></script>
 </head>
-<body>
-  <header class="site-header">
-    <div class="header-inner">
-      <div class="logo">📡 科技日报</div>
-      <p class="tagline">每日科技圈精选资讯 · <a href="/" target="_top" style="color:inherit">返回项目导航</a></p>
+<body id="top">
+  <a class="skip" href="#stories">跳至新闻</a>
+  <header>
+    <div class="utility">
+      <a href="https://143709123.xyz/" target="_top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m7-7-7 7 7 7"/></svg>项目导航</a>
+      <div><a href="index.html">最新一期</a><details>
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v5M17 3v5M3 10h18M7 15h4"/></svg>往期日报</summary>
+        <nav aria-label="最近 30 期"><a href="2026-12-29.html">12/29</a><a href="2026-12-28.html">12/28</a><a href="2026-12-27.html">12/27</a><a href="2026-12-26.html">12/26</a><a href="2026-12-25.html">12/25</a><a href="2026-12-24.html">12/24</a><a href="2026-12-23.html">12/23</a><a href="2026-12-22.html">12/22</a><a href="2026-12-21.html">12/21</a><a href="2026-12-20.html">12/20</a><a href="2026-12-19.html">12/19</a><a href="2026-12-18.html">12/18</a><a href="2026-12-17.html">12/17</a><a href="2026-12-16.html">12/16</a><a href="2026-12-14.html">12/14</a><a href="2026-12-13.html">12/13</a><a href="2026-12-12.html">12/12</a><a href="2026-12-11.html">12/11</a><a href="2026-12-10.html">12/10</a><a href="2026-12-09.html">12/09</a><a href="2026-12-08.html">12/08</a><a href="2026-12-07.html">12/07</a><a href="2026-12-06.html">12/06</a><a href="2026-12-05.html">12/05</a><a href="2026-12-04.html">12/04</a><a href="2026-12-03.html">12/03</a><a href="2026-12-01.html" aria-current=page>12/01</a><a href="2026-11-30.html">11/30</a><a href="2026-11-29.html">11/29</a><a href="2026-11-28.html">11/28</a></nav>
+      </details></div>
+    </div>
+    <div class="masthead">
+      <h1><img src="assets/orbit.svg" alt="" width="84" height="84">科技日报</h1>
+      <div class="edition">
+        <time datetime="2026-12-01">2026 年 12 月 1 日　星期二</time>
+        <span>北京时间 22:41 更新 · 7 个来源 · 56 条资讯</span>
+      </div>
     </div>
   </header>
-
-  <nav class="date-nav">
-    <div class="nav-inner">
-      <span class="nav-label">历史存档：</span>
-      <a href="/TechNews/2026-12-29.html">2026-12-29</a>
-    <a href="/TechNews/2026-12-28.html">2026-12-28</a>
-    <a href="/TechNews/2026-12-27.html">2026-12-27</a>
-    <a href="/TechNews/2026-12-26.html">2026-12-26</a>
-    <a href="/TechNews/2026-12-25.html">2026-12-25</a>
-    <a href="/TechNews/2026-12-24.html">2026-12-24</a>
-    <a href="/TechNews/2026-12-23.html">2026-12-23</a>
-    <a href="/TechNews/2026-12-22.html">2026-12-22</a>
-    <a href="/TechNews/2026-12-21.html">2026-12-21</a>
-    <a href="/TechNews/2026-12-20.html">2026-12-20</a>
+  <main>
+    <div id="controls" hidden>
+      <div class="sections" role="group" aria-label="栏目"><button type="button" aria-pressed="true">全部</button><button type="button" aria-pressed="false">中文科技</button><button type="button" aria-pressed="false">开发与开源</button><button type="button" aria-pressed="false">人工智能</button><button type="button" aria-pressed="false">全球产业</button></div>
+      <div class="tools">
+        <select id="source" aria-label="新闻来源" name="source"><option value="">全部来源</option><option value="少数派">少数派（8）</option><option value="Hacker News">Hacker News（8）</option><option value="TechCrunch">TechCrunch（8）</option><option value="Ars Technica">Ars Technica（8）</option><option value="The Verge">The Verge（8）</option><option value="Wired">Wired（8）</option><option value="MIT Technology Review">MIT Technology Review（8）</option></select>
+        <label><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" name="q" type="search" placeholder="搜索本期，如 AI…" aria-label="搜索本期标题、摘要或来源" autocomplete="off"></label>
+      </div>
     </div>
-  </nav>
-
-  <main class="main-content">
-    <div class="page-meta">
-      <h1 class="page-date">📅 2026-12-01</h1>
-      <p class="meta-info">共收录 <strong>56</strong> 条资讯 · 更新于 2026-12-01 22:41:08 CST</p>
-    </div>
-    
-  <section class="category-section">
-    <h2 class="category-title">综合科技 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://adventofcode.com/2026" target="_blank" rel="noopener">Advent of Code 2026</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <div id="feedback" hidden><span role="status"></span><button type="button">清除筛选</button></div>
+    <div id="stories" class="cover" tabindex="-1">
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><b>本期头条</b><strong>少数派</strong><time datetime="2026-12-01T08:21:28+08:00">12/01 08:21</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/119840" target="_blank" rel="noopener noreferrer">派早报：英伟达扩大国家安全与出口管制合规措施等</a></h2>
+      <p>少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ...</p>
     </article>
-    <article class="card">
-      <h3><a href="https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/" target="_blank" rel="noopener">Fake Meta Ads Manager apps passed App Store review; two ran as Apple&#x27;s top ad</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-12-01T21:47:57+08:00">12/01 21:47</time></div>
+      <h2 lang="en"><a href="https://adventofcode.com/2026" target="_blank" rel="noopener noreferrer">Advent of Code 2026</a></h2>
     </article>
-    <article class="card">
-      <h3><a href="https://lucumr.pocoo.org/2026/11/28/bob/" target="_blank" rel="noopener">Bob&#x27;s Company</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="全球产业" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-12-01T22:21:59+08:00">12/01 22:21</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/" target="_blank" rel="noopener noreferrer">Pure raises $13 million to build a modern market for precious metals</a></h2>
+      <p>Pure aims to be an online marketplace for precious metals, similar to what already exists for stocks and prediction markets.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://draftmux.raine.dev/" target="_blank" rel="noopener">Show HN: A GUI for polishing the text your coding agent writes</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="全球产业" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-12-01T22:20:50+08:00">12/01 22:20</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/" target="_blank" rel="noopener noreferrer">Khosla Ventures files to raise more than $6B across three new funds</a></h2>
+      <p>Khosla Ventures is raising three new venture funds, according to SEC filings.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html" target="_blank" rel="noopener">Squashfs: Fix a lot of AI issues and AI style issues</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-12-01T22:15:12+08:00">12/01 22:15</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/" target="_blank" rel="noopener noreferrer">Earth just spent a full week above 2° C of warming for the first time</a></h2>
+      <p>A warming planet crosses a troubling new temperature milestone.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://adam.ci/train/goals-do-not-work/" target="_blank" rel="noopener">Goals don&#x27;t work. Rely on your values</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-12-01T22:15:00+08:00">12/01 22:15</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/entertainment/1047215/gta-6-size-secrets" target="_blank" rel="noopener noreferrer">GTA VI is so big that I keep discovering new things even after beating it</a></h2>
+      <p>Over the weekend, I watched an Instagram video of a player robbing a jewelry store in Grand Theft Auto VI armed only with a six-pack of beer. Because it wasn&#x27;t technically a weapon, the booze didn&#x27;t immediately alert the guards, and the player was able to use this lax security to pounce, tossing bot…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.nature.com/articles/s41467-026-78801-5" target="_blank" rel="noopener">Nuclear magnetic resonance on a single atom with a local probe</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-12-01T22:00:00+08:00">12/01 22:00</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/streaming/1047902/youtube-video-recap-2026-features" target="_blank" rel="noopener noreferrer">YouTube’s yearly video Recap lets you look all the way back to 2020</a></h2>
+      <p>YouTube has brought back its annual review of your video-watching habits, and this year it&#x27;s letting you look back to see how your tastes have changed since 2020. The 2026 YouTube Recap includes a &quot;scrapbook&quot; that provides a six-year visual timeline of your video history, alongside a &quot;scratch-off ca…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.bagginsend.net/" target="_blank" rel="noopener">Baggins End</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="人工智能" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-12-01T22:00:00+08:00">12/01 22:00</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/" target="_blank" rel="noopener noreferrer">FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome</a></h2>
+      <p>The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.</p>
     </article>
-    </div>
-  </section>
-  <section class="category-section">
-    <h2 class="category-title">科技资讯 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://www.theverge.com/entertainment/1047215/gta-6-size-secrets" target="_blank" rel="noopener">GTA VI is so big that I keep discovering new things even after beating it</a></h3>
-      <p class="summary">Over the weekend, I watched an Instagram video of a player robbing a jewelry store in Grand Theft Auto VI armed only with a six-pack of beer. Because it wasn&#x27;t technically a weapon, the booze didn&#x27;t immediately alert the guards, and the player was able to use this lax security to pounce, tossing bot</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="全球产业" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-12-01T22:00:00+08:00">12/01 22:00</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music/" target="_blank" rel="noopener noreferrer">YouTube launches year-end recaps for videos and music</a></h2>
+      <p>The YouTube Recap features up to 13 cards highlighting users’ viewing habits and interests, including their daily activity patterns and most-watched topics.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/streaming/1047902/youtube-video-recap-2026-features" target="_blank" rel="noopener">YouTube’s yearly video Recap lets you look all the way back to 2020</a></h3>
-      <p class="summary">YouTube has brought back its annual review of your video-watching habits, and this year it&#x27;s letting you look back to see how your tastes have changed since 2020. The 2026 YouTube Recap includes a &quot;scrapbook&quot; that provides a six-year visual timeline of your video history, alongside a &quot;scratch-off ca</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="全球产业" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-12-01T22:00:00+08:00">12/01 22:00</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/12/01/yuka-becomes-a-yelp-for-consumer-goods-with-its-new-reviews-feature/" target="_blank" rel="noopener noreferrer">Yuka becomes a Yelp for consumer goods with its new reviews feature</a></h2>
+      <p>Yuka&#x27;s new reviews feature gives users a way to share their opinions and recommendations about the products they buy.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/transportation/1046365/mcmurtry-speirling-pure-tesla-roadster-fan-car-suction-downforce" target="_blank" rel="noopener">This car really sucks</a></h3>
-      <p class="summary">Last month, Tesla unveiled its redesigned Roadster sports car with a live demonstration that, if you spend any time online, was pretty hard to miss. The prototype drove up a vertical ramp and launched off the edge, executing a midair flip with cold-gas thrusters. Tesla also touted a &quot;multi-mode fan </p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="人工智能" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-12-01T22:00:00+08:00">12/01 22:00</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/" target="_blank" rel="noopener noreferrer">AWS is making Anthropic Claude available on-premises for the first time</a></h2>
+      <p>By becoming an option in AWS&#x27;s fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer&#x27;s data centers for the first time.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop" target="_blank" rel="noopener">Valve cancels indie game showcase amid a deluge of AI slop</a></h3>
-      <p class="summary">Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a &quot;substantial increase in games and related content&quot;. In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, an</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="人工智能" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-12-01T22:00:00+08:00">12/01 22:00</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/youtube-year-end-recaps-generative-ai/" target="_blank" rel="noopener noreferrer">YouTube Used AI to Make Your Year-End Recap Extremely Personal</a></h2>
+      <p>YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/cs/features/1038425/human-resources-conference-hr" target="_blank" rel="noopener">Is this working?</a></h3>
-      <p class="summary">Every workplace is sort of a cult. There are rituals. There is mythology. There are figureheads and technological tools that everyone agrees to worship and placate. There are protocols and rules and core values, yet there is also an opaque hierarchy of who is in favor and who is expendable at any gi</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="全球产业" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-12-01T21:47:39+08:00">12/01 21:47</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/12/01/colossal-biosciences-unveils-two-new-dire-wolf-cubs-as-part-of-its-de-extinction-project/" target="_blank" rel="noopener noreferrer">Colossal Biosciences unveils two new dire wolf cubs as part of its de-extinction project</a></h2>
+      <p>These two new wolves come from a different donor cell line than Romulus, Remus, and Khaleesi, the three wolves Colossal genetically engineered to life a few years ago.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf" target="_blank" rel="noopener">Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome</a></h3>
-      <p class="summary">Ikea&#x27;s new Kulturell joins an ever growing collection of Bluetooth speakers from the flatpack furniture maker with unorthodox designs. Over the past few years, Ikea has launched speakers integrated into lamps, wrapped in stylish fabrics, and even one shaped like a little mouse. The curvy Kulturell s</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-12-01T21:36:15+08:00">12/01 21:36</time></div>
+      <h2 lang="en"><a href="https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/" target="_blank" rel="noopener noreferrer">Fake Meta Ads Manager apps passed App Store review; two ran as Apple&#x27;s top ad</a></h2>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026" target="_blank" rel="noopener">Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday</a></h3>
-      <p class="summary">Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has that time […]</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="人工智能" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-12-01T21:10:00+08:00">12/01 21:10</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/" target="_blank" rel="noopener noreferrer">The Download: AI’s impacts on cryptography and medicine</a></h2>
+      <p>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with pot…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas" target="_blank" rel="noopener">The best last-minute deals to grab for Cyber Monday</a></h3>
-      <p class="summary">Editor’s note: That’s a wrap on our Cyber Monday 2026 coverage! We will no longer be updating this post; however, if you’d like to peruse all our shopping coverage — including the discounts you may have missed — be sure to check out our guide to Cyber Monday 2026. Cyber Monday is drawing to a […]</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="全球产业" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-12-01T21:04:43+08:00">12/01 21:04</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/12/01/amazon-is-shutting-down-its-kindle-e-book-store-in-india/" target="_blank" rel="noopener noreferrer">Amazon is shutting down its Kindle e-book store in India</a></h2>
+      <p>Amazon is also discontinuing its e-book subscriptions, and dropping support for local payment methods.</p>
     </article>
-    </div>
-  </section>
-  <section class="category-section">
-    <h2 class="category-title">创业科技 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/" target="_blank" rel="noopener">Pure raises $13 million to build a modern market for precious metals</a></h3>
-      <p class="summary">Pure aims to be an online marketplace for precious metals, similar to what already exists for stocks and prediction markets.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="人工智能" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-12-01T21:00:00+08:00">12/01 21:00</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/" target="_blank" rel="noopener noreferrer">Securing the enterprise with AI detection and response</a></h2>
+      <p>A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/" target="_blank" rel="noopener">Khosla Ventures files to raise more than $6B across three new funds</a></h3>
-      <p class="summary">Khosla Ventures is raising three new venture funds, according to SEC filings.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="人工智能" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-12-01T20:13:00+08:00">12/01 20:13</time></div>
+      <h2 lang="en"><a href="https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html" target="_blank" rel="noopener noreferrer">Squashfs: Fix a lot of AI issues and AI style issues</a></h2>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/" target="_blank" rel="noopener">FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome</a></h3>
-      <p class="summary">The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-12-01T20:00:00+08:00">12/01 20:00</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/transportation/1046365/mcmurtry-speirling-pure-tesla-roadster-fan-car-suction-downforce" target="_blank" rel="noopener noreferrer">This car really sucks</a></h2>
+      <p>Last month, Tesla unveiled its redesigned Roadster sports car with a live demonstration that, if you spend any time online, was pretty hard to miss. The prototype drove up a vertical ramp and launched off the edge, executing a midair flip with cold-gas thrusters. Tesla also touted a &quot;multi-mode fan</p>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music/" target="_blank" rel="noopener">YouTube launches year-end recaps for videos and music</a></h3>
-      <p class="summary">The YouTube Recap features up to 13 cards highlighting users’ viewing habits and interests, including their daily activity patterns and most-watched topics.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="人工智能" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-12-01T20:00:00+08:00">12/01 20:00</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/" target="_blank" rel="noopener noreferrer">Raising the stakes for enterprise networks with AI modernization</a></h2>
+      <p>Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/12/01/yuka-becomes-a-yelp-for-consumer-goods-with-its-new-reviews-feature/" target="_blank" rel="noopener">Yuka becomes a Yelp for consumer goods with its new reviews feature</a></h3>
-      <p class="summary">Yuka&#x27;s new reviews feature gives users a way to share their opinions and recommendations about the products they buy.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="人工智能" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-12-01T19:48:41+08:00">12/01 19:48</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop" target="_blank" rel="noopener noreferrer">Valve cancels indie game showcase amid a deluge of AI slop</a></h2>
+      <p>Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a &quot;substantial increase in games and related content&quot;. In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, an…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/" target="_blank" rel="noopener">AWS is making Anthropic Claude available on-premises for the first time</a></h3>
-      <p class="summary">By becoming an option in AWS&#x27;s fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer&#x27;s data centers for the first time.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-12-01T19:48:09+08:00">12/01 19:48</time></div>
+      <h2 lang="en"><a href="https://www.bagginsend.net/" target="_blank" rel="noopener noreferrer">Baggins End</a></h2>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/12/01/colossal-biosciences-unveils-two-new-dire-wolf-cubs-as-part-of-its-de-extinction-project/" target="_blank" rel="noopener">Colossal Biosciences unveils two new dire wolf cubs as part of its de-extinction project</a></h3>
-      <p class="summary">These two new wolves come from a different donor cell line than Romulus, Remus, and Khaleesi, the three wolves Colossal genetically engineered to life a few years ago.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-12-01T19:30:00+08:00">12/01 19:30</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/the-big-interview-podcast-jon-ronson/" target="_blank" rel="noopener noreferrer">If You Only Read One Book About Shitty Men, Make It This</a></h2>
+      <p>Jon Ronson’s The Castle: Adventures in a World of Unraveling Men isn’t a manosphere book—it’s a glimpse into the inner worlds of men who feel purposeless.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/12/01/amazon-is-shutting-down-its-kindle-e-book-store-in-india/" target="_blank" rel="noopener">Amazon is shutting down its Kindle e-book store in India</a></h3>
-      <p class="summary">Amazon is also discontinuing its e-book subscriptions, and dropping support for local payment methods.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-12-01T19:29:50+08:00">12/01 19:29</time></div>
+      <h2 lang="en"><a href="https://draftmux.raine.dev/" target="_blank" rel="noopener noreferrer">Show HN: A GUI for polishing the text your coding agent writes</a></h2>
     </article>
-    </div>
-  </section>
-  <section class="category-section">
-    <h2 class="category-title">科技文化 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/youtube-year-end-recaps-generative-ai/" target="_blank" rel="noopener">YouTube Used AI to Make Your Year-End Recap Extremely Personal</a></h3>
-      <p class="summary">YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-12-01T19:00:09+08:00">12/01 19:00</time></div>
+      <h2 lang="en"><a href="https://adam.ci/train/goals-do-not-work/" target="_blank" rel="noopener noreferrer">Goals don&#x27;t work. Rely on your values</a></h2>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/the-big-interview-podcast-jon-ronson/" target="_blank" rel="noopener">If You Only Read One Book About Shitty Men, Make It This</a></h3>
-      <p class="summary">Jon Ronson’s The Castle: Adventures in a World of Unraveling Men isn’t a manosphere book—it’s a glimpse into the inner worlds of men who feel purposeless.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-12-01T19:00:02+08:00">12/01 19:00</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/cs/features/1038425/human-resources-conference-hr" target="_blank" rel="noopener noreferrer">Is this working?</a></h2>
+      <p>Every workplace is sort of a cult. There are rituals. There is mythology. There are figureheads and technological tools that everyone agrees to worship and placate. There are protocols and rules and core values, yet there is also an opaque hierarchy of who is in favor and who is expendable at any gi…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/" target="_blank" rel="noopener">Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo</a></h3>
-      <p class="summary">In Blade Runner 2099, stars Hunter Schafer and Michelle Yeoh bring new energy to a science fiction classic.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-12-01T19:00:00+08:00">12/01 19:00</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/" target="_blank" rel="noopener noreferrer">Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo</a></h2>
+      <p>In Blade Runner 2099, stars Hunter Schafer and Michelle Yeoh bring new energy to a science fiction classic.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/blade-runner-2099-behind-the-scenes/" target="_blank" rel="noopener">The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds</a></h3>
-      <p class="summary">Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a “sunshine noir” look. The secret? No AI.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-12-01T19:00:00+08:00">12/01 19:00</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/blade-runner-2099-behind-the-scenes/" target="_blank" rel="noopener noreferrer">The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds</a></h2>
+      <p>Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a “sunshine noir” look. The secret? No AI.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/" target="_blank" rel="noopener">Congress Wants to Know What Jensen Huang Knew, and When</a></h3>
-      <p class="summary">At a closed-door deposition on Capitol Hill, House investigators will have their first chance to grill Nvidia’s CEO since a scandal briefly forced him from the company.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-12-01T18:30:00+08:00">12/01 18:30</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/" target="_blank" rel="noopener noreferrer">Congress Wants to Know What Jensen Huang Knew, and When</a></h2>
+      <p>At a closed-door deposition on Capitol Hill, House investigators will have their first chance to grill Nvidia’s CEO since a scandal briefly forced him from the company.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/ikea-flips-out-with-a-new-bendy-kulturell-speaker/" target="_blank" rel="noopener">Ikea Flips Out With a New $71 Kulturell Speaker</a></h3>
-      <p class="summary">The flippable, dimmable (yes, dimmable), 20-watt Kulturell can stand up or lie down and is designed to be stared at.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="人工智能" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-12-01T18:25:16+08:00">12/01 18:25</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/" target="_blank" rel="noopener noreferrer">Anthropic’s bombshell cryptography breakthrough is kind of fine, actually</a></h2>
+      <p>Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.  The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/loop-earplugs-discount-code/" target="_blank" rel="noopener">Loop Earplugs Discount Codes: 25% Off</a></h3>
-      <p class="summary">Save on Loop Earplugs, including Quiet 2 and popular gift sets for improved sleep, focus, and comfort.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-12-01T18:00:00+08:00">12/01 18:00</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf" target="_blank" rel="noopener noreferrer">Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome</a></h2>
+      <p>Ikea&#x27;s new Kulturell joins an ever growing collection of Bluetooth speakers from the flatpack furniture maker with unorthodox designs. Over the past few years, Ikea has launched speakers integrated into lamps, wrapped in stylish fabrics, and even one shaped like a little mouse. The curvy Kulturell s…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/uber-eats-promo-code/" target="_blank" rel="noopener">Uber Eats Promo Codes: $15 Off│December 2026</a></h3>
-      <p class="summary">Hunger meets savings. Discover verified Uber Eats promo codes, new user offers, and Uber One discounts to slash your delivery fees and meal costs.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-12-01T17:08:45+08:00">12/01 17:08</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/119862" target="_blank" rel="noopener noreferrer">社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧</a></h2>
+      <p>除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...</p>
     </article>
-    </div>
-  </section>
-  <section class="category-section">
-    <h2 class="category-title">前沿技术 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/" target="_blank" rel="noopener">The Download: AI’s impacts on cryptography and medicine</a></h3>
-      <p class="summary">This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with pot</p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-12-01T17:00:00+08:00">12/01 17:00</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/ikea-flips-out-with-a-new-bendy-kulturell-speaker/" target="_blank" rel="noopener noreferrer">Ikea Flips Out With a New $71 Kulturell Speaker</a></h2>
+      <p>The flippable, dimmable (yes, dimmable), 20-watt Kulturell can stand up or lie down and is designed to be stared at.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/" target="_blank" rel="noopener">Securing the enterprise with AI detection and response</a></h3>
-      <p class="summary">A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap</p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-12-01T16:46:34+08:00">12/01 16:46</time></div>
+      <h2 lang="en"><a href="https://lucumr.pocoo.org/2026/11/28/bob/" target="_blank" rel="noopener noreferrer">Bob&#x27;s Company</a></h2>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/" target="_blank" rel="noopener">Raising the stakes for enterprise networks with AI modernization</a></h3>
-      <p class="summary">Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t</p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-12-01T15:00:00+08:00">12/01 15:00</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/119848" target="_blank" rel="noopener noreferrer">往返日本数次，这是我的东京购物地图</a></h2>
+      <p>Hello Tokyo，下次我再带着空行李与你相见。</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/" target="_blank" rel="noopener">Anthropic’s bombshell cryptography breakthrough is kind of fine, actually</a></h3>
-      <p class="summary">Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.  The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in </p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-12-01T14:08:37+08:00">12/01 14:08</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026" target="_blank" rel="noopener noreferrer">Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday</a></h2>
+      <p>Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has that time […]</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/" target="_blank" rel="noopener">AI has helped crack the No. 1 problem in math. What now?</a></h3>
-      <p class="summary">This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most pres</p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-12-01T14:00:00+08:00">12/01 14:00</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas" target="_blank" rel="noopener noreferrer">The best last-minute deals to grab for Cyber Monday</a></h2>
+      <p>Editor’s note: That’s a wrap on our Cyber Monday 2026 coverage! We will no longer be updating this post; however, if you’d like to peruse all our shopping coverage — including the discounts you may have missed — be sure to check out our guide to Cyber Monday 2026. Cyber Monday is drawing to a […]</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/" target="_blank" rel="noopener">Here’s what you need to know about AI’s potential threat to encryption</a></h3>
-      <p class="summary">MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far</p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-12-01T14:00:00+08:00">12/01 14:00</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/loop-earplugs-discount-code/" target="_blank" rel="noopener noreferrer">Loop Earplugs Discount Codes: 25% Off</a></h2>
+      <p>Save on Loop Earplugs, including Quiet 2 and popular gift sets for improved sleep, focus, and comfort.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/" target="_blank" rel="noopener">The Download: AI’s prediction revolution and Starlink’s Iran controversy</a></h3>
-      <p class="summary">This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out December 3, AI repo</p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-12-01T14:00:00+08:00">12/01 14:00</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/uber-eats-promo-code/" target="_blank" rel="noopener noreferrer">Uber Eats Promo Codes: $15 Off│December 2026</a></h2>
+      <p>Hunger meets savings. Discover verified Uber Eats promo codes, new user offers, and Uber One discounts to slash your delivery fees and meal costs.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/" target="_blank" rel="noopener">Greater Zurich: A frontier lab for physical AI</a></h3>
-      <p class="summary">Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing</p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-12-01T10:58:45+08:00">12/01 10:58</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/119006" target="_blank" rel="noopener noreferrer">怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA</a></h2>
+      <p>你可能没见过的联想掌上电脑。</p>
     </article>
-    </div>
-  </section>
-  <section class="category-section">
-    <h2 class="category-title">深度科技 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/" target="_blank" rel="noopener">Earth just spent a full week above 2° C of warming for the first time</a></h3>
-      <p class="summary">A warming planet crosses a troubling new temperature milestone.</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-12-01T07:29:26+08:00">12/01 07:29</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/" target="_blank" rel="noopener noreferrer">VMware migration reduces Romanoff Renovations&#x27; IT costs by 40 percent</a></h2>
+      <p>&quot;We made our accounting folks extremely ecstatic.&quot;</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/" target="_blank" rel="noopener">VMware migration reduces Romanoff Renovations&#x27; IT costs by 40 percent</a></h3>
-      <p class="summary">&quot;We made our accounting folks extremely ecstatic.&quot;</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="人工智能" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-12-01T06:19:21+08:00">12/01 06:19</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/" target="_blank" rel="noopener noreferrer">February&#x27;s Steam Next Fest is canceled as Valve is swamped by AI slop</a></h2>
+      <p>Platform review process can&#x27;t keep up with &quot;the recent substantial increase in games.&quot;</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/" target="_blank" rel="noopener">February&#x27;s Steam Next Fest is canceled as Valve is swamped by AI slop</a></h3>
-      <p class="summary">Platform review process can&#x27;t keep up with &quot;the recent substantial increase in games.&quot;</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-12-01T06:07:30+08:00">12/01 06:07</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/" target="_blank" rel="noopener noreferrer">China’s new export rules may block US access to robotics hardware</a></h2>
+      <p>US companies like Tesla still depend heavily on China’s robotics supply chain.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/" target="_blank" rel="noopener">China’s new export rules may block US access to robotics hardware</a></h3>
-      <p class="summary">US companies like Tesla still depend heavily on China’s robotics supply chain.</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-12-01T05:27:12+08:00">12/01 05:27</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/" target="_blank" rel="noopener noreferrer">Apple launches its first (RED) products in three years</a></h2>
+      <p>(RED) Apple products return for World AIDS day.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/" target="_blank" rel="noopener">Apple launches its first (RED) products in three years</a></h3>
-      <p class="summary">(RED) Apple products return for World AIDS day.</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="人工智能" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-12-01T04:13:36+08:00">12/01 04:13</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/" target="_blank" rel="noopener noreferrer">Amazon takes another shot at productivity software, this time with AI agents</a></h2>
+      <p>AI agents can make edits, leave comments on documents, spreadsheets, presentations.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/" target="_blank" rel="noopener">Amazon takes another shot at productivity software, this time with AI agents</a></h3>
-      <p class="summary">AI agents can make edits, leave comments on documents, spreadsheets, presentations.</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-12-01T03:45:37+08:00">12/01 03:45</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/" target="_blank" rel="noopener noreferrer">The best Black Friday deals Ars could find, updated for Cyber Monday</a></h2>
+      <p>Perhaps some commerce to help all the Turkey Day leftovers go down easier?</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/" target="_blank" rel="noopener">The best Black Friday deals Ars could find, updated for Cyber Monday</a></h3>
-      <p class="summary">Perhaps some commerce to help all the Turkey Day leftovers go down easier?</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-12-01T03:38:05+08:00">12/01 03:38</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/" target="_blank" rel="noopener noreferrer">Trump FCC chair shrugs off ABC&#x27;s court win, vows to keep punishing TV networks</a></h2>
+      <p>FCC targeting TV broadcasters &quot;on dozens of different fronts,&quot; Brendan Carr says.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/" target="_blank" rel="noopener">Trump FCC chair shrugs off ABC&#x27;s court win, vows to keep punishing TV networks</a></h3>
-      <p class="summary">FCC targeting TV broadcasters &quot;on dozens of different fronts,&quot; Brendan Carr says.</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="人工智能" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-12-01T02:19:07+08:00">12/01 02:19</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/" target="_blank" rel="noopener noreferrer">AI has helped crack the No. 1 problem in math. What now?</a></h2>
+      <p>This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most pres…</p>
+    </article>
+    <article data-section="人工智能" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-12-01T00:40:30+08:00">12/01 00:40</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/" target="_blank" rel="noopener noreferrer">Here’s what you need to know about AI’s potential threat to encryption</a></h2>
+      <p>MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far…</p>
+    </article>
+    <article data-section="人工智能" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-11-30T21:10:00+08:00">11/30 21:10</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/" target="_blank" rel="noopener noreferrer">The Download: AI’s prediction revolution and Starlink’s Iran controversy</a></h2>
+      <p>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out December 3, AI repo…</p>
+    </article>
+    <article data-section="人工智能" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-11-30T21:00:00+08:00">11/30 21:00</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/" target="_blank" rel="noopener noreferrer">Greater Zurich: A frontier lab for physical AI</a></h2>
+      <p>Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing…</p>
+    </article>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-11-30T20:41:56+08:00">11/30 20:41</time></div>
+      <h2 lang="en"><a href="https://www.nature.com/articles/s41467-026-78801-5" target="_blank" rel="noopener noreferrer">Nuclear magnetic resonance on a single atom with a local probe</a></h2>
+    </article>
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-11-30T17:47:40+08:00">11/30 17:47</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/119811" target="_blank" rel="noopener noreferrer">派评 | 近期值得关注的 App</a></h2>
+      <p>&gt;下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰&gt;实用、好用的正版软件，少数派为你呈现🚀</p>
+    </article>
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-11-30T17:30:26+08:00">11/30 17:30</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days" target="_blank" rel="noopener noreferrer">秋冬的甜与糯：南瓜和栗子的 13 道食谱</a></h2>
+      <p>又是一年秋冬季，又到了吃南瓜和栗子的好时候。南瓜的营养价值很高，因为食材富含β-胡萝卜素、果胶和膳食纤维，所以对眼睛、血糖和胃肠道都有好处。栗子虽然属于坚果但是更像主食，因为富含碳水化合物，吃起来饱腹 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。</p>
+    </article>
+    <article data-section="人工智能" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-11-30T14:57:52+08:00">11/30 14:57</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/119669" target="_blank" rel="noopener noreferrer">从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？</a></h2>
+      <p>Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...</p>
+    </article>
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-11-30T11:13:36+08:00">11/30 11:13</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/119533" target="_blank" rel="noopener noreferrer">思维导图：要自己「画」，不要「读」别人的</a></h2>
+      <p>Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...</p>
     </article>
     </div>
-  </section>
-  <section class="category-section">
-    <h2 class="category-title">数字生活 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://sspai.com/post/119862" target="_blank" rel="noopener">社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧</a></h3>
-      <p class="summary">除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/119848" target="_blank" rel="noopener">往返日本数次，这是我的东京购物地图</a></h3>
-      <p class="summary">Hello Tokyo，下次我再带着空行李与你相见。 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/119006" target="_blank" rel="noopener">怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA</a></h3>
-      <p class="summary">你可能没见过的联想掌上电脑。 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/119840" target="_blank" rel="noopener">派早报：英伟达扩大国家安全与出口管制合规措施等</a></h3>
-      <p class="summary">少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ... 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/119811" target="_blank" rel="noopener">派评 | 近期值得关注的 App</a></h3>
-      <p class="summary">&gt;下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰&gt;实用、好用的正版软件，少数派为你呈现🚀 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days" target="_blank" rel="noopener">秋冬的甜与糯：南瓜和栗子的 13 道食谱</a></h3>
-      <p class="summary">又是一年秋冬季，又到了吃南瓜和栗子的好时候。南瓜的营养价值很高，因为食材富含β-胡萝卜素、果胶和膳食纤维，所以对眼睛、血糖和胃肠道都有好处。栗子虽然属于坚果但是更像主食，因为富含碳水化合物，吃起来饱腹 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/119669" target="_blank" rel="noopener">从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？</a></h3>
-      <p class="summary">Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/119533" target="_blank" rel="noopener">思维导图：要自己「画」，不要「读」别人的</a></h3>
-      <p class="summary">Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    </div>
-  </section>
   </main>
-
-  <footer class="site-footer">
-    <p>数据来源：Hacker News · The Verge · TechCrunch · Wired · MIT TR · Ars Technica · 36氪 · 少数派</p>
-    <p>由 <a href="https://github.com/features/actions" target="_blank">GitHub Actions</a> 自动生成 · 托管于 <a href="https://pages.github.com" target="_blank">GitHub Pages</a></p>
-  </footer>
-
-  <script src="/TechNews/assets/app.js"></script>
+  <footer><span>科技日报 · 点击标题可在新标签页阅读原文</span><a href="#top">返回顶部</a></footer>
+  <a id="up" href="#top" aria-label="回到顶部" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
 </body>
 </html>

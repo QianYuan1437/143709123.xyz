@@ -1,364 +1,318 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
   <title>科技日报 · 2026-12-03</title>
-  <link rel="stylesheet" href="/TechNews/assets/style.css">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
+  <meta name="description" content="2026 年 12 月 3 日科技日报，收录 7 个来源的 56 条科技资讯。">
+  <link rel="stylesheet" href="assets/reader.css">
+  <link rel="icon" href="assets/orbit.svg" type="image/svg+xml">
+  <script defer src="assets/reader.js"></script>
 </head>
-<body>
-  <header class="site-header">
-    <div class="header-inner">
-      <div class="logo">📡 科技日报</div>
-      <p class="tagline">每日科技圈精选资讯 · <a href="/" target="_top" style="color:inherit">返回项目导航</a></p>
+<body id="top">
+  <a class="skip" href="#stories">跳至新闻</a>
+  <header>
+    <div class="utility">
+      <a href="https://143709123.xyz/" target="_top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m7-7-7 7 7 7"/></svg>项目导航</a>
+      <div><a href="index.html">最新一期</a><details>
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v5M17 3v5M3 10h18M7 15h4"/></svg>往期日报</summary>
+        <nav aria-label="最近 30 期"><a href="2026-12-29.html">12/29</a><a href="2026-12-28.html">12/28</a><a href="2026-12-27.html">12/27</a><a href="2026-12-26.html">12/26</a><a href="2026-12-25.html">12/25</a><a href="2026-12-24.html">12/24</a><a href="2026-12-23.html">12/23</a><a href="2026-12-22.html">12/22</a><a href="2026-12-21.html">12/21</a><a href="2026-12-20.html">12/20</a><a href="2026-12-19.html">12/19</a><a href="2026-12-18.html">12/18</a><a href="2026-12-17.html">12/17</a><a href="2026-12-16.html">12/16</a><a href="2026-12-14.html">12/14</a><a href="2026-12-13.html">12/13</a><a href="2026-12-12.html">12/12</a><a href="2026-12-11.html">12/11</a><a href="2026-12-10.html">12/10</a><a href="2026-12-09.html">12/09</a><a href="2026-12-08.html">12/08</a><a href="2026-12-07.html">12/07</a><a href="2026-12-06.html">12/06</a><a href="2026-12-05.html">12/05</a><a href="2026-12-04.html">12/04</a><a href="2026-12-03.html" aria-current=page>12/03</a><a href="2026-12-01.html">12/01</a><a href="2026-11-30.html">11/30</a><a href="2026-11-29.html">11/29</a><a href="2026-11-28.html">11/28</a></nav>
+      </details></div>
+    </div>
+    <div class="masthead">
+      <h1><img src="assets/orbit.svg" alt="" width="84" height="84">科技日报</h1>
+      <div class="edition">
+        <time datetime="2026-12-03">2026 年 12 月 3 日　星期四</time>
+        <span>北京时间 04:25 更新 · 7 个来源 · 56 条资讯</span>
+      </div>
     </div>
   </header>
-
-  <nav class="date-nav">
-    <div class="nav-inner">
-      <span class="nav-label">历史存档：</span>
-      <a href="/TechNews/2026-12-29.html">2026-12-29</a>
-    <a href="/TechNews/2026-12-28.html">2026-12-28</a>
-    <a href="/TechNews/2026-12-27.html">2026-12-27</a>
-    <a href="/TechNews/2026-12-26.html">2026-12-26</a>
-    <a href="/TechNews/2026-12-25.html">2026-12-25</a>
-    <a href="/TechNews/2026-12-24.html">2026-12-24</a>
-    <a href="/TechNews/2026-12-23.html">2026-12-23</a>
-    <a href="/TechNews/2026-12-22.html">2026-12-22</a>
-    <a href="/TechNews/2026-12-21.html">2026-12-21</a>
-    <a href="/TechNews/2026-12-20.html">2026-12-20</a>
+  <main>
+    <div id="controls" hidden>
+      <div class="sections" role="group" aria-label="栏目"><button type="button" aria-pressed="true">全部</button><button type="button" aria-pressed="false">中文科技</button><button type="button" aria-pressed="false">开发与开源</button><button type="button" aria-pressed="false">人工智能</button><button type="button" aria-pressed="false">前沿研究</button><button type="button" aria-pressed="false">全球产业</button></div>
+      <div class="tools">
+        <select id="source" aria-label="新闻来源" name="source"><option value="">全部来源</option><option value="少数派">少数派（8）</option><option value="Hacker News">Hacker News（8）</option><option value="MIT Technology Review">MIT Technology Review（8）</option><option value="TechCrunch">TechCrunch（8）</option><option value="Wired">Wired（8）</option><option value="Ars Technica">Ars Technica（8）</option><option value="The Verge">The Verge（8）</option></select>
+        <label><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" name="q" type="search" placeholder="搜索本期，如 AI…" aria-label="搜索本期标题、摘要或来源" autocomplete="off"></label>
+      </div>
     </div>
-  </nav>
-
-  <main class="main-content">
-    <div class="page-meta">
-      <h1 class="page-date">📅 2026-12-03</h1>
-      <p class="meta-info">共收录 <strong>56</strong> 条资讯 · 更新于 2026-12-03 04:25:39 CST</p>
-    </div>
-    
-  <section class="category-section">
-    <h2 class="category-title">综合科技 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank" rel="noopener">NSA advises immediate transition to post-quantum cryptography</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <div id="feedback" hidden><span role="status"></span><button type="button">清除筛选</button></div>
+    <div id="stories" class="cover" tabindex="-1">
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><b>本期头条</b><strong>少数派</strong><time datetime="2026-11-30T17:47:40+08:00">11/30 17:47</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/119811" target="_blank" rel="noopener noreferrer">派评 | 近期值得关注的 App</a></h2>
+      <p>&gt;下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰&gt;实用、好用的正版软件，少数派为你呈现🚀</p>
     </article>
-    <article class="card">
-      <h3><a href="https://8e9f.github.io/amber_eye/" target="_blank" rel="noopener">Amber Eye: a Slay the Spire engine approaching top-level play</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-12-03T02:51:35+08:00">12/03 02:51</time></div>
+      <h2 lang="en"><a href="https://github.com/finiteloop/truss" target="_blank" rel="noopener noreferrer">Truss: A programming language optimized for agent-written software</a></h2>
     </article>
-    <article class="card">
-      <h3><a href="https://marcarea.com/weblog/2026/11/04/ai-and-me" target="_blank" rel="noopener">The end of freelance web development</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="前沿研究" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-12-03T01:01:00+08:00">12/03 01:01</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/" target="_blank" rel="noopener noreferrer">How renewables can work together for cheaper power</a></h2>
+      <p>A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resourc…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://github.com/finiteloop/truss" target="_blank" rel="noopener">Truss: A programming language optimized for agent-written software</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="全球产业" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-12-03T03:39:10+08:00">12/03 03:39</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/" target="_blank" rel="noopener noreferrer">Flock to lay off 28% of its staff</a></h2>
+      <p>The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://codeberg.org/ziglang/zig/pulls/37793" target="_blank" rel="noopener">Zig gets improved float parser/formatter</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="人工智能" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-12-03T03:38:13+08:00">12/03 03:38</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/" target="_blank" rel="noopener noreferrer">Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)</a></h2>
+      <p>A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models</p>
     </article>
-    <article class="card">
-      <h3><a href="https://engineering.moab.com/posts/subminute-ci/" target="_blank" rel="noopener">Subminute CI</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-12-03T03:33:33+08:00">12/03 03:33</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/" target="_blank" rel="noopener noreferrer">Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers</a></h2>
+      <p>The startup is doubling down on its drone business while shedding nearly 30 percent of its workforce, following a round of voluntary buyouts earlier this year.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.apple.com" target="_blank" rel="noopener">Apple honors Warren Buffett on their homepage</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="人工智能" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-12-03T03:29:16+08:00">12/03 03:29</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/" target="_blank" rel="noopener noreferrer">Perplexity caught an autonomous AI hacker trying to steal tokens</a></h2>
+      <p>The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880" target="_blank" rel="noopener">Nvidia Partners with SpaceX to Launch Datacenters into Space</a></h3>
-      <p class="summary">Comments</p>
-      <footer><span class="source-badge">🔶 Hacker News</span></footer>
+    <article data-section="人工智能" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-12-03T03:21:36+08:00">12/03 03:21</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/" target="_blank" rel="noopener noreferrer">Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost</a></h2>
+      <p>Google&#x27;s voice models are finally getting the Gemini 4 treatment.</p>
     </article>
-    </div>
-  </section>
-  <section class="category-section">
-    <h2 class="category-title">科技资讯 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://www.theverge.com/tech/1048977/google-gemini-4-live-launch" target="_blank" rel="noopener">Google says its new Gemini 4 voice model is faster — and can speak before you do</a></h3>
-      <p class="summary">Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a &quot;proactive video&quot; option to developers, which allows the AI chatbot to analyze a live camera </p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="全球产业" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-12-03T03:10:51+08:00">12/03 03:10</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/" target="_blank" rel="noopener noreferrer">Mastodon redesigns its app, putting custom feeds in the spotlight</a></h2>
+      <p>With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review" target="_blank" rel="noopener">Xbox is cracking down on achievement stacking</a></h3>
-      <p class="summary">Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions of the same game. &quot;Achievements are a record of what players have accomplished, and that record shou</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="全球产业" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-12-03T03:08:06+08:00">12/03 03:08</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/" target="_blank" rel="noopener noreferrer">Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients</a></h2>
+      <p>An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider&#x27;s platform.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale" target="_blank" rel="noopener">This big and bold Bose Bluetooth speaker is $120 off right now</a></h3>
-      <p class="summary">The impressive and waterproof Bose SoundLink Max Bluetooth speaker is on sale for $279 at various retailers, including Amazon, Best Buy, and directly from Bose. That’s over $100 cheaper than the retail price of $399.99, and matches the speaker’s lowest price. With 20 hours of battery life and a IP67</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="人工智能" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-12-03T03:01:43+08:00">12/03 03:01</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/tech/1048977/google-gemini-4-live-launch" target="_blank" rel="noopener noreferrer">Google says its new Gemini 4 voice model is faster — and can speak before you do</a></h2>
+      <p>Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a &quot;proactive video&quot; option to developers, which allows the AI chatbot to analyze a live camera</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress" target="_blank" rel="noopener">Jensen Huang&amp;#8217;s 11-hour crash course on how to lose friends and alienate Congress</a></h3>
-      <p class="summary">Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president&#x27;s own telling. But 11 hours in a room on Capitol Hill produced unsatisfying results for four of his sharpest critics investigating Nvidia&#x27;s compliance with US export controls and other national securi</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-12-03T03:00:00+08:00">12/03 03:00</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review" target="_blank" rel="noopener noreferrer">Xbox is cracking down on achievement stacking</a></h2>
+      <p>Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions of the same game. &quot;Achievements are a record of what players have accomplished, and that record shou…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap" target="_blank" rel="noopener">Want to do your own peptide research? There’s a data problem</a></h3>
-      <p class="summary">This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they&#x27;re going to change your life. Opt in for Optimizer here. Show me the data. This is usually the first ask when it comes to evaluating any kind</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-12-03T02:52:33+08:00">12/03 02:52</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale" target="_blank" rel="noopener noreferrer">This big and bold Bose Bluetooth speaker is $120 off right now</a></h2>
+      <p>The impressive and waterproof Bose SoundLink Max Bluetooth speaker is on sale for $279 at various retailers, including Amazon, Best Buy, and directly from Bose. That’s over $100 cheaper than the retail price of $399.99, and matches the speaker’s lowest price. With 20 hours of battery life and a IP67…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down" target="_blank" rel="noopener">Twitch’s CEO is stepping down</a></h3>
-      <p class="summary">Twitch CEO Dan Clancy is stepping down after four years in the role, he announced today in a blog post. The post doesn&#x27;t name a successor, but Clancy says he&#x27;ll remain CEO until a new one takes over and will also stick around to support them during the transition. &quot;You may be asking why I […]</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-12-03T02:42:21+08:00">12/03 02:42</time></div>
+      <h2 lang="en"><a href="https://codeberg.org/ziglang/zig/pulls/37793" target="_blank" rel="noopener noreferrer">Zig gets improved float parser/formatter</a></h2>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/tech/1048839/mastodon-redesign-5-update" target="_blank" rel="noopener">Mastodon launches a big update with pop-out composer and a visual refresh</a></h3>
-      <p class="summary">Mastodon is getting a big redesign as part of its 10th anniversary, including a new pop-out composer that appears as an overlay on your feed - much like X, Bluesky, and Threads. The composer, which previously lived in Mastodon&#x27;s sidebar, now more clearly displays visibility, language, and quote sett</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-12-03T02:38:35+08:00">12/03 02:38</time></div>
+      <h2 lang="en"><a href="https://8e9f.github.io/amber_eye/" target="_blank" rel="noopener noreferrer">Amber Eye: a Slay the Spire engine approaching top-level play</a></h2>
     </article>
-    <article class="card">
-      <h3><a href="https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked" target="_blank" rel="noopener">Instagram bans ‘unlabeled realistic AI content’ from recommendations</a></h3>
-      <p class="summary">Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven&#x27;t been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making &quot;unlabeled realistic AI conten</p>
-      <footer><span class="source-badge">📱 The Verge</span></footer>
+    <article data-section="全球产业" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-12-03T02:35:45+08:00">12/03 02:35</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/" target="_blank" rel="noopener noreferrer">Twitch CEO Dan Clancy is stepping down after nearly four years at the helm</a></h2>
+      <p>Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.</p>
     </article>
-    </div>
-  </section>
-  <section class="category-section">
-    <h2 class="category-title">创业科技 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/" target="_blank" rel="noopener">Flock to lay off 28% of its staff</a></h3>
-      <p class="summary">The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-12-03T02:23:07+08:00">12/03 02:23</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress" target="_blank" rel="noopener noreferrer">Jensen Huang&amp;#8217;s 11-hour crash course on how to lose friends and alienate Congress</a></h2>
+      <p>Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president&#x27;s own telling. But 11 hours in a room on Capitol Hill produced unsatisfying results for four of his sharpest critics investigating Nvidia&#x27;s compliance with US export controls and other national securi…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/" target="_blank" rel="noopener">Perplexity caught an autonomous AI hacker trying to steal tokens</a></h3>
-      <p class="summary">The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-12-03T02:00:41+08:00">12/03 02:00</time></div>
+      <h2 lang="en"><a href="https://marcarea.com/weblog/2026/11/04/ai-and-me" target="_blank" rel="noopener noreferrer">The end of freelance web development</a></h2>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/" target="_blank" rel="noopener">Mastodon redesigns its app, putting custom feeds in the spotlight</a></h3>
-      <p class="summary">With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-12-03T02:00:00+08:00">12/03 02:00</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap" target="_blank" rel="noopener noreferrer">Want to do your own peptide research? There’s a data problem</a></h2>
+      <p>This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they&#x27;re going to change your life. Opt in for Optimizer here. Show me the data. This is usually the first ask when it comes to evaluating any kind…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/" target="_blank" rel="noopener">Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients</a></h3>
-      <p class="summary">An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider&#x27;s platform.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-12-03T01:54:06+08:00">12/03 01:54</time></div>
+      <h2 lang="en"><a href="https://engineering.moab.com/posts/subminute-ci/" target="_blank" rel="noopener noreferrer">Subminute CI</a></h2>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/" target="_blank" rel="noopener">Twitch CEO Dan Clancy is stepping down after nearly four years at the helm</a></h3>
-      <p class="summary">Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-12-03T01:52:13+08:00">12/03 01:52</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/" target="_blank" rel="noopener noreferrer">They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway</a></h2>
+      <p>A WIRED investigation found that Homeland Security hired dozens of former law enforcement officers with histories of misconduct—some long before the Trump administration’s recent surge in recruits.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/" target="_blank" rel="noopener">AI software factories still need human help, says Sonar CEO Tariq Shaukat</a></h3>
-      <p class="summary">&quot;At least for the foreseeable future, there&#x27;s a huge role for human beings in making sure the coding agent has the right information and the right context.&quot;</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-12-03T01:47:21+08:00">12/03 01:47</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down" target="_blank" rel="noopener noreferrer">Twitch’s CEO is stepping down</a></h2>
+      <p>Twitch CEO Dan Clancy is stepping down after four years in the role, he announced today in a blog post. The post doesn&#x27;t name a successor, but Clancy says he&#x27;ll remain CEO until a new one takes over and will also stick around to support them during the transition. &quot;You may be asking why I […]</p>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/" target="_blank" rel="noopener">Android’s new voice broadcasting feature could make noisy places more accessible</a></h3>
-      <p class="summary">Google&#x27;s expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="全球产业" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-12-03T01:42:27+08:00">12/03 01:42</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/tech/1048839/mastodon-redesign-5-update" target="_blank" rel="noopener noreferrer">Mastodon launches a big update with pop-out composer and a visual refresh</a></h2>
+      <p>Mastodon is getting a big redesign as part of its 10th anniversary, including a new pop-out composer that appears as an overlay on your feed - much like X, Bluesky, and Threads. The composer, which previously lived in Mastodon&#x27;s sidebar, now more clearly displays visibility, language, and quote sett…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/" target="_blank" rel="noopener">Nvidia CEO Jensen Huang’s hearing in a word: Yikes</a></h3>
-      <p class="summary">In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia&#x27;s board to reinstate him.</p>
-      <footer><span class="source-badge">🚀 TechCrunch</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-12-03T01:21:17+08:00">12/03 01:21</time></div>
+      <h2 lang="en"><a href="https://www.apple.com" target="_blank" rel="noopener noreferrer">Apple honors Warren Buffett on their homepage</a></h2>
     </article>
-    </div>
-  </section>
-  <section class="category-section">
-    <h2 class="category-title">科技文化 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/" target="_blank" rel="noopener">Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)</a></h3>
-      <p class="summary">A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-12-03T01:05:18+08:00">12/03 01:05</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/" target="_blank" rel="noopener noreferrer">How new materials can beat copper for internal chip wiring</a></h2>
+      <p>Wiring connections between transistors is a major bottleneck on chip performance.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/" target="_blank" rel="noopener">Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers</a></h3>
-      <p class="summary">The startup is doubling down on its drone business while shedding nearly 30 percent of its workforce, following a round of voluntary buyouts earlier this year.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="人工智能" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-12-03T01:02:00+08:00">12/03 01:02</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/" target="_blank" rel="noopener noreferrer">AI software factories still need human help, says Sonar CEO Tariq Shaukat</a></h2>
+      <p>&quot;At least for the foreseeable future, there&#x27;s a huge role for human beings in making sure the coding agent has the right information and the right context.&quot;</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/" target="_blank" rel="noopener">They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway</a></h3>
-      <p class="summary">A WIRED investigation found that Homeland Security hired dozens of former law enforcement officers with histories of misconduct—some long before the Trump administration’s recent surge in recruits.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="全球产业" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-12-03T01:00:02+08:00">12/03 01:00</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/" target="_blank" rel="noopener noreferrer">Android’s new voice broadcasting feature could make noisy places more accessible</a></h2>
+      <p>Google&#x27;s expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/the-energy-department-wants-to-fund-the-most-out-there-new-ideas-for-power-it-can-find/" target="_blank" rel="noopener">The Energy Department Wants to Fund the Most Out There New Ideas for Power It Can Find</a></h3>
-      <p class="summary">ARPA-E, the federal agency tasked with placing bets on clean energy, has a new program to lay out small amounts of money on big ideas.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-12-03T01:00:00+08:00">12/03 01:00</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/the-energy-department-wants-to-fund-the-most-out-there-new-ideas-for-power-it-can-find/" target="_blank" rel="noopener noreferrer">The Energy Department Wants to Fund the Most Out There New Ideas for Power It Can Find</a></h2>
+      <p>ARPA-E, the federal agency tasked with placing bets on clean energy, has a new program to lay out small amounts of money on big ideas.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/" target="_blank" rel="noopener">Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban</a></h3>
-      <p class="summary">Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="全球产业" data-source="TechCrunch">
+      <div class="byline"><strong>TechCrunch</strong><time datetime="2026-12-03T00:55:23+08:00">12/03 00:55</time></div>
+      <h2 lang="en"><a href="https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/" target="_blank" rel="noopener noreferrer">Nvidia CEO Jensen Huang’s hearing in a word: Yikes</a></h2>
+      <p>In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia&#x27;s board to reinstate him.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/frances-last-orcas-are-still-waiting-to-be-rescued/" target="_blank" rel="noopener">France’s Last Orcas Are Still Waiting to Be Rescued</a></h3>
-      <p class="summary">Wikie and Keijo have been caught in a shifting battle over where to relocate them. As their aquarium deteriorates, covert drone operators are watching from above.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-12-03T00:53:30+08:00">12/03 00:53</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/" target="_blank" rel="noopener noreferrer">Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban</a></h2>
+      <p>Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/story/creeps-are-using-open-source-intelligence-tools-to-stalk-and-harass-their-dates/" target="_blank" rel="noopener">Creeps Are Using Open Source Intelligence Tools to Stalk and Harass Their Dates</a></h3>
-      <p class="summary">Tools that once required tech savvy or a private investigator’s resources are more accessible than ever, leading to a nightmare for some singles.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-12-03T00:32:33+08:00">12/03 00:32</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/" target="_blank" rel="noopener noreferrer">Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines</a></h2>
+      <p>State spent years digging through Amazon&#x27;s trash to prevent pollution.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.wired.com/review/review-ember-mug-3/" target="_blank" rel="noopener">Ember Mug 3 Review (2026): Bigger Than Ever</a></h3>
-      <p class="summary">The Mug 3 holds more coffee and stays hotter longer than its predecessors.</p>
-      <footer><span class="source-badge">⚡ Wired</span></footer>
+    <article data-section="人工智能" data-source="The Verge">
+      <div class="byline"><strong>The Verge</strong><time datetime="2026-12-03T00:00:00+08:00">12/03 00:00</time></div>
+      <h2 lang="en"><a href="https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked" target="_blank" rel="noopener noreferrer">Instagram bans ‘unlabeled realistic AI content’ from recommendations</a></h2>
+      <p>Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven&#x27;t been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making &quot;unlabeled realistic AI conten…</p>
     </article>
-    </div>
-  </section>
-  <section class="category-section">
-    <h2 class="category-title">前沿技术 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/" target="_blank" rel="noopener">How renewables can work together for cheaper power</a></h3>
-      <p class="summary">A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resourc</p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-12-02T23:52:27+08:00">12/02 23:52</time></div>
+      <h2 lang="en"><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank" rel="noopener noreferrer">NSA advises immediate transition to post-quantum cryptography</a></h2>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/" target="_blank" rel="noopener">The Download: Nvidia’s chip smuggling admission and the noise hurting animals</a></h3>
-      <p class="summary">This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to China, Jensen Huang </p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="开发与开源" data-source="Hacker News">
+      <div class="byline"><strong>Hacker News</strong><time datetime="2026-12-02T23:41:51+08:00">12/02 23:41</time></div>
+      <h2 lang="en"><a href="https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880" target="_blank" rel="noopener noreferrer">Nvidia Partners with SpaceX to Launch Datacenters into Space</a></h2>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/" target="_blank" rel="noopener">Roundtables: What’s Working, What’s Changing, What’s Next in 2027</a></h3>
-      <p class="summary">Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Hucki</p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-12-02T22:45:08+08:00">12/02 22:45</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/frances-last-orcas-are-still-waiting-to-be-rescued/" target="_blank" rel="noopener noreferrer">France’s Last Orcas Are Still Waiting to Be Rescued</a></h2>
+      <p>Wikie and Keijo have been caught in a shifting battle over where to relocate them. As their aquarium deteriorates, covert drone operators are watching from above.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/" target="_blank" rel="noopener">Building the next cognitive network</a></h3>
-      <p class="summary">For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti</p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-12-02T22:01:21+08:00">12/02 22:01</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/" target="_blank" rel="noopener noreferrer">Professor says West Point fired him for challenging climate science censorship</a></h2>
+      <p>His lawsuit claims the academy censored climate science and violated his speech rights.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/" target="_blank" rel="noopener">The Download: AI’s impacts on cryptography and medicine</a></h3>
-      <p class="summary">This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with pot</p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="前沿研究" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-12-02T21:10:00+08:00">12/02 21:10</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/" target="_blank" rel="noopener noreferrer">The Download: Nvidia’s chip smuggling admission and the noise hurting animals</a></h2>
+      <p>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to China, Jensen Huang</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/" target="_blank" rel="noopener">Securing the enterprise with AI detection and response</a></h3>
-      <p class="summary">A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap</p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-12-02T21:00:22+08:00">12/02 21:00</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/" target="_blank" rel="noopener noreferrer">You can now hail a robotaxi through Uber in Las Vegas</a></h2>
+      <p>The robotaxis join those from Zoox and Waymo on the streets of Sin City.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/" target="_blank" rel="noopener">Raising the stakes for enterprise networks with AI modernization</a></h3>
-      <p class="summary">Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t</p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-12-02T20:00:02+08:00">12/02 20:00</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/" target="_blank" rel="noopener noreferrer">Do adults need a measles booster vaccine? It&#x27;s complicated.</a></h2>
+      <p>The quick guide for protecting yourself against measles now that it&#x27;s back</p>
     </article>
-    <article class="card">
-      <h3><a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/" target="_blank" rel="noopener">Anthropic’s bombshell cryptography breakthrough is kind of fine, actually</a></h3>
-      <p class="summary">Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.  The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in </p>
-      <footer><span class="source-badge">🔬 MIT Technology Review</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-12-02T20:00:00+08:00">12/02 20:00</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/story/creeps-are-using-open-source-intelligence-tools-to-stalk-and-harass-their-dates/" target="_blank" rel="noopener noreferrer">Creeps Are Using Open Source Intelligence Tools to Stalk and Harass Their Dates</a></h2>
+      <p>Tools that once required tech savvy or a private investigator’s resources are more accessible than ever, leading to a nightmare for some singles.</p>
     </article>
-    </div>
-  </section>
-  <section class="category-section">
-    <h2 class="category-title">深度科技 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/" target="_blank" rel="noopener">Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost</a></h3>
-      <p class="summary">Google&#x27;s voice models are finally getting the Gemini 4 treatment.</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="全球产业" data-source="Wired">
+      <div class="byline"><strong>Wired</strong><time datetime="2026-12-02T19:33:00+08:00">12/02 19:33</time></div>
+      <h2 lang="en"><a href="https://www.wired.com/review/review-ember-mug-3/" target="_blank" rel="noopener noreferrer">Ember Mug 3 Review (2026): Bigger Than Ever</a></h2>
+      <p>The Mug 3 holds more coffee and stays hotter longer than its predecessors.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/" target="_blank" rel="noopener">How new materials can beat copper for internal chip wiring</a></h3>
-      <p class="summary">Wiring connections between transistors is a major bottleneck on chip performance.</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="前沿研究" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-12-02T18:00:00+08:00">12/02 18:00</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/" target="_blank" rel="noopener noreferrer">Roundtables: What’s Working, What’s Changing, What’s Next in 2027</a></h2>
+      <p>Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Hucki…</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/" target="_blank" rel="noopener">Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines</a></h3>
-      <p class="summary">State spent years digging through Amazon&#x27;s trash to prevent pollution.</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-12-02T17:31:00+08:00">12/02 17:31</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/119918" target="_blank" rel="noopener noreferrer">一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框</a></h2>
+      <p>告新版运行对话框和新版搜索即将推送，但如果你不打算等……</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/" target="_blank" rel="noopener">Professor says West Point fired him for challenging climate science censorship</a></h3>
-      <p class="summary">His lawsuit claims the academy censored climate science and violated his speech rights.</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-12-02T14:55:00+08:00">12/02 14:55</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/84574" target="_blank" rel="noopener noreferrer">入门到精通：从今天开始成为感冒专家</a></h2>
+      <p>感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/" target="_blank" rel="noopener">You can now hail a robotaxi through Uber in Las Vegas</a></h3>
-      <p class="summary">The robotaxis join those from Zoox and Waymo on the streets of Sin City.</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-12-02T11:37:05+08:00">12/02 11:37</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/119867" target="_blank" rel="noopener noreferrer">久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验</a></h2>
+      <p>2026年，亚马逊对Kindle产品线进行了新一轮更新，包括Kindle、KindlePaperwhite和KindleColorsoft。其中最吸引我的，是Kindle基础产品线新增的32GB铝金属 ...</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/" target="_blank" rel="noopener">Do adults need a measles booster vaccine? It&#x27;s complicated.</a></h3>
-      <p class="summary">The quick guide for protecting yourself against measles now that it&#x27;s back</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-12-02T08:56:16+08:00">12/02 08:56</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/119902" target="_blank" rel="noopener noreferrer">派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等</a></h2>
+      <p>123 云盘调整免费下载流量，Meta 推出 Muse Charm 等。</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/" target="_blank" rel="noopener">FAA&#x27;s root-cause analysis of nationwide ground stop may neglect bigger problem</a></h3>
-      <p class="summary">The FAA head flagged a tech issue without committing to a better process.</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-12-02T06:51:08+08:00">12/02 06:51</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/" target="_blank" rel="noopener noreferrer">FAA&#x27;s root-cause analysis of nationwide ground stop may neglect bigger problem</a></h2>
+      <p>The FAA head flagged a tech issue without committing to a better process.</p>
     </article>
-    <article class="card">
-      <h3><a href="https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/" target="_blank" rel="noopener">German company sets its sights on super heavy rocket after historic launch</a></h3>
-      <p class="summary">European VC firms must break free of restraints for Isar&#x27;s Spectrum Super Heavy to reach the launch pad.</p>
-      <footer><span class="source-badge">🖥️ Ars Technica</span></footer>
+    <article data-section="全球产业" data-source="Ars Technica">
+      <div class="byline"><strong>Ars Technica</strong><time datetime="2026-12-02T05:21:33+08:00">12/02 05:21</time></div>
+      <h2 lang="en"><a href="https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/" target="_blank" rel="noopener noreferrer">German company sets its sights on super heavy rocket after historic launch</a></h2>
+      <p>European VC firms must break free of restraints for Isar&#x27;s Spectrum Super Heavy to reach the launch pad.</p>
+    </article>
+    <article data-section="前沿研究" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-12-01T23:00:00+08:00">12/01 23:00</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/" target="_blank" rel="noopener noreferrer">Building the next cognitive network</a></h2>
+      <p>For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti…</p>
+    </article>
+    <article data-section="人工智能" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-12-01T21:10:00+08:00">12/01 21:10</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/" target="_blank" rel="noopener noreferrer">The Download: AI’s impacts on cryptography and medicine</a></h2>
+      <p>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with pot…</p>
+    </article>
+    <article data-section="人工智能" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-12-01T21:00:00+08:00">12/01 21:00</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/" target="_blank" rel="noopener noreferrer">Securing the enterprise with AI detection and response</a></h2>
+      <p>A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap…</p>
+    </article>
+    <article data-section="人工智能" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-12-01T20:00:00+08:00">12/01 20:00</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/" target="_blank" rel="noopener noreferrer">Raising the stakes for enterprise networks with AI modernization</a></h2>
+      <p>Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t…</p>
+    </article>
+    <article data-section="人工智能" data-source="MIT Technology Review">
+      <div class="byline"><strong>MIT Technology Review</strong><time datetime="2026-12-01T18:25:16+08:00">12/01 18:25</time></div>
+      <h2 lang="en"><a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/" target="_blank" rel="noopener noreferrer">Anthropic’s bombshell cryptography breakthrough is kind of fine, actually</a></h2>
+      <p>Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.  The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in</p>
+    </article>
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-12-01T17:08:45+08:00">12/01 17:08</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/119862" target="_blank" rel="noopener noreferrer">社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧</a></h2>
+      <p>除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...</p>
+    </article>
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-12-01T15:00:00+08:00">12/01 15:00</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/119848" target="_blank" rel="noopener noreferrer">往返日本数次，这是我的东京购物地图</a></h2>
+      <p>Hello Tokyo，下次我再带着空行李与你相见。</p>
+    </article>
+    <article data-section="中文科技" data-source="少数派">
+      <div class="byline"><strong>少数派</strong><time datetime="2026-12-01T10:58:45+08:00">12/01 10:58</time></div>
+      <h2 lang="zh"><a href="https://sspai.com/post/119006" target="_blank" rel="noopener noreferrer">怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA</a></h2>
+      <p>你可能没见过的联想掌上电脑。</p>
     </article>
     </div>
-  </section>
-  <section class="category-section">
-    <h2 class="category-title">数字生活 <span class="count">(8)</span></h2>
-    <div class="cards-grid">
-    <article class="card">
-      <h3><a href="https://sspai.com/post/119918" target="_blank" rel="noopener">一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框</a></h3>
-      <p class="summary">告新版运行对话框和新版搜索即将推送，但如果你不打算等…… 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/84574" target="_blank" rel="noopener">入门到精通：从今天开始成为感冒专家</a></h3>
-      <p class="summary">感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/119867" target="_blank" rel="noopener">久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验</a></h3>
-      <p class="summary">2026年，亚马逊对Kindle产品线进行了新一轮更新，包括Kindle、KindlePaperwhite和KindleColorsoft。其中最吸引我的，是Kindle基础产品线新增的32GB铝金属 ... 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/119902" target="_blank" rel="noopener">派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等</a></h3>
-      <p class="summary">123 云盘调整免费下载流量，Meta 推出 Muse Charm 等。 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/119862" target="_blank" rel="noopener">社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧</a></h3>
-      <p class="summary">除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/119848" target="_blank" rel="noopener">往返日本数次，这是我的东京购物地图</a></h3>
-      <p class="summary">Hello Tokyo，下次我再带着空行李与你相见。 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/119006" target="_blank" rel="noopener">怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA</a></h3>
-      <p class="summary">你可能没见过的联想掌上电脑。 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    <article class="card">
-      <h3><a href="https://sspai.com/post/119811" target="_blank" rel="noopener">派评 | 近期值得关注的 App</a></h3>
-      <p class="summary">&gt;下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰&gt;实用、好用的正版软件，少数派为你呈现🚀 查看全文</p>
-      <footer><span class="source-badge">📲 少数派</span></footer>
-    </article>
-    </div>
-  </section>
   </main>
-
-  <footer class="site-footer">
-    <p>数据来源：Hacker News · The Verge · TechCrunch · Wired · MIT TR · Ars Technica · 36氪 · 少数派</p>
-    <p>由 <a href="https://github.com/features/actions" target="_blank">GitHub Actions</a> 自动生成 · 托管于 <a href="https://pages.github.com" target="_blank">GitHub Pages</a></p>
-  </footer>
-
-  <script src="/TechNews/assets/app.js"></script>
+  <footer><span>科技日报 · 点击标题可在新标签页阅读原文</span><a href="#top">返回顶部</a></footer>
+  <a id="up" href="#top" aria-label="回到顶部" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
 </body>
 </html>

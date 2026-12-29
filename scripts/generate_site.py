@@ -1,193 +1,152 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""
-静态网站生成脚本
-将新闻数据生成为静态 HTML 页面，输出到 docs/TechNews/
-"""
-
+"""Build independent, searchable HTML editions, including the latest at index.html."""
 import json
+import re
 import shutil
+from collections import Counter
+from datetime import datetime
 from html import escape
-from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
-CST = timezone(timedelta(hours=8))
+from fetch_news import CST, CATEGORIES, unique, link_key, published
 
-# 网站子路径前缀
-BASE_PATH = "/TechNews"
-
-
-def load_news(data_dir: Path, date_str: str = None) -> dict:
-    if date_str:
-        f = data_dir / f"{date_str}.json"
-    else:
-        f = data_dir / "latest.json"
-    if not f.exists():
-        return {}
-    with open(f, "r", encoding="utf-8") as fp:
-        return json.load(fp)
+DOCS = Path("docs/TechNews")
+CHINESE = {"36氪", "IT之家", "爱范儿", "少数派", "雷峰网", "Solidot"}
 
 
-def load_index(data_dir: Path) -> list:
-    f = data_dir / "index.json"
-    if not f.exists():
-        return []
-    with open(f, "r", encoding="utf-8") as fp:
-        return json.load(fp).get("dates", [])
+def topic(article):
+    title = article.get("title", "")
+    if re.search(r"(?<![a-z])(?:AI|OpenAI|GPT|Claude|Gemini|Anthropic)(?![a-z])|大模型|人工智能", title, re.I):
+        return "人工智能"
+    return CATEGORIES.get(article.get("source"), article.get("category", "其他"))
 
 
-def group_by_category(articles: list) -> dict:
-    groups = {}
-    for a in articles:
-        cat = a.get("category", "其他")
-        groups.setdefault(cat, []).append(a)
-    return groups
-
-
-def render_article_card(a: dict) -> str:
+def render_article_card(a: dict, *, lead=False) -> str:
     title = escape(a.get("title", ""))
-    url = a.get("url", "")
-    url = escape(url) if url.startswith(("https://", "http://")) else "#"
-    summary = escape(a.get("summary", ""))
-    source = escape(a.get("source", ""))
-    icon = escape(a.get("icon", "📰"))
-    summary_html = f'<p class="summary">{summary}</p>' if summary else ""
+    if lead:
+        # Keep a number and its unit together in large headlines.
+        title = re.sub(r"\d+(?:\.\d+)?\s*(?:吨级|公斤|千米|公里|亿元|万元|美元|毫米|%)",
+                       r'<span class="unit">\g<0></span>', title)
+    link = a.get("url", "")
+    url = escape(link) if link_key(link) else "#"
+    name = a.get("source", "")
+    source = escape(name)
+    category = escape(topic(a))
+    summary = a.get("summary", "").strip()
+    if summary.lower() in ("comments", a.get("title", "").lower()):
+        summary = ""
+    summary = re.sub(r"\s*查看全文$", "", summary)
+    if len(summary) == 300 and not summary.endswith(("。", ".", "…")):
+        summary += "…"
+    excerpt = f"\n      <p>{escape(summary)}</p>" if summary else ""
+    stamp = published(a)
+    time = f'<time datetime="{stamp.isoformat()}">{stamp:%m/%d %H:%M}</time>' if stamp else ""
+    kicker = '<b>本期头条</b>' if lead else ""
+    language = "zh" if name in CHINESE else "en"
     return f"""
-    <article class="card">
-      <h3><a href="{url}" target="_blank" rel="noopener">{title}</a></h3>
-      {summary_html}
-      <footer><span class="source-badge">{icon} {source}</span></footer>
+    <article data-section="{category}" data-source="{source}">
+      <div class="byline">{kicker}<strong>{source}</strong>{time}</div>
+      <h2 lang="{language}"><a href="{url}" target="_blank" rel="noopener noreferrer">{title}</a></h2>{excerpt}
     </article>"""
 
 
-def render_category_section(category: str, articles: list) -> str:
-    cards = "".join(render_article_card(a) for a in articles)
-    return f"""
-  <section class="category-section">
-    <h2 class="category-title">{escape(category)} <span class="count">({len(articles)})</span></h2>
-    <div class="cards-grid">{cards}
-    </div>
-  </section>"""
+def arrange(articles):
+    """Take three different desks for the cover and sort the rest by time."""
+    stories = list(unique(articles))
+    stories.sort(key=lambda a: published(a) or datetime.min.replace(tzinfo=CST), reverse=True)
+    cover = []
+    for group in ("中文科技", "开发与开源", "前沿研究"):
+        candidates = [a for a in stories if topic(a) == group]
+        if candidates:
+            story = next((a for a in candidates if len(a["title"]) <= 26 and
+                          len(a.get("summary", "")) >= 48 and a.get("source") in CHINESE),
+                         candidates[0])
+            cover.append(story)
+            stories.remove(story)
+    while stories and len(cover) < 3:
+        cover.append(stories.pop(0))
+    return cover + stories
 
 
-def render_date_nav(dates: list, current: str) -> str:
-    items = []
-    for d in dates[:10]:
-        active = ' class="active"' if d == current else ""
-        items.append(f'<a href="{BASE_PATH}/{d}.html"{active}>{d}</a>')
-    return "\n    ".join(items)
-
-
-def render_page(data: dict, dates: list, out_path: Path):
-    date_str = data.get("date", "")
-    generated_at = data.get("generated_at", "")
-    articles = data.get("articles", [])
-    groups = group_by_category(articles)
-
-    sections = "".join(
-        render_category_section(cat, arts)
-        for cat, arts in groups.items()
-    )
-    nav_html = render_date_nav(dates, date_str)
-
-    html = f"""<!DOCTYPE html>
+def render_page(data, dates, out_path):
+    date = datetime.fromisoformat(data["date"])
+    updated = datetime.fromisoformat(data["generated_at"]).astimezone(CST)
+    articles = arrange(data["articles"])
+    sources = Counter(a.get("source", "") for a in articles)
+    sections = dict.fromkeys(CATEGORIES.values())
+    topics = [c for c in sections if any(topic(a) == c for a in articles)]
+    buttons = "".join(f'<button type="button" aria-pressed="false">{escape(c)}</button>' for c in topics)
+    options = "".join(f'<option value="{escape(s)}">{escape(s)}（{n}）</option>' for s, n in sources.items())
+    archive = "".join(
+        f'<a href="{d}.html"{" aria-current=page" if d == data["date"] else ""}>{d[5:].replace("-", "/")}</a>'
+        for d in dates)
+    cards = "".join(render_article_card(a, lead=i == 0) for i, a in enumerate(articles))
+    total = len(articles)
+    home = '<a href="index.html">最新一期</a>' if dates[0] != data["date"] else ""
+    page = f"""<!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>科技日报 · {date_str}</title>
-  <link rel="stylesheet" href="{BASE_PATH}/assets/style.css">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>科技日报 · {data["date"]}</title>
+  <meta name="description" content="{date.year} 年 {date.month} 月 {date.day} 日科技日报，收录 {len(sources)} 个来源的 {total} 条科技资讯。">
+  <link rel="stylesheet" href="assets/reader.css">
+  <link rel="icon" href="assets/orbit.svg" type="image/svg+xml">
+  <script defer src="assets/reader.js"></script>
 </head>
-<body>
-  <header class="site-header">
-    <div class="header-inner">
-      <div class="logo">📡 科技日报</div>
-      <p class="tagline">每日科技圈精选资讯 · <a href="/" target="_top" style="color:inherit">返回项目导航</a></p>
+<body id="top">
+  <a class="skip" href="#stories">跳至新闻</a>
+  <header>
+    <div class="utility">
+      <a href="https://143709123.xyz/" target="_top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m7-7-7 7 7 7"/></svg>项目导航</a>
+      <div>{home}<details>
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v5M17 3v5M3 10h18M7 15h4"/></svg>往期日报</summary>
+        <nav aria-label="最近 {len(dates)} 期">{archive}</nav>
+      </details></div>
+    </div>
+    <div class="masthead">
+      <h1><img src="assets/orbit.svg" alt="" width="84" height="84">科技日报</h1>
+      <div class="edition">
+        <time datetime="{data["date"]}">{date.year} 年 {date.month} 月 {date.day} 日　星期{"一二三四五六日"[date.weekday()]}</time>
+        <span>北京时间 {updated:%H:%M} 更新 · {len(sources)} 个来源 · {total} 条资讯</span>
+      </div>
     </div>
   </header>
-
-  <nav class="date-nav">
-    <div class="nav-inner">
-      <span class="nav-label">历史存档：</span>
-      {nav_html}
+  <main>
+    <div id="controls" hidden>
+      <div class="sections" role="group" aria-label="栏目"><button type="button" aria-pressed="true">全部</button>{buttons}</div>
+      <div class="tools">
+        <select id="source" aria-label="新闻来源" name="source"><option value="">全部来源</option>{options}</select>
+        <label><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" name="q" type="search" placeholder="搜索本期，如 AI…" aria-label="搜索本期标题、摘要或来源" autocomplete="off"></label>
+      </div>
     </div>
-  </nav>
-
-  <main class="main-content">
-    <div class="page-meta">
-      <h1 class="page-date">📅 {date_str}</h1>
-      <p class="meta-info">共收录 <strong>{len(articles)}</strong> 条资讯 · 更新于 {generated_at[:19].replace("T", " ")} CST</p>
+    <div id="feedback" hidden><span role="status"></span><button type="button">清除筛选</button></div>
+    <div id="stories" class="cover" tabindex="-1">{cards}
     </div>
-    {sections}
   </main>
-
-  <footer class="site-footer">
-    <p>数据来源：Hacker News · The Verge · TechCrunch · Wired · MIT TR · Ars Technica · 36氪 · 少数派</p>
-    <p>由 <a href="https://github.com/features/actions" target="_blank">GitHub Actions</a> 自动生成 · 托管于 <a href="https://pages.github.com" target="_blank">GitHub Pages</a></p>
-  </footer>
-
-  <script src="{BASE_PATH}/assets/app.js"></script>
+  <footer><span>科技日报 · 点击标题可在新标签页阅读原文</span><a href="#top">返回顶部</a></footer>
+  <a id="up" href="#top" aria-label="回到顶部" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
 </body>
-</html>"""
-
-    out_path.parent.mkdir(parents=True, exist_ok=True)
-    with open(out_path, "w", encoding="utf-8") as f:
-        f.write(html)
-
-
-def generate_index_redirect(dates: list, docs_dir: Path):
-    """直接将最新一期内容复制为 index.html，无跳转中间页"""
-    latest = dates[0] if dates else ""
-    latest_html = docs_dir / f"{latest}.html"
-    if latest_html.exists():
-        shutil.copy2(latest_html, docs_dir / "index.html")
-    else:
-        # 降级：无感知 JS 跳转
-        html = f"""<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-  <meta charset="UTF-8">
-  <title>科技日报</title>
-  <script>location.replace("{BASE_PATH}/{latest}.html");</script>
-</head>
-<body></body>
-</html>"""
-        with open(docs_dir / "index.html", "w", encoding="utf-8") as f:
-            f.write(html)
-
-
-def copy_assets(docs_dir: Path):
-    assets_src = Path("assets")
-    assets_dst = docs_dir / "assets"
-    if assets_src.exists():
-        shutil.copytree(assets_src, assets_dst, dirs_exist_ok=True)
+</html>
+"""
+    out_path.write_text(page, encoding="utf-8")
 
 
 def main():
-    data_dir = Path("data/news")
-    # 输出到 docs/TechNews/，对应 143709123.xyz/TechNews/ 路径
-    docs_dir = Path("docs/TechNews")
-    docs_dir.mkdir(parents=True, exist_ok=True)
-
-    dates = load_index(data_dir)
-    print(f"📋 发现 {len(dates)} 天的存档")
-
-    for date_str in dates:
-        data = load_news(data_dir, date_str)
-        if not data:
-            continue
-        out_path = docs_dir / f"{date_str}.html"
-        render_page(data, dates, out_path)
-        print(f"  ✅ 生成 {out_path}")
-
-    if dates:
-        # 只在 docs/TechNews/ 下生成 index.html，不覆盖根 docs/index.html
-        generate_index_redirect(dates, docs_dir)
-        print(f"  ✅ 生成 TechNews/index.html → {dates[0]}.html")
-
-    copy_assets(docs_dir)
-    print("🎉 网站生成完成")
+    folder = Path("data/news")
+    dates = json.loads((folder / "index.json").read_text(encoding="utf-8"))["dates"]
+    dates = [d for d in dates if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d) and (folder / f"{d}.json").is_file()]
+    if not dates:
+        raise RuntimeError("没有有效存档，保留现有页面")
+    DOCS.mkdir(parents=True, exist_ok=True)
+    for d in dates:
+        data = json.loads((folder / f"{d}.json").read_text(encoding="utf-8"))
+        if data["date"] != d or not data["articles"]:
+            raise ValueError(f"无效存档 {d}")
+        render_page(data, dates, DOCS / f"{d}.html")
+    shutil.copyfile(DOCS / f"{dates[0]}.html", DOCS / "index.html")
+    shutil.copytree("assets", DOCS / "assets", dirs_exist_ok=True)
+    print(f"已生成 {len(dates)} 期，最新一期 {dates[0]}")
 
 
 if __name__ == "__main__":
