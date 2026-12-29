@@ -1,0 +1,94 @@
+* {box-sizing:border-box}
+:root {color-scheme:light;--paper:white;--ink:#122646;--sub:#455e7d;--blue:#1459bf;--tint:#edf5ff;--line:#d6e2f0;--on:#fff}
+@media(prefers-color-scheme:dark){
+  :root {color-scheme:dark;--paper:#101929;--ink:#edf5ff;--sub:#b1c4e0;--blue:#98c4ff;--tint:#192940;--line:#34465f;--on:#102443}
+  .brand img {filter:invert(1)}
+}
+body {margin:0;font:16px/1.75 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--paper)}
+nav,.hero,section,footer {width:min(1120px,90%);margin:auto}
+a,button,summary {cursor:pointer;color:inherit;touch-action:manipulation;text-decoration:none}
+a:hover,summary:hover {color:var(--blue);text-decoration:underline;text-underline-offset:5px}
+:focus-visible {outline:3px solid var(--blue);outline-offset:3px}
+.skip {position:absolute;left:12px;top:-100px;padding:8px 14px;background:var(--paper)}
+.skip:focus {top:8px}
+nav,nav a,.actions,.links,.platform,footer {display:flex;align-items:center;gap:24px}
+nav {height:74px;font-size:15px;font-weight:550}
+nav a,footer a,.actions a {min-height:44px;display:inline-flex;align-items:center}
+.brand {margin-right:auto;gap:10px;font-size:21px;letter-spacing:-.7px;font-weight:760}
+.lead {background:var(--tint)}
+.hero,section {display:grid;align-items:center;grid-template-columns:43% 52%;justify-content:space-between;padding:clamp(58px,6vw,92px) 0}
+h1,h2,h3,p,ol {margin:0;text-wrap:pretty}
+h1 {font:750 clamp(58px,6.4vw,92px)/1.12 "Segoe UI",sans-serif;letter-spacing:-.04em}
+h2 {font-size:clamp(24px,2.3vw,34px);line-height:1.4;letter-spacing:-.025em}
+.intro h2 {margin:14px 0 20px}
+p,small,footer {color:var(--sub)}
+.intro p {max-width:25em;font-size:17px}
+.actions {margin:32px 0 13px;font-weight:620}
+.cta,.links a {border-radius:11px;display:inline-flex;align-items:center;gap:10px;background:var(--blue);color:var(--on);padding:11px 22px}
+.cta svg {width:21px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cta:hover,.links a:hover {background:var(--ink);color:var(--paper);text-decoration:none}
+.demo {text-align:center;font-size:14px}
+.transfer {background-image:radial-gradient(color-mix(in srgb,var(--blue) 18%,transparent) 1px,transparent 1.2px);background-size:16px 16px;padding-bottom:18px}
+.transfer svg {display:block;width:100%;color:var(--blue)}
+.object {filter:drop-shadow(0 13px 10px #1349a724)}
+.labels {display:flex;justify-content:space-between;font-weight:600;line-height:1.5}
+.labels span {width:41%}
+.upload,.download {transition:opacity .18s,transform .22s ease-out}
+[data-mode=up] .upload {transform:translateY(18px)}
+[data-mode=up] .download,[data-mode=down] .upload {opacity:0}
+[data-mode=down] .download {transform:translateY(-18px)}
+.chooser:not([hidden]) {display:inline-flex;padding:4px;background:var(--paper);border:1px solid var(--line);border-radius:14px;margin:10px 0}
+button {font:inherit;font-weight:600;border:0;min-width:86px;min-height:44px;border-radius:10px;background:none}
+button:hover {background:var(--tint)}
+button[aria-pressed=true] {background:var(--ink);color:var(--paper)}
+section {grid-template-columns:32% 65%;align-items:start;padding:52px 0;border-bottom:1px solid var(--line)}
+.caption p {margin-top:10px;font-size:14px}
+.platform,footer {justify-content:space-between}
+.platform {padding:16px 0;border-bottom:1px solid var(--line)}
+.platform:first-child {padding-top:0}
+h3 {font-size:19px;line-height:1.5}
+h3 small {display:block;font-size:13px;font-weight:450}
+.links {gap:8px;flex-wrap:wrap}
+.links a {font-size:14px;padding:10px 15px;font-weight:600;background:var(--tint);color:var(--blue)}
+.links a:first-child {background:var(--blue);color:var(--on)}
+.links a:first-child:hover {background:var(--ink);color:var(--paper)}
+summary {padding-top:16px;min-height:44px;font-weight:550}
+details p {font-size:14px;margin-top:12px}
+p a {color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+ol {padding-left:1.7em}
+li {padding-left:8px}
+li::marker {color:var(--blue);font-weight:700}
+li+li {margin-top:24px}
+li p {margin-top:5px}
+#tech .links {margin-top:20px}
+footer {padding:25px 0;font-size:14px}
+@media(max-width:930px){
+  section {grid-template-columns:1fr;gap:24px}
+  .caption p {margin:4px 0 0}
+  .intro p {font-size:16px}
+}
+@media(max-width:740px){
+  .hero {grid-template-columns:1fr;gap:18px;padding:36px 0}
+  .demo {width:min(100%,460px);margin:auto}
+  section {padding:32px 0}
+  nav {height:60px;gap:14px;font-size:14px}
+  .brand {font-size:17px;gap:6px}
+  .brand img {width:24px;height:24px}
+  .intro h2 {margin:10px 0}
+  .actions {margin:20px 0 10px}
+  .transfer {padding-bottom:6px}
+  .demo p {font-size:13px}
+}
+@media(max-width:560px){
+  .platform {align-items:flex-start;flex-direction:column;gap:10px}
+  h3 small {display:inline;margin-left:4px}
+  .links a {padding:10px 12px}
+}
+@media(max-width:365px){
+  nav {gap:10px;font-size:13px}
+  .brand {font-size:15px}
+  h2 {font-size:22px}
+  .actions {gap:16px}
+  button {min-width:76px}
+}
+@media(prefers-reduced-motion:reduce){.upload,.download {transition:none}}
