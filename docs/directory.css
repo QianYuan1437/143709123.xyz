@@ -30,43 +30,88 @@ header { background:var(--surface); border-bottom:1px solid var(--rule) }
 .bar { height:70px }
 .brand { font-size:18px; font-weight:720; letter-spacing:-.6px; gap:10px }
 nav { font-size:14px; font-weight:550 }
-.intro { margin:46px 0 28px; gap:24px }
-h1 { font-size:clamp(32px,3.4vw,44px); letter-spacing:-.035em; line-height:1.22; margin:0 }
-#summary { margin:10px 0 0; color:var(--muted); font-size:14px }
-.search { width:min(414px,46%); gap:12px; color:var(--muted); background:var(--surface); border-radius:12px; border:1px solid var(--rule); padding:0 16px; box-shadow:0 2px 4px #243d3510 }
+.skip { position:absolute; z-index:1; left:8px; top:-80px; background:var(--surface); padding:12px }
+.skip:focus { top:8px }
+#directory { position:relative }
+.banner { position:relative; isolation:isolate; background:color-mix(in srgb,var(--accent) 69%,#071e23); color:white }
+[data-theme=dark] .banner { background:color-mix(in srgb,var(--accent) 21%,#071e23) }
+#orbits { position:absolute; inset:0; z-index:-1; width:100%; height:100%; stroke:#fff; stroke-width:1px; opacity:.17; pointer-events:none }
+.intro { min-height:178px; padding:34px 0; gap:24px }
+h1 { font-size:clamp(32px,3.4vw,42px); letter-spacing:-.03em; line-height:1.22; margin:0 }
+#summary { margin:10px 0 0; font-size:14px; font-variant-numeric:tabular-nums }
+.search { width:min(480px,49%); gap:12px; color:var(--muted); background:var(--surface); border-radius:13px; border:1px solid var(--rule); padding:0 16px }
 .search:focus-within { border-color:var(--accent); box-shadow:0 0 0 3px var(--wash) }
-.search input { background:transparent; border:0; flex:1; min-width:0; padding:14px 0; outline:none; color:var(--ink); font-size:16px }
+.intro .search:focus-within { outline:2px solid white; outline-offset:3px }
+.search input { background:transparent; border:0; flex:1; min-width:0; padding:14px 0; outline:none; color:var(--ink); font-size:16px; caret-color:var(--accent) }
+input::placeholder { color:var(--muted); opacity:1 }
 kbd { border:1px solid var(--rule); border-radius:5px; font:14px monospace; padding:2px 7px }
-#tabs { gap:6px; flex-wrap:wrap; padding-bottom:20px; border-bottom:1px solid var(--rule) }
-#tabs button { font-size:14px; padding:8px 17px; border-radius:30px; color:var(--muted); font-weight:550; display:flex; align-items:center; gap:6px }
-#tabs button:hover,.pin:hover { background:var(--wash) }
+.filters,#layout,#tabs button,#layout button { display:flex; align-items:center }
+.filters { gap:12px; justify-content:space-between; border-bottom:1px solid var(--rule); padding:16px 0 }
+#tabs { gap:4px; flex-wrap:wrap }
+#tabs button { font-size:14px; padding:0 15px; min-height:40px; border-radius:10px; color:var(--muted); font-weight:560; gap:6px; justify-content:center }
+#tabs button:hover,.pin:hover,#layout button:hover { background:var(--wash); color:var(--accent) }
 #tabs button[aria-pressed=true] { background:var(--accent); color:var(--on-accent) }
 #tabs svg { width:16px; height:16px }
-section { margin-top:32px }
-[data-kind] { --tone:var(--jade); --tint:color-mix(in srgb,var(--tone) 12%,var(--surface)) }
+#layout { background:var(--surface); border:1px solid var(--rule); border-radius:11px; padding:3px; gap:2px }
+#layout button { width:36px; height:32px; padding:0; justify-content:center; border-radius:8px; color:var(--muted) }
+#layout button[aria-pressed=true] { color:var(--accent); background:var(--wash) }
+#layout svg { width:18px; height:18px }
+section { margin-top:28px }
+[data-kind] { --tone:var(--jade); --tint:color-mix(in srgb,var(--tone) 10%,var(--surface)) }
 [data-kind="学习笔记"] { --tone:var(--blue) }
 [data-kind="软件工具"] { --tone:var(--violet) }
 [data-kind="机器人"] { --tone:var(--amber) }
-[data-kind="阅读资讯"] { --tone:var(--amber) }
-h2 { margin:0 0 14px; gap:10px; font-size:20px; letter-spacing:-.4px }
-h2 svg { color:var(--tone); width:22px; height:22px }
+[data-kind="阅读资讯"] { --tone:#a3385d }
+[data-theme=dark] [data-kind="阅读资讯"] { --tone:#ffa1c3 }
+h2 { margin:0 0 13px; gap:9px; font-size:19px; letter-spacing:-.3px }
+h2 svg { color:var(--tone); width:21px; height:21px }
 h2 small { color:var(--muted); font:14px ui-monospace,monospace; margin-left:1px }
-.grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:13px }
+.grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px }
 article { position:relative; background:var(--surface); border:1px solid var(--rule); border-radius:14px; transition:border-color .15s, box-shadow .15s }
-article:hover { border-color:var(--tone); box-shadow:0 4px 15px #132f2210 }
-.project { display:flex; gap:14px; padding:20px 42px 20px 18px; align-items:flex-start; height:100%; border-radius:inherit }
+article:hover { border-color:var(--tone); box-shadow:0 4px 12px #132f2209 }
+.project { display:flex; gap:14px; padding:18px 44px 18px 16px; align-items:center; height:100%; border-radius:inherit }
 .project:hover { color:var(--tone) }
-.symbol { flex:none; background:var(--tint); color:var(--tone); border-radius:11px; width:42px; height:42px; display:grid; place-items:center; font:bold 17px/1 "Segoe UI",sans-serif; letter-spacing:-.5px }
+.symbol { flex:none; background:var(--tint); color:var(--tone); border-radius:12px; width:44px; height:44px; display:grid; place-items:center }
+.symbol svg { width:24px; height:24px; stroke-width:1.75 }
 .copy { min-width:0; overflow-wrap:anywhere }
-strong { font-size:17px; line-height:1.4; letter-spacing:-.25px }
-.description { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden; margin-top:5px; font-size:13px; color:var(--muted) }
-.pin { position:absolute; top:10px; right:7px; width:36px; height:36px; border-radius:50%; display:grid; place-items:center; color:var(--muted) }
-.pin svg { width:18px; height:18px }
+strong { display:block; font-size:16px; line-height:1.45; letter-spacing:-.15px }
+.description { text-wrap:pretty; display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden; margin-top:4px; font-size:13px; color:var(--muted) }
+.pin { position:absolute; top:8px; right:4px; width:40px; height:40px; border-radius:50%; display:grid; place-items:center; color:var(--muted) }
+.pin svg { width:17px; height:17px; stroke-width:1.6 }
 .pin[aria-pressed=true] { color:var(--amber) }
 .pin[aria-pressed=true] svg { fill:#ffda83 }
 #empty { padding:58px 0; text-align:center; color:var(--muted) }
+#empty button { margin:auto; color:var(--accent); background:var(--wash); min-height:44px }
 footer.wrap { margin:54px auto 0; padding:22px 0 30px; border-top:1px solid var(--rule); color:var(--muted); font-size:13px; gap:10px; flex-wrap:wrap }
-@media(max-width:1000px) { .grid { grid-template-columns:repeat(2,minmax(0,1fr)) } }
+[data-view=list] .grid { grid-template-columns:1fr; gap:0; background:var(--surface); border:1px solid var(--rule); border-radius:13px }
+[data-view=list] article { background:none; border:0; border-radius:0; box-shadow:none }
+[data-view=list] article+article { border-top:1px solid var(--rule) }
+[data-view=list] .project { padding:10px 48px 10px 14px }
+[data-view=list] .symbol { width:34px; height:34px; border-radius:9px }
+[data-view=list] .symbol svg { width:20px; height:20px }
+[data-view=list] .pin { top:50%; transform:translateY(-50%) }
+@media(min-width:701px){
+  [data-view=list] .copy { display:grid; width:100%; grid-template-columns:30% 1fr; gap:20px; align-items:center }
+  [data-view=list] .description { margin:0; font-size:14px }
+}
+@media(max-width:1100px) { .grid { grid-template-columns:repeat(2,minmax(0,1fr)) } }
+@media(max-width:900px) {
+  #tabs button { padding:0 9px }
+  #tabs { gap:2px }
+  .intro { min-height:150px }
+}
+@media(max-width:800px){
+  .filters { display:block }
+  #layout { position:absolute; top:86px; right:5%; border:none }
+  #layout button { width:44px; height:44px }
+  .intro { display:block; padding:20px 0 }
+  #summary { margin:6px 0 0 }
+  .search { width:100%; margin-top:16px }
+  .search input { padding:11px 0 }
+  #tabs button { flex:auto; min-height:44px }
+  #orbits { width:160%; left:-15% }
+  .banner { overflow:hidden }
+}
 @media(max-width:700px) {
   .wrap { width:92% }
   .bar { height:58px }
@@ -74,18 +119,21 @@ footer.wrap { margin:54px auto 0; padding:22px 0 30px; border-top:1px solid var(
   .brand img { width:27px; height:27px }
   nav { font-size:13px }
   kbd { display:none }
-  .intro { margin:28px 0 17px; display:block }
-  .search { width:100%; margin-top:17px }
-  .search input { padding:11px 0 }
-  #tabs { gap:4px; padding-bottom:14px }
-  #tabs button { padding:6px 10px; font-size:13px }
-  section { margin-top:22px }
+  #layout { top:75px; right:4% }
+  .filters { padding:10px 0 }
+  #tabs button { padding:0 6px; font-size:13px }
+  section { margin-top:20px }
   h2 { font-size:18px; margin-bottom:10px }
   .grid { grid-template-columns:1fr; gap:9px }
-  .project { padding:16px 40px 16px 14px }
-  strong { font-size:16px }
-  .pin { top:7px; right:3px }
+  .project { padding:16px 46px 16px 14px; gap:12px }
+  .pin { width:44px; height:44px; top:5px; right:2px }
 }
+@media(max-width:540px) {
+  #tabs { display:grid; grid-template-columns:repeat(4,1fr) }
+  #tabs button { padding:0 2px }
+  #tabs button:last-child:nth-child(7) { grid-column:span 2 }
+}
+@media(prefers-reduced-motion:reduce) { article { transition:none } }
 
 /* Controls share a baseline and hit area in both the directory and the viewer. */
 .tool,.done,.heading,.actions,.choices label span,.toolbar,.side-head,#siteList a {
@@ -276,7 +324,8 @@ body:has(dialog[open]) { overflow:hidden }
   #siteList a:hover { background:var(--hover); color:var(--ink) }
 }
 #siteList a[aria-current] { background:var(--wash); color:var(--accent); font-weight:650 }
-#siteList a[aria-current] svg { flex:none; margin-left:auto; width:17px; height:17px; stroke-width:2.3 }
+#siteList a[aria-current] > svg { flex:none; margin-left:auto; width:17px; height:17px; stroke-width:2.3 }
+.mini svg { width:17px; height:17px }
 .mini {
   flex:none; display:grid; place-items:center; width:28px; height:28px;
   border-radius:8px; font:650 12px/1 "Segoe UI",system-ui,sans-serif;

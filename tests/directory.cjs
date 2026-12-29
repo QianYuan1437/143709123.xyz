@@ -39,7 +39,7 @@ async function checkViewer(page, width, published) {
   assert.equal((await toggle.boundingBox()).x,x);
   await toggle.click();
   assert(await frame.evaluate(el => el === document.querySelector("iframe")));
-  assert(await at("#siteList [aria-current=page] svg").isVisible());
+  assert(await at("#siteList [aria-current=page] > svg").isVisible());
   const colors = await at("#siteList a:not([aria-current]) .mini").evaluateAll(items =>
     new Set(items.map(el => getComputedStyle(el).color)).size);
   assert(colors >= 4);
@@ -97,7 +97,19 @@ async function check(browser, width, published) {
   const at = selector => page.locator(selector);
   await page.goto(origin);
   assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
-  const card = at(".project[data-repo=ArxivCBF]");
+  await at("button[data-view=list]").click();
+  await at("#search").fill("OSS 同步");
+  assert.equal(await at(".project").count(),1);
+  assert.equal(await at(".project").getAttribute("href"),"/software/oss-sync/");
+  await at("[data-tab=机器人]").click();
+  assert.equal(await at(".project").count(),0);
+  await page.reload();
+  assert.equal(await at("#search").inputValue(),"OSS 同步");
+  assert.equal(await at("#results").getAttribute("data-view"),"list");
+  await at("#empty button").click();
+  assert.equal(await at(".project[data-repo=ArxivCBF]").count(),0);
+  await at("button[data-view=grid]").click();
+  const card = at(".project[data-repo=PubPaper]");
   const popup = page.waitForEvent("popup");
   await card.click();
   await (await popup).close();
@@ -143,11 +155,11 @@ async function check(browser, width, published) {
   await at("#siteList [data-repo=IEEECBF]").click();
   assert.equal(await at("#external").getAttribute("href"), "https://qianyuan1437.github.io/IEEECBF/");
   await page.goBack();
-  await at("#currentTitle").filter({hasText:"arXiv"}).waitFor();
+  await at("#currentTitle").filter({hasText:"PubPaper"}).waitFor();
   await page.goForward();
-  await at("#currentTitle").filter({hasText:"IEEE"}).waitFor();
+  await at("#currentTitle").filter({hasText:"CBF"}).waitFor();
   await page.reload();
-  await at("#currentTitle").filter({hasText:"IEEE"}).waitFor();
+  await at("#currentTitle").filter({hasText:"CBF"}).waitFor();
   await at("#home").click();
   await card.waitFor();
   await page.goto(origin + "/#site=https://another.invalid/");
@@ -160,6 +172,15 @@ async function check(browser, width, published) {
   assert.equal(await at(".pin").first().getAttribute("aria-pressed"),"true");
   await page.emulateMedia({colorScheme:"dark"});
   await page.waitForFunction(() => document.documentElement.dataset.theme === "dark");
+  await page.evaluate(() => localStorage.setItem("qy:favorites:1",JSON.stringify(["ArxivCBF"])));
+  await page.goto(origin + "/#site=ArxivCBF");
+  await page.reload();
+  assert.equal(await at("#external").getAttribute("href"),"https://qianyuan1437.github.io/IEEECBF/");
+  await at("#home").click();
+  await at("[data-tab=收藏]").click();
+  assert.equal(await at(".project").getAttribute("data-repo"),"IEEECBF");
+  await at(".pin").click();
+  assert(await at("#empty button").evaluate(el=>el===document.activeElement));
   assert.deepEqual(errors,[]);
   await context.close();
 }

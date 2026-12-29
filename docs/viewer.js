@@ -2,6 +2,8 @@
 
 const panelOutline = "M5 4h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z M9 4v16";
 Object.assign(icons, {
+  grid:"M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z",
+  list:"M4 5h1m4 0h11M4 12h1m4 0h11M4 19h1m4 0h11",
   settings: "M3 6h4m5 0h9M3 18h9m5 0h4M7 6a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0M12 18a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0",
   close: "m6 6 12 12M6 18 18 6",
   panel: panelOutline + " M13 9l3 3-3 3",
@@ -132,7 +134,7 @@ function renderList() {
       const link = projectLink(p);
       link.title = p.title;
       link.dataset.kind = p.kind;
-      const mark = element("span","mini",p.symbol);
+      const mark = projectMark(p,"mini");
       mark.setAttribute("aria-hidden","true");
       link.append(mark, element("span","siteName",p.title));
       if (current?.repo === p.repo) {
@@ -184,7 +186,7 @@ function loadFrame(project) {
 }
 
 function syncViewer() {
-  const repo = new URLSearchParams(location.hash.slice(1)).get("site");
+  const repo = canonicalRepo(new URLSearchParams(location.hash.slice(1)).get("site"));
   // The address bar can only select a project already present in the public catalog.
   if (current && current.repo === repo) return;
   const next = projects.find(p => p.repo === repo);

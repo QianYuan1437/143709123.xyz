@@ -13,6 +13,7 @@
 </head>
 <body>
   <div id="directory">
+    <a href="#projects" class="skip">跳至项目</a>
     <header>
       <div class="wrap bar">
         <a class="brand" href="/"><img src="mark.svg" width="33" height="33" alt="">QianYuan1437</a>
@@ -23,22 +24,33 @@
         </nav>
       </div>
     </header>
-    <main class="wrap">
-      <div class="intro">
-        <div><h1>项目导航</h1><p id="summary" aria-live="polite"></p></div>
-        <label class="search">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.2"/><path d="m16 16 5 5"/></svg>
-          <input id="search" type="search" aria-label="搜索项目" placeholder="搜索项目、课程、论文…" autocomplete="off">
-          <kbd>/</kbd>
-        </label>
+    <main>
+      <div class="banner">
+        <svg id="orbits" aria-hidden="true" viewBox="0 0 1200 200" preserveAspectRatio="none"></svg>
+        <div class="intro wrap">
+          <div><h1>项目导航</h1><p id="summary" aria-live="polite"></p></div>
+          <label class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.2"/><path d="m16 16 5 5"/></svg>
+            <input id="search" type="search" name="q" aria-controls="results" aria-label="搜索项目" placeholder="搜索项目、课程或关键词…" autocomplete="off">
+            <kbd aria-hidden="true">/</kbd>
+          </label>
+        </div>
       </div>
-      <div id="tabs" role="group" aria-label="筛选分类"></div>
-      <div id="results"></div>
-      <noscript>
-        <a href="https://qianyuan1437.github.io/ArxivCBF/">arXiv CBF</a> ·
-        <a href="https://qianyuan1437.github.io/IEEECBF/">IEEE CBF</a> ·
-        <a href="/software/oss-sync/">OSS Sync</a> · <a href="/TechNews/">科技日报</a>
-      </noscript>
+      <div id="projects" class="wrap" tabindex="-1">
+        <div class="filters">
+          <div id="tabs" role="group" aria-label="筛选分类"></div>
+          <div id="layout" role="group" aria-label="排列方式">
+            <button data-view="grid" title="网格视图" aria-label="网格视图" data-icon="grid" aria-pressed="true"></button>
+            <button data-view="list" title="列表视图" aria-label="列表视图" data-icon="list" aria-pressed="false"></button>
+          </div>
+        </div>
+        <div id="results"></div>
+        <noscript>
+          <a href="https://qianyuan1437.github.io/PubPaper/">PubPaper</a> ·
+          <a href="https://qianyuan1437.github.io/IEEECBF/">IEEE CBF</a> ·
+          <a href="/software/oss-sync/">OSS Sync</a> · <a href="/TechNews/">科技日报</a>
+        </noscript>
+      </div>
     </main>
     <footer class="wrap"><span id="status"></span><a href="mailto:zyh42018108@163.com">邮件联系 ↗</a></footer>
   </div>
@@ -71,7 +83,7 @@
           <button id="hideSidebar" class="tool" aria-label="关闭侧栏" title="关闭侧栏" data-icon="close"></button>
         </div>
         <label class="search" data-icon="search">
-          <input id="sideSearch" type="search" aria-label="搜索侧栏项目" placeholder="搜索项目…" autocomplete="off" aria-controls="siteList">
+          <input id="sideSearch" name="side-query" type="search" aria-label="搜索侧栏项目" placeholder="搜索项目…" autocomplete="off" aria-controls="siteList">
           <kbd aria-hidden="true">/</kbd>
         </label>
         <div id="siteList"></div>
