@@ -1,527 +1,439 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T12:23:53.296113+08:00",
-  "total": 65,
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T11:54:22.921237+08:00",
+  "total": 54,
   "articles": [
     {
-      "title": "鸿蒙智行：全年交付47.6万台，累计交付达167万台",
-      "url": "https://36kr.com/newsflashes/4137026756912902?f=rss",
-      "summary": "36氪获悉，据鸿蒙智行消息，鸿蒙智行2026年12月交付38930台，全系成交均价近42万元，创年内新高；全年交付47.6万台，累计交付达167万台。",
+      "title": "厦门港刷新单航次最大批量新能源汽车海运出口纪录",
+      "url": "https://36kr.com/newsflashes/4138353490388485?f=rss",
+      "summary": "1月1日晚，滚装船“安吉吉盛”轮装载6663辆汽车1月1日晚从厦门港启程出口欧洲，其中新能源汽车达6619辆，刷新厦门口岸单航次最大批量新能源汽车海运出口纪录，迎来新年“开门红”。（央视新闻）",
       "source": "36氪",
       "category": "中文科技",
-      "published": "2027-01-01T12:01:14+08:00"
+      "published": "2027-01-02T11:40:37+08:00"
     },
     {
-      "title": "Anthropic首席技术官就隐私事件致歉：承诺全面审查数据收集与供应商关系",
-      "url": "https://36kr.com/newsflashes/4136994610832905?f=rss",
-      "summary": "Anthropic首席技术官Rahul Patil就公司近期披露的两起用户隐私事件公开发文道歉，承认在隐私保护和反欺诈系统方面存在失误，并承诺在未来数周内采取一系列整改措施。他坦言，公司未能达到应有标准：过去一周披露了两起隐私事件，而用户很可能在收到公司直接通报之前已从其他渠道获悉，且公司在沟通上“太慢了”。Patil重申，其个人使命是让Claude成为最可靠的AI，确保用户在使用产品时不仅能够构建未来，也能感到安全和支持。为此，他列出了接下来几天到几周内用户可以期待的举措：公司将公布一套原则，明确公司在用户隐私保护方面的运营准则。公司目前正在对所有供应商合作关系进行全面审查，并将在发现任何问…",
+      "title": "上汽集团2026全年销售451.3万辆",
+      "url": "https://36kr.com/newsflashes/4138350195828480?f=rss",
+      "summary": "上汽集团官微1月2日消息，12月，上汽集团销售整车49.6万辆，同比增长近25%，单月销量重回榜首；2026全年销售整车451.3万辆，同比实现正增长，自主品牌销量占比超过七成，新能源车销量、海外销量双双创下历史最高纪录。",
       "source": "36氪",
       "category": "中文科技",
-      "published": "2027-01-01T11:47:31+08:00"
+      "published": "2027-01-02T11:21:17+08:00"
     },
     {
-      "title": "民用无人机唯一产品识别码国标今起实施",
-      "url": "https://36kr.com/newsflashes/4136995762808576?f=rss",
-      "summary": "《民用无人驾驶航空器唯一产品识别码》强制性国家标准今天起正式实施。该标准将民用无人机的唯一产品识别码设定为20位字符，并根据生产主体的不同，对于制造商生产的无人机和个人组装或拼装的无人机，分两种情况规定了编码结构。同时，标准明确规定，在我国境内生产、销售、使用的民用无人机，均须在民用无人机产品信息系统上进行登记备案。另外，标准在无人机存储和安全方面，无人机飞行过程中识别码的报送和广播也作出了规定。（央视新闻）",
+      "title": "国际油价暗盘持续飙升 WTI原油一度涨超8%",
+      "url": "https://36kr.com/newsflashes/4138383228265984?f=rss",
+      "summary": "国际油价暗盘持续飙升，截至10点04分，布伦特原油暗盘涨超6%，报95.62美元/桶，纽约原油暗盘涨超8%，报87.3美元/桶。",
       "source": "36氪",
       "category": "中文科技",
-      "published": "2027-01-01T11:29:42+08:00"
+      "published": "2027-01-02T11:01:06+08:00"
     },
     {
-      "title": "知情人士：唐华寅已离职理想汽车，将投身运动健康领域创业",
-      "url": "https://36kr.com/newsflashes/4136993876403976?f=rss",
-      "summary": "据媒体报道，从多方确认，原理想汽车整车电动产品负责人唐华寅确已离职。有知情人士表示，唐华寅此次创业并非具身智能方向，而是做运动健康穿戴产品，目前还在早期阶段。（界面）",
+      "title": "OpenAI承认Codex Desktop违规上传用户本地代码，关闭分析功能后仍收集Git差异数据",
+      "url": "https://36kr.com/newsflashes/4138344593188616?f=rss",
+      "summary": "当地时间1月1日，OpenAI核心产品与平台负责人、Codex早期开发负责人蒂博·索蒂奥（Thibault Sottiaux，网名Tibo）在社交平台X上回应称，团队已确认Codex Desktop存在数据收集漏洞。由于应用中负责在每轮任务结束后处理Git代码差异的程序采用了不同于其他分析功能的代码路径，遗漏了对用户隐私设置的检查，导致该应用自2026年6月起，即使用户关闭分析功能，仍会向OpenAI服务器上传本地代码变更内容。 索蒂奥表示，上传至服务器的数据未经处理，也未被使用。对于已关闭模型训练功能的用户，OpenAI确认相关数据未用于模型训练，且该设置由服务器端强制执行，不受客户端发送内…",
       "source": "36氪",
       "category": "中文科技",
-      "published": "2027-01-01T11:27:47+08:00"
+      "published": "2027-01-02T11:00:37+08:00"
     },
     {
-      "title": "上海2026全年二手房成交突破29万套，创下近5年来新高",
-      "url": "https://36kr.com/newsflashes/4136957169657345?f=rss",
-      "summary": "2026年上海楼市保持平稳。安居客上海统计显示，全年内累计网签292418套（含商业），比2025年多卖38303套，同比增长约15%，创下近5年来新高。其中，12月单月二手房成交24183套（含商业），已连续10个月突破2.3万套、连续3个月突破2.4万套。房价方面，国家统计局数据显示，自2026年2月以来，上海二手房价连续10个月环比上涨，并在同年9月首次实现同比回升、到11月同比涨幅扩大至3.3%。（第一财经）",
+      "title": "长三角铁路今日预计发送248万人次，计划增开旅客列车137列",
+      "url": "https://36kr.com/newsflashes/4138291721561601?f=rss",
+      "summary": "从中国铁路上海局集团有限公司获悉，2027年元旦假期首日（1月1日），长三角铁路发送旅客367.9万人次，整体平稳有序。2日，长三角铁路预计发送旅客248万人次，在启用高峰线运行图的基础上，精准灵活加大对重点时段和热门方向的运力投放，计划增开旅客列车137列，组织动车组列车重联283列、加挂车辆29列，全力满足旅客出行需要。（澎湃）",
       "source": "36氪",
       "category": "中文科技",
-      "published": "2027-01-01T10:50:27+08:00"
+      "published": "2027-01-02T10:43:23+08:00"
     },
     {
-      "title": "理想汽车：2026年12月交付41553辆",
-      "url": "https://36kr.com/newsflashes/4136939829110274?f=rss",
-      "summary": "36氪获悉，理想汽车公布2026年12月交付数据。2026年12月，理想汽车交付新车41553辆。截至2026年12月31日，理想汽车历史累计交付量为1949479辆。",
+      "title": "三部门联合印发《网络交易小程序平台合规经营指引》",
+      "url": "https://36kr.com/newsflashes/4138365499434757?f=rss",
+      "summary": "市场监管总局、税务总局、国家网信办联合印发《网络交易小程序平台合规经营指引》（以下简称《指引》），为小程序平台经营者的规范化发展提供了明确的制度框架和行为准则。 《指引》根据《中华人民共和国电子商务法》《中华人民共和国消费者权益保护法》《网络交易监督管理办法》《网络交易平台规则监督管理办法》等有关规定，对网络交易小程序平台经营者提出具体合规要求，指导平台建立健全管理制度，落实主体责任，维护网络交易市场秩序。 一是落实小程序平台资质信息审核责任，要求小程序平台经营者对进入平台的网络交易小程序经营者真实信息进行审核，并至少每六个月更新核验，对于未依法取得行政许可的经营活动，平台不得为其提供相应服务…",
       "source": "36氪",
       "category": "中文科技",
-      "published": "2027-01-01T10:32:48+08:00"
+      "published": "2027-01-02T10:43:04+08:00"
     },
     {
-      "title": "2026年电影总票房超341亿元",
-      "url": "https://36kr.com/newsflashes/4136926020708098?f=rss",
-      "summary": "据国家电影局今天发布数据，2026年全年电影票房为341.1亿元，城市院线观影人次为8.69亿。国产影片票房为254.16亿元，占比为74.51%。平均票价39.25元，为2021年以来最低票价。（央视新闻）",
+      "title": "中国海诚南宁公司签署日本冲绳YUGAFU糖厂EPS项目合同",
+      "url": "https://36kr.com/newsflashes/4138284051146249?f=rss",
+      "summary": "中国海诚南宁公司与日本三井物产项目解决方案株式会社签署冲绳YUGAFU糖厂EPS项目合同。该项目为日本冲绳YUGAFU糖厂新建工程，采用EPS合作模式，由南宁公司承担项目的设计、采购供货、技术服务及合同约定的其他相关工作。（21经济网）",
       "source": "36氪",
       "category": "中文科技",
-      "published": "2027-01-01T10:18:46+08:00"
+      "published": "2027-01-02T10:25:17+08:00"
     },
     {
-      "title": "小鹏集团：2026年全年累计交付新车454897台",
-      "url": "https://36kr.com/newsflashes/4136909461432073?f=rss",
-      "summary": "36氪获悉，据小鹏集团消息，2026年12月，小鹏集团共交付新车60252台，同比增长61%。连续2个月交付超6万台，连续3个月刷新单月交付纪录，连续5个月环比增长。2026年第四季度，小鹏集团交付新车170530台。全年累计交付454897台。单月、季度、全年交付量均创历史新高。",
+      "title": "2026年A股上市公司分红回购总额达2.71万亿元，连续2年超过2.7万亿元",
+      "url": "https://36kr.com/newsflashes/4138281362744834?f=rss",
+      "summary": "作为稳市的重要抓手，上市公司对投资者回报（分红、回购等）的重视程度持续提升。据Wind统计口径，A股上市公司2026年分红回购总额达到2.71万亿元，连续2年超过2.7万亿元。（人民财讯）",
       "source": "36氪",
       "category": "中文科技",
-      "published": "2027-01-01T10:01:55+08:00"
+      "published": "2027-01-02T10:03:42+08:00"
     },
     {
-      "title": "深蓝汽车 2026 年全球销量 347,583 辆，同比增长 4.34%",
-      "url": "https://www.ithome.com/1/050/729.htm",
-      "summary": "IT之家 1 月 1 日消息，深蓝汽车今天（1 日）上午公布了 2026 年 12 月及全年销量成绩单：2026 全球累计销量 347,583 辆同比增长 4.34%，同年 12 月全球销量 32,680 辆，连续四个月实现月销超 3 万辆。 根据介绍，深蓝汽车 2026 年实现了 第 100 万辆整车量产落地 ，金钟罩电池获得 2025 年度国家科学技术进步奖；深蓝 S05 车型累计销量 34 万辆，外销全球 79 个国家及地区。 IT之家从过往数据获悉，深蓝汽车 2026 年 11 月的全球销量为 30,088 辆。 此外，同年 10 月，深蓝 SL03 汽车的“小蓝灯”持证上岗；同年 1…",
+      "title": "叫上 5 个好友一起闯罪城，《GTA: VCS》民间 PC 版迎来免费联机 MOD",
+      "url": "https://www.ithome.com/1/050/890.htm",
+      "summary": "IT之家 1 月 2 日消息，《GTA：罪恶都市传奇（VCS）》迎来全新玩家自制模组 VCS Multiplayer，支持 2 至 6 名玩家在 PC 上联机通关全部剧情 ，还带回了曾经由 PSP 独占的 10 种多人模式。 该模组仅适用于 玩家自行移植的非官方 PC 版 ，首个版本也明确标注为测试版。 《GTA：罪恶都市传奇》此前全平台均不支持多人合作游玩剧情，模组作者 Cavalier 推出的免费模组 VCS Multiplayer 填补了这一空白，最多可容纳 6 人在线游玩。 IT之家附链接： https://github.com/Karimov-Akbar/vcs-multiplaye…",
       "source": "IT之家",
       "category": "中文科技",
-      "published": "2027-01-01T11:59:09+08:00"
+      "published": "2027-01-02T11:26:16+08:00"
     },
     {
-      "title": "be quiet! 钛金数字电源 Dark Power Pro 14 IO 国行上市：1600W 售 3799 元",
-      "url": "https://www.ithome.com/1/050/728.htm",
-      "summary": "IT之家 1 月 1 日消息，be quiet!（德商德静界）在 2026 年 8 月发布了旗舰电源 Dark Power Pro 14 IO。这一产品现已在国行渠道上市， 1300W 款到手价 3,399 元 、 1600W 款到手价 3,799 元 。 Dark Power Pro 14 IO 采用全数字控制架构和全桥 LLC + 同步整流电路拓扑，符合 ATX12V 3.1 规范， 获得 80 PLUS 与 Cybenetics 钛金认证 ，符合新国标一级能效标准，可通过 be quiet! IO Center 软件实现智能控制。 其选用 105℃ 耐温日系电容器， +12V 输出支持多…",
+      "title": "谷歌 Pixel 11 系列手机调价：最高涨 350 美元，仅两个版本维持原价",
+      "url": "https://www.ithome.com/1/050/889.htm",
+      "summary": "IT之家 1 月 2 日消息，据 Droid Life 于当地时间 1 月 1 日报道，谷歌上调了 Pixel 11 系列手机售价，除两个版本外，其他在售版本的价格都有显著上涨。 IT之家附本次价格调整如下： 机型与版本 现价 折合人民币约 原价 变动 Pixel 11 12GB+256GB 899 美元 6,005 元 899 美元 价格不变 Pixel 11 12GB+512GB 1,099 美元 7,341 元 1,019 美元 涨 80 美元（7.9%） Pixel 11 Pro 12GB+256GB 1,199 美元 8,009 元 1,099 美元 涨 100 美元（9.1%） P…",
       "source": "IT之家",
       "category": "中文科技",
-      "published": "2027-01-01T11:58:07+08:00"
+      "published": "2027-01-02T11:26:06+08:00"
     },
     {
-      "title": "ä¸Šå¸‚æš´æ¶¨è¶… 74%ï¼šåŽå°”è¡—æŠ¼æ³¨ç½‘ç»œå®‰å…¨æ–°é£Žå£ï¼ŒAnthropic æˆèµ„æœ¬æ–°å®",
-      "url": "https://www.ithome.com/1/050/727.htm",
-      "summary": "IT之家 1 月 1 日消息，路透社昨日（2026 年 12 月 31 日）发布博文，援引美国资产管理公司 Aptus Capital Advisors 投资组合经理兼股票业务负责人戴维 · 瓦格纳（David Wagner）观点， 称网络安全成为新风口，Claude 母公司 Anthropic 有望成为这一趋势的主要受益者。 瓦格纳指出，Anthropic 近几个月在整体承压的 AI 板块中表现相对强势，上市以来涨幅已超过 35%。他认为，当前网络攻击的威胁正来自前沿大模型，而最了解如何发起和阻止此类攻击的，恰恰是这些模型的开发者。 因此，他更看好 Anthropic 和尚未上市的 Open…",
+      "title": "Steam 喜加一：深海动作冒险游戏《Deep Drift Signal Below》转付费前免费领",
+      "url": "https://www.ithome.com/1/050/888.htm",
+      "summary": "IT之家 1 月 2 日消息，独立游戏开发团队 Reed Games 宣布旗下 2D 像素风格深海动作冒险游戏《Deep Drift Signal Below》将于 2027 年 1 月 15 日由免费游戏转为付费游戏，定价为 2.99 美元 （IT之家注：现汇率约合 20 元人民币） 。 开发团队表示，调整收费模式是为了获得更多资金，用于提升游戏品质、扩充后续内容以及维持持续开发和运营。此前已将游戏添加至 Steam 库并领取免费授权的玩家不受此次调整影响，仍可永久保留游戏，无需额外购买。IT之家附游戏商品页（ https://store.steampowered.com/app/47778…",
       "source": "IT之家",
       "category": "中文科技",
-      "published": "2027-01-01T11:48:51+08:00"
+      "published": "2027-01-02T11:21:08+08:00"
     },
     {
-      "title": "大众安徽 2026 年 12 月全球交付 7002 辆，国内销量 3513 辆同比增长 74.4%",
-      "url": "https://www.ithome.com/1/050/726.htm",
-      "summary": "IT之家 1 月 1 日消息，大众安徽今日官宣， 2026 年 12 月全球交付 7,002 辆 。 大众安徽 2026 年 12 月 国内销量 3,513 辆年内最高 ，同比增长 74.4%，环比增长 33%；出口销量 3,489 辆。 据IT之家 2026 广州车展报道，大众安徽 CEO 刘展术曾透露， 2027 年 1 月与众 06、07 四驱高性能版将上市 ，售后网络将从 2026 年的 180 家扩充至 2027 年的 300 家。此外，与众 09 将推出特殊版型和颜色，并对软件做较大升级。 相关阅读： 《 2026 年全年及 12 月汽车销量 / 交付汇总 》 2026 年 12…",
+      "title": "文石 Leaf5+ 电纸书新增“暮山紫”配色发售：Carta 1300 黑白墨水屏面板，1899 元",
+      "url": "https://www.ithome.com/1/050/887.htm",
+      "summary": "IT之家 1 月 2 日消息，文石 Leaf5+ 墨水屏电纸书新增的“暮山紫”配色目前已在京东发售，零售价 1899 元。 京东 BOOX 文石 Leaf5+ 电子书暮山紫配色 1899 元 直达链接 Leaf5+ 整体厚度 4mm，重量 192g，正面配备一块 7 英寸 300 PPI Carta 1300 黑白墨水屏面板（支持手写笔），外覆蚀刻钢化玻璃，配有实体翻页按钮。同时其采用了全新云光屏导光板，号称均匀性达 90%。色温范围覆盖 3000K-5500K。 其他方面，该机搭载“高通八核处理器”，匹配 4GB LPDDR4X RAM 和 64GB 存储空间，搭载 2000mAh 电池。…",
       "source": "IT之家",
       "category": "中文科技",
-      "published": "2027-01-01T11:45:45+08:00"
+      "published": "2027-01-02T11:18:39+08:00"
     },
     {
-      "title": "美国《超音速航空现代化法案》正式生效，离解禁陆上超音速民航飞行再近一步",
-      "url": "https://www.ithome.com/1/050/402.htm",
-      "summary": "IT之家 1 月 1 日消息，美国总统唐纳德 · 特朗普当地时间 2026 年 12 月 30 日签署了此前已在参众两院通过的《超音速航空现代化法案》。这使得其于 2025 年 6 月发布的行政命令正式成为具备效力的法律。 根据这一法案， 美国联邦航空管理局 (FAA) 需在 2 年内完成基于噪声影响的民航超音速飞行认证标准 ，取代自 1973 年以来一直使用的“一刀切”禁令。这一沿用 53 年的规定禁止民用飞机在未获得特殊授权的情况下在美国陆地上空以超过 1 马赫的速度飞行。 ▲ Boom Supersonic 的 Overture，最可能商业化新一代超音速客机之一 参考美国联邦航空管理局今…",
+      "title": "已去世实况主大头照被 Twitch 改造为抽卡表情包引发争议，官方道歉下架",
+      "url": "https://www.ithome.com/1/050/885.htm",
+      "summary": "IT之家 1 月 2 日消息，经常观看 Twitch 直播的用户大多对「LUL」这一表情并不陌生。该表情以一张闭眼大笑的人脸为主体，源自已故游戏评论类 YouTube 博主 TotalBiscuit（本名 John Bain）。他于 2018 年因癌症去世。 ▲ 「LUL」表情 近日，Twitch 却将他的面部形象改造成一系列恶搞表情，并将其放入虚拟宝箱，供观众随机抽取。此举引发其遗孀 Genna Bain 强烈不满。Twitch 于当地时间 12 月 31 日凌晨公开道歉，并宣布撤下相关表情。 IT之家获悉，此次争议源于 Twitch 于 12 月 9 日推出的「传奇表情」活动。该活动以 K…",
       "source": "IT之家",
       "category": "中文科技",
-      "published": "2027-01-01T11:41:25+08:00"
+      "published": "2027-01-02T10:49:31+08:00"
     },
     {
-      "title": "为汽车安全划红线，车门把手、辅助驾驶国标今起实施",
-      "url": "https://www.ithome.com/1/050/725.htm",
-      "summary": "IT之家 1 月 1 日消息，据新华社报道，2027 年 1 月 1 日起，《汽车车门把手安全技术要求》和《智能网联汽车组合驾驶辅助系统安全要求》两项强制性国家标准正式实施，分别从 车门把手、组合驾驶辅助 两方面给汽车安全划下硬杠杠。 近年来，随着汽车电动化、智能化快速发展，“杠杆式”“电控弹出式”等隐藏式车门把手被广泛应用，但也出现了碰撞断电后打不开车门、把手不好抓、识别性差等风险隐患。 中汽中心首席专家孙振东介绍，《汽车车门把手安全技术要求》正是针对此类问题出台的强制性国家标准。标准明确，车辆侧门内外把手都要有机械释放能力， 就算出现车辆断电、动力电池热扩散等极端情况，也能靠机械方式开门逃…",
+      "title": "小程序购物“维权难”？三部门印发合规经营指引，要求平台设置便捷投诉渠道",
+      "url": "https://www.ithome.com/1/050/884.htm",
+      "summary": "IT之家 1 月 2 日消息，今天（2 日）上午，据央视新闻报道，市场监管总局、税务总局、国家网信办联合印发 《网络交易小程序平台合规经营指引》 （以下简称《指引》）， 为小程序平台经营者的规范化发展提供了明确的制度框架和行为准则。 《指引》根据《中华人民共和国电子商务法》《中华人民共和国消费者权益保护法》《网络交易监督管理办法》《网络交易平台规则监督管理办法》等有关规定，对网络交易小程序平台经营者提出具体合规要求，指导平台建立健全管理制度，落实主体责任，维护网络交易市场秩序。 一是落实小程序平台资质信息审核责任，要求小程序平台经营者 对进入平台的网络交易小程序经营者真实信息进行审核 ，并 至…",
       "source": "IT之家",
       "category": "中文科技",
-      "published": "2027-01-01T11:38:16+08:00"
+      "published": "2027-01-02T10:48:25+08:00"
     },
     {
-      "title": "比亚迪电子执行董事江向荣被刑事拘留",
-      "url": "https://www.ithome.com/1/050/724.htm",
-      "summary": "IT之家 1 月 1 日消息，比亚迪电子 2026 年 12 月 31 日晚发布公告， 公司执行董事江向荣已被公安机关刑事拘留 ，有关部门正在进行调查。 比亚迪电子董事会于 2026 年 12 月 30 日获悉此事，并于次日决定暂停江向荣作为执行董事及相关董事委员会成员的所有行政及执行职务与权力，即时生效，直至另行通知。 比亚迪电子表示，根据目前掌握的资料，该事项不涉及公司或其任何附属公司，亦与集团运营、业务活动或财务事务无关。 IT之家附公告全文如下：",
+      "title": "上汽集团 2026 全年销售整车 451.3 万辆，新能源车、海外销量均创历史纪录",
+      "url": "https://www.ithome.com/1/050/883.htm",
+      "summary": "IT之家 1 月 2 日消息，上汽集团今日宣布，2026 年 12 月，上汽集团销售整车 49.6 万辆，同比增长近 25%，单月销量重回榜首。 上汽集团称 2026 全年销售整车 451.3 万辆 ，同比实现正增长（IT之家注： 2025 年为 450.7 万 ，以此计算同比增长 0.13%），自主品牌销量占比超过七成， 新能源车销量、海外销量双双创下历史最高纪录 。 自主品牌 2026 年，上汽自主品牌销售 335.7 万辆，同比增长近 15%，占集团总销量比重近 75%，较去年同期提升 9.4 个百分点。 其中，1-12 月上汽乘用车累计销售 123.9 万辆，同比增长四成，MG 品牌国…",
       "source": "IT之家",
       "category": "中文科技",
-      "published": "2027-01-01T11:32:02+08:00"
+      "published": "2027-01-02T10:46:41+08:00"
     },
     {
-      "title": "盖世小鸡公布 Project Tarantula 2 概念项目：模块化手柄，预计 2028 年落地",
-      "url": "https://www.ithome.com/1/050/722.htm",
-      "summary": "IT之家 1 月 1 日消息，盖世小鸡 (GameSir) 官方昨日公布了将在 CES 2027 首次正式展出的模块化手柄控制器概念项目 Project Tarantula 2。 这一产品预计要到 2028 年方能正式落地 。 Project Tarantula 2 整体采用白-黑-银 3 色基调。其左侧的 D-Pad 与摇杆支持对调位置 ，实现对称或非对称布局；右侧的 ABXY 采用光学微动搭配 彩色矩阵屏显键帽 ，支持用户自定义图标，同时右摇杆模块也可转换为 2 个额外按键。 IT之家了解到，Project Tarantula 2 还 支持更换握把马达 ，可选配 TITAN Haptics…",
+      "title": "继任天堂后，索尼集团旗下 5 家公司向美国政府提起诉讼，要求返还关税",
+      "url": "https://www.ithome.com/1/050/882.htm",
+      "summary": "IT之家 1 月 2 日消息，据外媒 kotaku 报道，索尼集团旗下包括索尼互动娱乐（SIE）在内的 5 家公司，于当地时间 2026 年 12 月 28 日向美国政府提起诉讼，要求尽快全额退还此前缴纳的关税，并支付相应利息。 IT之家获悉，这起诉讼源于美国 2025 年 4 月公布的对等关税政策。当时，美国政府对来自各国的进口商品征收 10% 的基础关税，并根据美国贸易逆差等因素，对部分国家地区进一步提高税率。 不过，美国联邦最高法院于 2026 年 2 月裁定政府《国际紧急经济权力法》（IEEPA）实施的相关关税措施已超越总统权限，随后美国政府开始处理已征收税款的退款事宜。截至 2026…",
       "source": "IT之家",
       "category": "中文科技",
-      "published": "2027-01-01T11:30:19+08:00"
+      "published": "2027-01-02T10:36:41+08:00"
     },
     {
-      "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
-      "url": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "· 飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问 · 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地 · 英伟达公布 CES 2027 日程，将与 SpaceX 探讨在轨计算",
-      "source": "爱范儿",
-      "category": "中文科技",
-      "published": "2027-01-01T08:35:20+08:00"
-    },
-    {
-      "title": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
-      "url": "https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "依旧力大飞砖",
-      "source": "爱范儿",
-      "category": "中文科技",
-      "published": "2027-01-01T07:50:41+08:00"
-    },
-    {
-      "title": "实测微信云备份：128GB iPhone 有救了？ | 附微信瘦身指南",
-      "url": "https://www.ifanr.com/1705951?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "云备份，来得有点晚",
-      "source": "爱范儿",
-      "category": "中文科技",
-      "published": "2027-01-01T07:00:30+08:00"
-    },
-    {
-      "title": "AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里",
-      "url": "https://www.ifanr.com/1706048?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "逃离数字，买回「麻烦」",
-      "source": "爱范儿",
-      "category": "中文科技",
-      "published": "2026-12-31T19:20:30+08:00"
-    },
-    {
-      "title": "荷兰拒绝 AI 眼镜",
-      "url": "https://www.ifanr.com/1706014?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "一副好的智能眼镜，该让戴着它的人感到自在，也该让坐在他对面的人感到自在",
-      "source": "爱范儿",
-      "category": "中文科技",
-      "published": "2026-12-31T19:10:08+08:00"
-    },
-    {
-      "title": "实测 Codex 应用预览：不用 Mac，我在 iPhone Duo 上复刻了 iPod",
-      "url": "https://www.ifanr.com/1705974?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "用 iPhone，给 iPhone 写 App",
-      "source": "爱范儿",
-      "category": "中文科技",
-      "published": "2026-12-31T19:05:04+08:00"
-    },
-    {
-      "title": "天价「泡水事故车」！舒马赫亲选的 32 岁绝版布加迪即将上拍，估价超 5000 万",
-      "url": "https://www.ifanr.com/1705841?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "独一无二的车王，和他独一无二的车。",
-      "source": "爱范儿",
-      "category": "中文科技",
-      "published": "2026-12-31T16:41:45+08:00"
-    },
-    {
-      "title": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画",
-      "url": "https://www.ifanr.com/1705670?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "MAGI-2.5 拍戏，Agent 导演，2027 我们负责睡大觉",
-      "source": "爱范儿",
-      "category": "中文科技",
-      "published": "2026-12-31T14:27:24+08:00"
-    },
-    {
-      "title": "新玩意 258｜少数派的编辑们最近买了啥？",
-      "url": "https://sspai.com/post/122084",
-      "summary": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...",
+      "title": "本周看什么 | 最近值得一看的 9 部作品",
+      "url": "https://sspai.com/post/122079",
+      "summary": "☕️TL;DR近期佳作推荐：[电影]罗摩衍那：传奇崛起、[电影]戴高乐之战：我写下你的名字、[电影]沙丘3、[英剧]少年阿莫的秘密日记、[英剧]万物生灵2026圣诞特别集、[动画]魂环、[纪录片]守护 ...",
       "source": "少数派",
       "category": "中文科技",
-      "published": "2026-12-31T18:29:45+08:00"
+      "published": "2027-01-01T17:00:00+08:00"
     },
     {
-      "title": "告别 2026，用这些数据回顾这一年",
-      "url": "https://sspai.com/post/121840",
-      "summary": "一起来看看你在这些数字载体上留下的痕迹吧。",
-      "source": "少数派",
-      "category": "中文科技",
-      "published": "2026-12-31T15:58:46+08:00"
-    },
-    {
-      "title": "4chan 全站限制色情内容",
-      "url": "https://www.solidot.org/story?sid=86312",
-      "summary": "美国匿名图像讨论版 4chan 修改了其 Global Rule 5 规则，全站限制色情内容。新规则禁止用户在任何板块发布以下图片或视频：其中包含可识别身份的真人，且该人物处于裸体状态或正在进行性行为，且内容具有露骨的色情性质。这项规则同样适用于通过计算机生成的、能识别出具体人物身份的内容（如 Deepfake）。很多人认为这代表着一个时代的结束。",
+      "title": "2026 年可能是程序员停止手写代码的第一年",
+      "url": "https://www.solidot.org/story?sid=86317",
+      "summary": "InfoWorld 本周刊登了一篇评论，将 2026 年形容是程序员停止手写代码的第一年，是《敏捷宣言（Agile Manifesto）》发布以来软件开发史上最具深远意义的一年。2026 年 1 月，前沿大模型在编程方面已相当出色，程序员只需要下达指令和监控输出结果。二月初，随着 Claude Opus 4.6 和 GPT-5.3-Codex 的发布，开发者只需要输入需求规格就能让智能体完成后续工作，智能体还能为其它智能体写提示词，根据规格写代码，进行测试以确保代码运行正常，能在几小时甚至几分钟内发现并修复 Bug，还能处理版本控制，管理持续集成/持续部署管线。写代码成为了最轻松的工作。软件项…",
       "source": "Solidot",
       "category": "开发与开源",
-      "published": "2026-12-31T23:10:56+08:00"
+      "published": "2027-01-01T23:07:41+08:00"
     },
     {
-      "title": "职业经理人担任 CEO 的企业更可能降低薪水",
-      "url": "https://www.solidot.org/story?sid=86311",
-      "summary": "马里兰大学研究人员分析美国和丹麦的数据后发现，相比非商科背景，有商科学位的 CEO 更可能降低工资水平和劳动收入份额。在美国，在聘请商科背景管理者五年内，工资水平下降 6%，劳动收入份额下降 5 个百分点；在丹麦，两项指标分别下降了 3% 和 3 个百分点。聘请商科背景管理者的企业，其发展趋势并无特殊之处，且在任命后并未实现更高的产出、投资或就业增长。研究人员证实上述影响具有因果关系，商科背景管理者上任后，企业改变了租金分享（rent-sharing）实践，原因是商科背景管理者将股东价值置于优先地位。",
+      "title": "英国对未成年人的终身禁烟令正式生效",
+      "url": "https://www.solidot.org/story?sid=86316",
+      "summary": "英国禁止向任何在 2009 年 1 月 1 日及之后出生的人出售香烟的法律正式生效。从 2027 年 1 月 1 日起，年满 18 岁的年轻人将永远无法合法购买香烟或烟草制品，这是英国政府打造无烟一代计划的一部分。英国政府表示，禁令将保护后代，到本世纪末，有望预防数十万例中风、肺癌以及与吸烟相关的死亡病例，同时还能减轻医疗服务体系的压力。支持者称这是一项具有里程碑意义的法律，而反对者则认为它不自由。该禁令不适用于电子烟。",
       "source": "Solidot",
       "category": "开发与开源",
-      "published": "2026-12-31T23:02:51+08:00"
+      "published": "2027-01-01T22:37:44+08:00"
     },
     {
-      "title": "Firefox 通过欧盟的浏览器选择法律获得 800 万新用户",
-      "url": "https://www.solidot.org/story?sid=86310",
-      "summary": "Mozilla CEO Anthony Enzor-DeMeo 透露，受益于欧盟的监管法律 Digital Markets Act（DMA），它获得了逾 800 万新用户。DMA 要求苹果和 Google 从 2024 年起向欧盟用户展示浏览器选择屏，允许用户选择非平台默认的浏览器。在此之前，iPhone 默认使用 Safari，而 Android 手机默认使用 Chrome。Mozilla 的统计显示，截至今年 5 月，浏览器选择屏为它带来了逾 600 万新用户。Mozilla 表示用户的留存率都很高。Firefox 的市场规模仍然较小，月活用户数为 2.05 亿，欧洲的市场份额约 5%，美…",
+      "title": "美国 River AI 公司发布 2.66 万亿参数的开放权重基础模型",
+      "url": "https://www.solidot.org/story?sid=86315",
+      "summary": "美国 River AI 公司发布了 2.66 万亿参数的开放权重基础模型 River-1-Base。此前 2 万亿参数以上规模的开放权重模型主要来自中国 AI 公司，包括 Kimi-K3.1-Pro、Kimi-K3、Qwen3.8-2.4T-A95B，以及 MiniMax M4（权重尚未发布，计划是三天之后）。River AI 称，River-1-Base 的激活参数为 528 亿，上下文窗口 1M-token。该项目旨在实现两大目标：在美国本土打造全球最优秀的开放权重模型；构建能与前沿闭源模型相媲美的开放权重模型。",
       "source": "Solidot",
       "category": "开发与开源",
-      "published": "2026-12-31T22:45:37+08:00"
+      "published": "2027-01-01T22:27:20+08:00"
     },
     {
-      "title": "卫星图像展示厄尔尼诺的全球影响",
-      "url": "https://www.solidot.org/story?sid=86308",
-      "summary": "正在发生的厄尔尼诺现象被认为是有记录以来最强的，其影响在卫星图像中也清晰可见。在厄尔尼诺现象期间，温暖的海水会在东太平洋聚集。这会导致世界一部分地区干旱加剧，另一部分地区降雨量增加，同时也推高了全球气温。在气候变化的影响叠加下，厄尔尼诺现象可能会使 2027 年成为有记录以来最热的一年。NASA 卫星的监视显示，中太平洋地区的叶绿素含量急剧下降，反映了过去一年浮游植物数量的减少。厄尔尼诺会削弱信风，而信风会将深海中较冷且富含营养的海水带至表层。营养物质的流失会抑制浮游植物的生长，进而对整个食物链产生连锁反应。",
+      "title": "新疆 MERS 一患者家属抗体呈阳性",
+      "url": "https://www.solidot.org/story?sid=86314",
+      "summary": "WHO 更新了报告，新疆 MERS 一确诊患者家属的抗体呈阳性，但无症状，也无动物接触史或外出旅行史。去年底，中国向 WHO 通报乌鲁木齐确诊三例 MERS 病例，三人都有基础病，其中一人已死亡。三名确诊病例在症状出现前 14 天内均无国际旅行史，也未离开过乌鲁木齐市，未接触过骆驼或相关产品。WHO 称，病例一为男性，年龄在 50-59 岁之间，2026 年 11 月 12 日出现症状，11 月 21 日入住医院，11 月 30 日检出 MERS-CoV 病毒，该患者已康复。该病例共确定了 188 名接触者，其中一名同住的成年亲属抗体呈阳性，但无症状。",
       "source": "Solidot",
       "category": "开发与开源",
-      "published": "2026-12-31T21:20:17+08:00"
+      "published": "2027-01-01T22:17:46+08:00"
     },
     {
-      "title": "朗兰兹纲领可能已部分解决",
-      "url": "https://www.solidot.org/story?sid=86305",
-      "summary": "一位匿名用户向 GitHub 上传了一份 AI 完成的证明，声称解决了朗兰兹纲领的大部分问题。根据其语言风格，这位匿名者被怀疑就是在 Anthropic 公司工作的数学家 Levent Alpoge。朗兰兹纲领最早由罗伯特·朗兰兹于 1966 年 12 月 25 日构想，被广泛视为现代数学研究中最大的单项项目，被称为数学的大统一理论，它是数学中一系列影响深远的构想，联系数论、代数几何与约化群表示理论。MIT 数学家 Andrew Sutherland 对证明手稿的验证目前尚未发现错误。",
+      "title": "Lemmy 网友利用社会工程从机器人账号盗取了价值 960 美元的加密货币",
+      "url": "https://www.solidot.org/story?sid=86313",
+      "summary": "Lemmy 是一个类似 Reddit 的社交新闻网站，是基于联邦宇宙协议 ActivityPub 的去中心化平台。和无数社交平台一样，Lemmy 上面也有机器人账号。机器人账号通常会在发现之后很快封禁。但一位 Lemmy 网友决定在封禁前和机器人聊聊。今天的机器人账号通常由 AI 智能体控制，因此它们能与人类互动，当然也能被人类欺骗。利用原本用于对付人类的社会工程技术，这位网友成功套取了机器人的 API 密钥，利用密钥登录了控制面板，发现界面语言是俄语，整个运作看起来相当复杂，一群 AI 智能体在通过各种项目赚钱，而 Lemmy 上的机器人账号旨在推广这些项目。这位网友发现面板的账号有价值 9…",
       "source": "Solidot",
       "category": "开发与开源",
-      "published": "2026-12-31T18:16:43+08:00"
+      "published": "2027-01-01T21:41:58+08:00"
     },
     {
-      "title": "NSA 证实 ECC、DSA 和 Diffie-Hellman 加密技术存在弱点",
-      "url": "https://www.solidot.org/story?sid=86304",
-      "summary": "美国国家情报总监办公室（ODNI）、国家网络总监办公室（ONCD）、国家安全局（NSA）、网络安全与基础设施安全局（CISA）以及国家标准与技术研究院（NIST）五个美国联邦机构发表联合声明，称 AI 实验室分享了对现有公钥加密体系构成风险的新发现，呼吁加快过渡到后量子加密技术。声明列出了存在弱点需要加快更换的加密技术名单，其中包括：DSA（Digital Signature Algorithm），已弃用的 Diffie-Hellman（DH）参数组（如 IKE 第 22、23 和 24 组），除 P-384 或 P-521 之外的 ECC 密码学如 EC DH P-256、EC DSA P-…",
-      "source": "Solidot",
-      "category": "开发与开源",
-      "published": "2026-12-31T16:18:49+08:00"
-    },
-    {
-      "title": "SpaceX 利用 Anthropic 蒸馏训练 Grok",
-      "url": "https://www.solidot.org/story?sid=86303",
-      "summary": "SpaceX 的现任和前任员工透露，该公司工程师在日常工作和编写代码时严重依赖 Anthropic 的 Claude 及其它 AI 工具。其中两人表示，SpaceX 的工程师还曾秘密利用 Anthropic 的模型训练其 Grok 聊天机器人。使用一个 AI 模型的回答训练另一个模型的被称为“蒸馏”，这已成为科技行业普遍的做法。Anthropic 的服务条款禁止这种行为。当 Anthropic 的高层得知 SpaceX 工程师的行为程度时，他们向 SpaceX 的领导层提出了投诉。随后 SpaceX 切断了其员工的访问权限，特斯拉员工也随之失去了访问权限。SpaceX 还叫停了涉及数百名员工利…",
-      "source": "Solidot",
-      "category": "开发与开源",
-      "published": "2026-12-31T15:14:19+08:00"
-    },
-    {
-      "title": "新浏览器 Ladybird 释出首个 Windows 版本",
-      "url": "https://www.solidot.org/story?sid=86302",
-      "summary": "在发布 macOS 和 Linux 的 Alpha 版本之后，新浏览器 Ladybird 释出首个 Windows 版本。Ladybird 的引擎完全从零开始编写，不使用 Blink、WebKit、Gecko 或其它浏览器引擎的任何代码，常用功能如图像/音频/视频格式、加密、图形等使用第三方库实现。Windows 版本采用与 macOS 和 Linux 版本相同的引擎，使用 Direct3D 页面渲染，GPU 视频解码，在沙盒环境运行网页内容。它还集成了拼写检查、媒体控制等 Windows 系统服务。该版本只支持 x64 PC。",
-      "source": "Solidot",
-      "category": "开发与开源",
-      "published": "2026-12-31T14:30:42+08:00"
-    },
-    {
-      "title": "Tell HN: Today I have some hope about programming",
-      "url": "https://news.ycombinator.com/item?id=51142125",
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
       "summary": "",
       "source": "Hacker News",
       "category": "开发与开源",
-      "published": "2027-01-01T10:45:08+08:00"
+      "published": "2027-01-02T10:42:33+08:00"
     },
     {
-      "title": "Prime Curious 2027",
-      "url": "https://t5k.org/curios/page.php?number_id=6053386",
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
       "summary": "",
       "source": "Hacker News",
       "category": "开发与开源",
-      "published": "2027-01-01T10:06:55+08:00"
+      "published": "2027-01-02T09:59:26+08:00"
     },
     {
-      "title": "The Rest Is Noise",
-      "url": "https://blog.coredump.cx/p/the-rest-is-noise",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
       "summary": "",
       "source": "Hacker News",
       "category": "开发与开源",
-      "published": "2027-01-01T09:23:40+08:00"
+      "published": "2027-01-02T09:14:47+08:00"
     },
     {
-      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
-      "url": "https://opengamemaster.com/",
+      "title": "OpenAudible has been discontinued",
+      "url": "https://openaudible.org/",
       "summary": "",
       "source": "Hacker News",
       "category": "开发与开源",
-      "published": "2027-01-01T09:22:38+08:00"
+      "published": "2027-01-02T08:52:42+08:00"
     },
     {
-      "title": "Keeping SSH keys off my laptop",
-      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "title": "Is there anything left in the dream of cold fusion?",
+      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
       "summary": "",
       "source": "Hacker News",
       "category": "开发与开源",
-      "published": "2027-01-01T09:13:03+08:00"
+      "published": "2027-01-02T06:25:11+08:00"
     },
     {
-      "title": "Wriston, Havelock, and the Return of Orality",
-      "url": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of",
+      "title": "Weirdstuff Warehouse Reopens",
+      "url": "https://weirdstuff.com/",
       "summary": "",
       "source": "Hacker News",
       "category": "开发与开源",
-      "published": "2027-01-01T08:47:08+08:00"
+      "published": "2027-01-02T06:17:40+08:00"
     },
     {
-      "title": "The $25B Eigenvector (2006) [pdf]",
-      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "url": "https://www.heliosinc.ai/engineer",
       "summary": "",
       "source": "Hacker News",
       "category": "开发与开源",
-      "published": "2027-01-01T08:33:49+08:00"
+      "published": "2027-01-02T05:00:50+08:00"
     },
     {
-      "title": "What do people do all day?",
-      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
       "summary": "",
       "source": "Hacker News",
       "category": "开发与开源",
-      "published": "2027-01-01T07:45:18+08:00"
+      "published": "2027-01-02T04:54:03+08:00"
     },
     {
-      "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
-      "url": "https://spectrum.ieee.org/computer-science-board-game",
-      "summary": "Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared . The family PC would allow only one person to play at a time, though, so Pincus made an offhand wish. ALLAN PINCUS EMPLOYER: Bank of America in Hopewell, N.J. JOB TITLE: Vice president of global technology MEMBER GRA…",
+      "title": "The Trillion-Dollar Dead Heat in R&D Spending",
+      "url": "https://spectrum.ieee.org/rd-spending",
+      "summary": "The two largest economies in the world are those of the United States and China, whose economy overtook Japan’s around 2010. Not surprisingly, the U.S. and China are the two largest spenders on research and development. In fact, the two spent almost the exact same amount on R&D in 2024, if you corre…",
       "source": "IEEE Spectrum",
       "category": "前沿研究",
-      "published": "2027-01-01T03:00:02+08:00"
+      "published": "2027-01-01T22:00:02+08:00"
     },
     {
-      "title": "Here’s to a Year of Innovating Interestingly",
-      "url": "https://spectrum.ieee.org/weird-times-in-tech",
-      "summary": "I’ve been seeing a lot of live comedy lately. By “a lot,” I mean three shows in the last two months, which is more than the sum total in my life up to now. Why comedy? Because these are weird, often troubling times, and I’m choosing to laugh instead of cry, or collapse, or binge-watch whatever. At l…",
-      "source": "IEEE Spectrum",
-      "category": "前沿研究",
-      "published": "2026-12-31T22:00:03+08:00"
-    },
-    {
-      "title": "How Copenhagen charts a path forward for clean shipping",
-      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
-      "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the…",
+      "title": "Until breathing feels good",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit. Cu’s lost track&#823…",
       "source": "MIT Technology Review",
       "category": "前沿研究",
-      "published": "2026-12-31T18:00:00+08:00"
+      "published": "2027-01-01T18:00:00+08:00"
     },
     {
-      "title": "What made California storms bad enough to postpone the Rose Parade",
-      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
-      "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postp…",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of…",
       "source": "The Verge",
       "category": "全球产业",
-      "published": "2027-01-01T03:24:54+08:00"
+      "published": "2027-01-02T05:08:31+08:00"
     },
     {
-      "title": "2026: a year in art on The Verge",
-      "url": "https://www.theverge.com/tech/1063368/art-2026-best",
-      "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjo…",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 [&#…",
       "source": "The Verge",
       "category": "全球产业",
-      "published": "2026-12-31T21:00:00+08:00"
+      "published": "2027-01-02T02:03:32+08:00"
     },
     {
-      "title": "2026’s biggest power play",
-      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans…",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and B…",
       "source": "The Verge",
       "category": "全球产业",
-      "published": "2026-12-31T20:00:00+08:00"
+      "published": "2027-01-02T00:56:47+08:00"
     },
     {
-      "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
-      "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
-      "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of spent rubber like it'…",
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is…",
       "source": "The Verge",
       "category": "全球产业",
-      "published": "2026-12-31T20:00:00+08:00"
+      "published": "2027-01-01T22:00:00+08:00"
     },
     {
-      "title": "The government squeezes in one more startup stake before 2027",
-      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
-      "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model comp…",
+      "source": "The Verge",
+      "category": "全球产业",
+      "published": "2027-01-01T21:00:00+08:00"
+    },
+    {
+      "title": "What to expect at CES 2027",
+      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (m…",
+      "source": "The Verge",
+      "category": "全球产业",
+      "published": "2027-01-01T21:00:00+08:00"
+    },
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
       "source": "TechCrunch",
       "category": "全球产业",
-      "published": "2027-01-01T08:27:13+08:00"
+      "published": "2027-01-02T02:00:00+08:00"
     },
     {
-      "title": "AI is coming up with math that even experts find strange",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
       "source": "TechCrunch",
       "category": "全球产业",
-      "published": "2027-01-01T03:27:58+08:00"
+      "published": "2027-01-02T01:00:00+08:00"
     },
     {
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-      "source": "TechCrunch",
-      "category": "全球产业",
-      "published": "2027-01-01T02:30:00+08:00"
-    },
-    {
-      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
-      "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
-      "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
-      "source": "TechCrunch",
-      "category": "全球产业",
-      "published": "2027-01-01T02:13:23+08:00"
-    },
-    {
-      "title": "The next wave of fusion power startups promises to do it cheaper and faster",
-      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
-      "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
-      "source": "TechCrunch",
-      "category": "全球产业",
-      "published": "2027-01-01T00:10:00+08:00"
-    },
-    {
-      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
-      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
-      "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
-      "source": "TechCrunch",
-      "category": "全球产业",
-      "published": "2027-01-01T00:00:00+08:00"
-    },
-    {
-      "title": "6 App Settings I Changed for a Better New Year",
-      "url": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/",
-      "summary": "You don’t have to ditch your phone to fix your relationship with it. Start by resetting your feeds and muting the noise.",
+      "title": "Hyte Y50 Review: A PC Case With Endless Aura",
+      "url": "https://www.wired.com/review/hyte-y50/",
+      "summary": "Hyte brings its iconic fishbowl design under $100 with many of the top features in tow.",
       "source": "Wired",
       "category": "全球产业",
-      "published": "2026-12-31T20:00:00+08:00"
+      "published": "2027-01-01T20:00:00+08:00"
     },
     {
-      "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
-      "url": "https://www.wired.com/review/razer-basilisk-v4-pro/",
-      "summary": "Ultra-light mice are great for gaming, but a more well-rounded mouse like the Razer Basilisk V4 Pro is as good for work as it is for play.",
+      "title": "Best Humidifier for Home, Travel & More (2026)",
+      "url": "https://www.wired.com/story/best-humidifiers/",
+      "summary": "From a quiet-looking bedroom pick to a warm-mist model for cold nights, these are the humidifiers I’d use again.",
       "source": "Wired",
       "category": "全球产业",
-      "published": "2026-12-31T19:30:00+08:00"
+      "published": "2027-01-01T19:34:00+08:00"
     },
     {
-      "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
-      "url": "https://www.wired.com/story/best-air-purifiers/",
-      "summary": "Protect your home against allergens and more with the best air purifiers, tested firsthand.",
+      "title": "Best Portable Blenders of 2027: Ninja, Nutribullet",
+      "url": "https://www.wired.com/story/best-portable-blenders-2027/",
+      "summary": "We tested eight cordless blenders on protein shakes, frozen fruit, and picnic margaritas. Only one turned ice cubes into fluffy snow without a running start.",
       "source": "Wired",
       "category": "全球产业",
-      "published": "2026-12-31T19:30:00+08:00"
+      "published": "2027-01-01T19:09:00+08:00"
     },
     {
-      "title": "Sennheiser Momentum True Wireless 5 Review: Fit and Finish",
-      "url": "https://www.wired.com/review/sennheiser-momentum-true-wireless-5/",
-      "summary": "The Sennheiser Momentum True Wireless 5 have mature sound, useful features, and replaceable batteries. If only they stayed in my ears.",
+      "title": "The 17 Best EVs Coming in 2027",
+      "url": "https://www.wired.com/story/best-evs-coming-in-2027/",
+      "summary": "With a slew of new electrics from Ford, Mercedes, BMW, Slate, BYD, and Xiaomi—among others—arriving this year, EV fans are spoiled for choice. Here are the incoming rides we’re most excited about.",
       "source": "Wired",
       "category": "全球产业",
-      "published": "2026-12-31T19:15:00+08:00"
+      "published": "2027-01-01T18:30:00+08:00"
     },
     {
-      "title": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
-      "url": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
-      "summary": "Want to short a stock while avoiding brokerages? “Perpetual futures” let you do so on prediction markets. Seems fine.",
+      "title": "How to Start (and Keep) a Healthy Habit (2027)",
+      "url": "https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/",
+      "summary": "Whether you want to run a marathon or learn to play the guitar, here’s how to set yourself up for success.",
       "source": "Wired",
       "category": "全球产业",
-      "published": "2026-12-31T19:00:00+08:00"
+      "published": "2027-01-01T18:00:00+08:00"
     },
     {
-      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
-      "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
-      "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+      "title": "50% Off DoorDash Promo Code | January 2027",
+      "url": "https://www.wired.com/story/doordash-promo-code/",
+      "summary": "Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.",
       "source": "Wired",
       "category": "全球产业",
-      "published": "2026-12-31T19:00:00+08:00"
+      "published": "2027-01-01T14:00:00+08:00"
     },
     {
-      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
-      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
-      "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+      "title": "Top Home Depot Promo Codes: 30% Off in January 2027",
+      "url": "https://www.wired.com/story/home-depot-promo-code/",
+      "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January.",
       "source": "Wired",
       "category": "全球产业",
-      "published": "2026-12-31T18:30:00+08:00"
+      "published": "2027-01-01T14:00:00+08:00"
     },
     {
-      "title": "10 Best Travel Cameras (2026), Tested and Reviewed",
-      "url": "https://www.wired.com/gallery/best-travel-cameras/",
-      "summary": "We’ve found the best travel cameras—from point-and-shoot to full-frame—to help you bring home the perfect vacation photos.",
+      "title": "Peacock Promo Codes: 40% Off January 2027",
+      "url": "https://www.wired.com/story/peacock-promo-code/",
+      "summary": "Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.",
       "source": "Wired",
       "category": "全球产业",
-      "published": "2026-12-31T18:15:00+08:00"
+      "published": "2027-01-01T14:00:00+08:00"
     },
     {
-      "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
-      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
-      "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
       "source": "Ars Technica",
       "category": "全球产业",
-      "published": "2026-12-31T21:00:55+08:00"
+      "published": "2027-01-02T03:01:50+08:00"
     },
     {
-      "title": "The best cars Ars Technica drove in 2026",
-      "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
-      "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
+      "title": "Bacterial debris can reset cells' internal clocks",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "summary": "Different cells respond differently, and we don't know what mediates the effect.",
       "source": "Ars Technica",
       "category": "全球产业",
-      "published": "2026-12-31T20:00:03+08:00"
+      "published": "2027-01-02T01:01:02+08:00"
+    },
+    {
+      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+      "source": "Ars Technica",
+      "category": "全球产业",
+      "published": "2027-01-02T00:21:15+08:00"
+    },
+    {
+      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+      "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+      "source": "Ars Technica",
+      "category": "全球产业",
+      "published": "2027-01-01T22:11:07+08:00"
+    },
+    {
+      "title": "Strange prehistoric squid was the chunkiest of its kind",
+      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+      "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+      "source": "Ars Technica",
+      "category": "全球产业",
+      "published": "2027-01-01T21:00:00+08:00"
+    },
+    {
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "source": "Ars Technica",
+      "category": "全球产业",
+      "published": "2027-01-01T20:00:59+08:00"
     }
   ]
 }
